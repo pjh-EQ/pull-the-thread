@@ -26,7 +26,7 @@ const ms = n => calm ? 0 : n;
 /* home */
 const heroInk = Ink.pair('sheep', 0), whyInk = Ink.pic('cat');
 const hero = (() => { const el = $('#heroStage'), s = new Knit.Sweater(el.querySelector('canvas'), { words: ['THEY', 'SAY'], motif: 'sheep', wool: 'sand' }); $('#heroWho').prepend(heroInk); $('#logo').append(Ink.pic('sheep')); $('#askInk').append(Ink.pic('zebra')); $('#whyInk').append(whyInk); document.querySelectorAll('[data-ink]').forEach(e => e.prepend(Ink.pic(e.dataset.ink))); Ink.spread(whyInk); canvases.push({ el, s, big: true }); watch.observe(el); let out = false;
-  const b = $('#heroPull'); b.onclick = async () => { if (out) { $('#rackBand').scrollIntoView({ behavior: calm ? 'auto' : 'smooth' }); return; } b.disabled = true; Sound.pull(0, 6, 2.6, true); await s.to(1, ms(2600)); out = true; $('#egg').hidden = false; heroInk.clear(1); b.textContent = 'Now pick a real one'; b.disabled = false; b.focus({ preventScroll: true }); };
+  const b = $('#heroPull'), care = $('#care'), pullIt = async () => { if (out) { $('#rackBand').scrollIntoView({ behavior: calm ? 'auto' : 'smooth' }); return; } b.disabled = care.disabled = true; care.classList.add('cut'); Sound.pull(0, 6, 2.6, true); await s.to(1, ms(2600)); out = true; $('#egg').hidden = false; heroInk.clear(1); care.querySelector('b').textContent = 'Of course you did.'; care.querySelector('b+span').textContent = 'Curiosity looks good on you.'; b.textContent = 'Now pick a real one'; b.disabled = false; b.focus({ preventScroll: true }); }; b.onclick = care.onclick = pullIt;
   return s; })();
 function rack() {
   const solved = store.get('solved') || [];
@@ -43,10 +43,13 @@ const go = id => { if (location.hash === '#' + id) route(); else location.hash =
 async function load(id) { // a story from the shelf is distrusted like anything else that was sent in
   const e = id.startsWith('c-') && shelf.stories.find(x => 'c-' + x.id === id); if (e) { if (!cache[id]) { const r = await fetch('community/' + e.id + '.json'); if (!r.ok) throw Error(r.status); const raw = await r.json(), n = Trace.normalise(raw, raw.claim, { mode: 'community', checked: e.stage === 'checked' }); if (n.type !== 'case') throw Error(n.type); cache[id] = Object.assign(n.case, { id, shelf: e, file: raw }); } return cache[id]; }
   if (!cache[id]) { const r = await fetch('cases/' + id + '.json'); if (!r.ok) throw Error(r.status); cache[id] = await r.json(); } return cache[id]; }
+// #monkeys is the story, #monkeys-clue-3 is its third clue, #monkeys-trace is the family tree and the sources
+const known = id => index.some(c => c.id === id) || shelf.stories.some(x => 'c-' + x.id === id);
+function place(t) { const m = known(t) ? null : /^(.+)-(?:trace|clue-([1-9]\d?))$/.exec(t); return m && known(m[1]) ? { id: m[1], clue: +m[2] || 0, trace: !m[2] } : { id: t }; }
 async function route() {
-  const id = location.hash.slice(1); if (ctl && id !== 'tracing') { ctl.abort(); ctl = null; }
+  const at = location.hash.slice(1), { id, clue, trace } = place(at); if (ctl && id !== 'tracing') { ctl.abort(); ctl = null; }
   if (id === 'yours' && S.live) return open(S.live);
-  if (index.some(c => c.id === id) || shelf.stories.some(x => 'c-' + x.id === id)) { try { const c = await load(id); if (location.hash.slice(1) === id) await swap(() => { open(c); }); $('#rack').querySelectorAll('.stage').forEach(x => { x.style.viewTransitionName = ''; }); } catch { show('home'); say('#askNote', 'That case did not load. Check your connection and try again.'); } return; }
+  if (known(id)) { try { const c = await load(id), n = c.pulls.length; if (location.hash.slice(1) === at) { await swap(() => { open(c, trace ? { i: n - 1, done: true } : clue ? { i: Math.min(clue, n) - 1, sent: true } : null); }); if (trace) $('#tree').scrollIntoView(); } $('#rack').querySelectorAll('.stage').forEach(x => { x.style.viewTransitionName = ''; }); } catch { show('home'); say('#askNote', 'That case did not load. Check your connection and try again.'); } return; }
   if (id === 'tracing' && S.view === 'tracing') return;
   show('home'); if (['bring', 'community', 'why', 'making', 'rackBand'].includes(id)) $('#' + id).scrollIntoView(); else scrollTo(0, 0);
 }
@@ -54,12 +57,12 @@ addEventListener('hashchange', () => { Sound.rest(); route(); });
 
 /* the mystery */
 function open(c, resume) {
-  Object.assign(S, { c, i: -1, hunch: null, said: {}, done: false }, resume || {}); show('case'); scrollTo(0, 0);
+  Object.assign(S, { c, i: -1, hunch: null, said: {}, done: false, sent: false }, resume || {}); show('case'); scrollTo(0, 0);
   const knit = c.knit || { words: Knit.wordsFrom(c.claim), motif: 'sheep', wool: 'sand' }, art = Exhibits.html(c.live ? (c.original ? '' : 'none') : c.id), under = h('div', { class: 'under' }); $('#game').style.setProperty('--field', FIELD[knit.wool] || FIELD.sand);
   if (art) under.innerHTML = art; /* our own fixed drawings only */ else if (c.original) under.append(h('div', { class: 'who' }, Ink.pic('sheep'), h('p', { style: 'font-size:clamp(19px,2vw,26px)' }, c.original.name), h('p', {}, c.original.date)));
   const st = stage(knit, { under, big: true }); sweater = st.s;
   const grip = h('button', { class: 'grip', type: 'button', tabindex: '-1', 'aria-hidden': 'true' }); grip.innerHTML = '<svg viewBox="0 0 20 20"><path d="M10 2V17M4 11l6 6 6-6" fill="none" stroke="#161513" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg>'; st.el.append(grip); drag(grip);
-  const g = $('#game'); g.replaceChildren(c.shelf ? h('div', { class: 'first' + (c.shelf.stage === 'checked' ? ' good' : '') }, h('p', {}, Shelf.line(c.shelf))) : c.live ? h('div', { class: 'first' }, h('p', {}, c.pasted ? 'Pasted in. This page cannot check these addresses, so open them before you trust them.' : 'First pass: one quick search by Claude. Nobody has checked it by hand.')) : '', h('div', { class: 'play' }, st.el, h('div', { class: 'panel', id: 'panel', tabindex: '-1', 'aria-live': 'polite' }), h('div', { class: 'bar', id: 'bar' })));
+  const g = $('#game'); g.replaceChildren(c.shelf ? h('div', { class: 'first' + (c.shelf.stage === 'checked' ? ' good' : '') }, h('p', {}, Shelf.line(c.shelf))) : c.live ? h('div', { class: 'first' }, h('p', {}, c.pasted ? 'Pasted in. This page cannot check these addresses, so open them before you trust them.' : 'First pass: one quick search by Claude. Nobody has checked it by hand.')) : '', S.sent ? h('div', { class: 'first plain' }, h('p', {}, `Someone sent you clue ${S.i + 1} of ${c.pulls.length}. `, h('button', { type: 'button', class: 'link', onclick: () => go(c.id) }, 'Start from the beginning'))) : '', h('div', { class: 'play' }, st.el, h('div', { class: 'panel', id: 'panel', tabindex: '-1', 'aria-live': 'polite' }), h('div', { class: 'bar', id: 'bar' })));
   $('#rest').replaceChildren(); const fw = Math.floor(st.el.clientWidth); sweater.p = share(S.i); if (fw > 20) sweater.size(fw, Math.min(2.5, devicePixelRatio || 1)); panel(); room();
   let w0 = $('#panel').clientWidth; if (roomWatch) roomWatch.disconnect(); roomWatch = new ResizeObserver(() => { const w = $('#panel') ? $('#panel').clientWidth : 0; if (w && w !== w0) { w0 = w; room(); } }); roomWatch.observe($('#panel')); if (document.fonts) document.fonts.ready.then(room);
   if (S.done) reveal(false);
@@ -82,7 +85,7 @@ function step(i, { from = i, ask = null, said = -1 } = {}) {
   if (i < 0) return [h('p', { class: 'claim' }, c.claim), h('div', { class: 'askrow' }, Ink.pic(subject(c), { wash: true }), h('p', { class: 'guess' }, c.parts.length ? 'Before you pull: which detail feels wrong to you?' : 'Ready when you are.')), c.parts.length ? h('div', { class: 'opts' }, c.parts.map((x, k) => B(x.t, () => pickHunch(k))), B('It all feels right', () => pickHunch(-1))) : ''];
   const u = c.pulls[i], a = c.asks && c.asks[i];
   return [h('p', { class: 'meta' }, h('span', {}, u.kind), u.date ? h('span', { style: 'color:var(--soft)' }, u.date) : '', chip(u.status), Ink.pair(subject(c), clearAt(c, from), clearAt(c, i)), a && said >= 0 ? h('span', { class: 'told' }, `You guessed: ${a.options[said]}. ${said === a.right ? 'Good instinct.' : 'The thread goes another way.'}`) : ''),
-    two('h2', u.head), h('p', { class: 'text' }, u.text), srcLine(u.src), ask ? h('div', {}, h('div', { class: 'askrow' }, h('p', { class: 'guess' }, ask.q)), h('div', { class: 'opts' }, ask.options.map((o, k) => B(o, () => { S.said[i + 1] = k; pull(); })))) : ''];
+    two('h2', u.head), h('p', { class: 'text' }, u.text), srcLine(u.src), shareable(c) ? h('p', { class: 'sharing' }, h('button', { type: 'button', class: 'link', onclick: () => share1(i) }, 'Share this clue')) : '', ask ? h('div', {}, h('div', { class: 'askrow' }, h('p', { class: 'guess' }, ask.q)), h('div', { class: 'opts' }, ask.options.map((o, k) => B(o, () => { S.said[i + 1] = k; pull(); })))) : ''];
 }
 // Every step gets the height of the tallest one, so nothing moves up or down between pulls.
 let roomWatch = null;
@@ -99,7 +102,7 @@ function panel(state) {
   const B = (t, f, cl, dis) => h('button', { type: 'button', class: cl, onclick: f, disabled: dis }, t), skip = B('Skip to the answer', () => { S.i = n - 1; sweater.to(1, ms(900)); finish(); }, 'link');
   if (S.i < 0) { // the hunch: your own experience first, the evidence second
     p.replaceChildren(...step(-1));
-    bar.replaceChildren(...(c.parts.length ? [] : [B('Pull the thread', pull, 'main')]), skip, dots); return;
+    bar.replaceChildren(...(c.parts.length ? [] : [B('Pull the thread', pull, 'main')]), skip, shareable(c) ? B('Share', () => share1(-1), 'link') : '', dots); return;
   }
   const said = S.said[S.i]; p.replaceChildren(...step(S.i, { from: state ? S.i - 1 : S.i, ask, said: said === undefined ? -1 : said }));
   const last = S.i >= n - 1; bar.replaceChildren(last ? B(S.done ? 'To the family tree' : 'See the whole thread', finish, 'main', !!state) : B(ask ? 'Pull without guessing' : 'Pull the thread', () => { if (ask) S.said[S.i + 1] = -1; pull(); }, ask ? '' : 'main', !!state), B('Back', back, 'link', !!state), last ? '' : skip, dots);
@@ -126,7 +129,7 @@ function reveal(grow) {
   const big = Ink.pic(subject(c)); if (c.wonder) out.push(band('grey', 'wonder', h('div', {}, big), h('div', { class: 'wonder' }, h('p', { class: 'didyou' }, 'Did you know?'), two('h2', c.wonder.head), h('p', {}, c.wonder.text), srcLine(c.wonder.src), c.live ? '' : h('div', { class: 'acts' }, copyBtn('Copy this to share', () => c.wonder.head.join(' ') + ' ' + c.wonder.text)))));
   out.push(band('split', 'report', two('h2', ['The autopsy:', 'what we found, and how sure we are']), report(c)));
   const k = index.findIndex(x => x.id === c.id), nx = index[(k + 1) % index.length];
-  out.push(band('', 'next', two('h2', ['You can always', 'pull on another thread.']), h('div', { class: 'acts' }, h('button', { class: 'main', type: 'button', onclick: () => go(nx.id) }, 'Next: ' + nx.title), h('button', { type: 'button', onclick: () => go('bring') }, 'Trace your own'), h('button', { type: 'button', onclick: () => go('home') }, 'All sweaters'))));
+  out.push(band('', 'next', two('h2', ['You can always', 'pull on another thread.']), h('div', { class: 'acts' }, h('button', { class: 'main', type: 'button', onclick: () => go(nx.id) }, 'Next: ' + nx.title), shareable(c) ? h('button', { type: 'button', onclick: () => share1(-1) }, 'Share this story') : '', h('button', { type: 'button', onclick: () => go('bring') }, 'Trace your own'), h('button', { type: 'button', onclick: () => go('home') }, 'All sweaters'))));
   $('#rest').replaceChildren(...out); drawTree(tree, c); if (grow) $('#rest').querySelectorAll('#wonder .ink, #encore .ink').forEach(x => Ink.spread(x));
 }
 /* for anyone whose guesses mostly went the other way: a small encore, with a loose thread of its own */
@@ -244,12 +247,25 @@ $('#caseFile').onchange = async e => { const f = e.target.files[0]; e.target.val
 $('#usePaste').onclick = () => { const t = $('#paste').value, objs = Trace.objects(t); if (!objs.some(o => o.outcome || o.nodes)) { say('#pasteNote', 'That does not hold a finished trace. Paste the whole answer, from the first curly bracket to the last.'); return; } say('#pasteNote', ''); S.guessLive = null; settle(objs, $('#q').value.trim() || 'Your thread', { mode: 'pasted' }); };
 addEventListener('keydown', e => { if (S.view !== 'case' || $('#sheet').open || e.target.closest('input,textarea,button,a,summary')) return; if (e.key === 'ArrowDown' && !S.done && S.i >= 0 && !asking()) { e.preventDefault(); pull(); } });
 
+/* sharing one story, one clue, or the whole trace. On the public site each has a small page of its own, made by tools/share-pages.mjs, so that its preview names the story. */
+const shareable = c => !c.live || !!c.shelf;
+function address(id, part) {
+  const pages = self.claude ? shelf.open && shelf.site : document.documentElement.dataset.pages && location.href.split(/[?#]/)[0].replace(/index\.html$/, '');
+  return pages ? pages + id + '/' + (part ? part + '/' : '') : self.claude ? '' : location.href.split('#')[0] + '#' + id + (part ? '-' + part : '');
+}
+function share1(i) {
+  const c = S.c, n = c.pulls.length, touch = !self.claude && navigator.share && matchMedia('(pointer:coarse)').matches;
+  const row = (t, d, part) => { const u = address(c.id, part); return h('li', {}, h('div', {}, h('b', {}, t), h('p', {}, d), u ? h('p', { class: 'addr' }, u.replace(/^https:\/\//, '')) : ''), u ? h('div', { class: 'acts' }, copyBtn('Copy link', () => u, 'main'), touch ? h('button', { type: 'button', onclick: () => navigator.share({ title: c.title, url: u }).catch(() => {}) }, 'Send') : '') : ''); };
+  const clue = i >= 0 ? row('Just this clue', `Clue ${i + 1} of ${n}. From there they can start over or keep pulling.`, 'clue-' + (i + 1)) : '', all = row('The whole story', 'It starts with their own hunch, and nothing is given away.');
+  pop(h('h3', {}, 'Share ' + c.title), address(c.id) ? '' : h('p', {}, 'Links to single stories start working once this project is public.'), h('ul', { class: 'shares' }, clue, all, row('The trace and its sources', 'It opens on the family tree, so it gives the ending away.', 'trace')), h('div', { class: 'acts' }, closer()));
+}
+
 /* start, and come back to the same place when a new version reloads the page */
 const snap = () => ({ q: $('#q').value, paste: $('#paste').value.slice(0, 60000), kind: kind(), view: S.view, hash: location.hash, i: S.i, hunch: S.hunch, said: S.said, done: S.done, live: S.live });
 async function start(d) {
   try { const r = await fetch('community/index.json'), s = r.ok && await r.json(); if (!s || !Array.isArray(s.stories)) throw 0; shelf = s; hangers(); } catch { $('#community').hidden = true; }
   try { const r = await fetch('cases/index.json'); index = await r.json(); rack(); } catch { $('#rack').append(h('p', {}, 'The sweaters did not load. Check your connection and reload the page.')); }
-  if (d && d.q != null) { $('#q').value = d.q; $('#paste').value = d.paste || ''; const k = document.querySelector(`input[value="${d.kind}"]`); if (k) k.checked = true; S.live = d.live || null; const id = (d.hash || '').slice(1); if (d.view === 'case' && id) { const c = id === 'yours' ? S.live : await load(id).catch(() => null); if (c) { history.replaceState(null, '', '#' + id); open(c, { i: d.i, hunch: d.hunch, said: d.said || {}, done: d.done }); return; } } }
+  if (d && d.q != null) { $('#q').value = d.q; $('#paste').value = d.paste || ''; const k = document.querySelector(`input[value="${d.kind}"]`); if (k) k.checked = true; S.live = d.live || null; const at = (d.hash || '').slice(1), { id } = place(at); if (d.view === 'case' && id) { const c = id === 'yours' ? S.live : await load(id).catch(() => null); if (c) { history.replaceState(null, '', '#' + at); open(c, { i: d.i, hunch: d.hunch, said: d.said || {}, done: d.done }); return; } } }
   route();
 }
 const hot = self.claude && claude.hot; if (hot && hot.snapshot) hot.snapshot(snap); if (hot && hot.ready) hot.ready(start); else start(hot && hot.data);

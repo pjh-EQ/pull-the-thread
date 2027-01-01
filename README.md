@@ -43,6 +43,18 @@ Anyone can send in a story they have traced, and it hangs on the page for everyo
 
 The badges are **Checked by people** and **Checked with Claude**, always with the name of whoever did it. No badge says "verified", because a check can be wrong. Nothing unchecked is ever graded above "likely".
 
+## Share one story
+
+Every story, every clue and every family tree has its own link, made by the **Share** button beside it:
+
+| Link | Opens |
+|---|---|
+| `/monkeys/` | The whole story, from the hunch |
+| `/monkeys/clue-4/` | One clue, with a way back to the start |
+| `/monkeys/trace/` | The family tree and its sources. This one gives the ending away |
+
+`tools/share-pages.mjs` makes a small page for each link when the site is built, so that a shared link shows the story's own title and picture. On your own computer the same places open with `#monkeys`, `#monkeys-clue-4` and `#monkeys-trace`.
+
 ## Try your own
 
 There are two ways to trace something new.
@@ -81,6 +93,7 @@ Then open `http://localhost:8000`. It needs a small web server because the page 
 | `tools/community.mjs`, `.github/` | The form, the shelf's rules, and the page's own website |
 | `docs/ADD-A-CASE.md` | How to add a story |
 | `skill/` | The tracing method, written so that a person or an assistant can follow it |
+| `tools/share-pages.mjs`, `art/share/` | The small pages behind each shared link, and their pictures |
 | `tools/check-cases.mjs` | Checks the case files |
 
 ## How we decide what is true

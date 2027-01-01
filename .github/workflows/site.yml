@@ -27,6 +27,7 @@ jobs:
         with:
           ref: main
       - run: mkdir _site && cp -r index.html css js art audio cases community LICENSE LICENSE-STORIES _site/
+      - run: node tools/share-pages.mjs _site
       - uses: actions/upload-pages-artifact@v4
   deploy:
     needs: build
