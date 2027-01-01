@@ -290,7 +290,7 @@ const Knit = (() => {
       for (let i = this.rows.length - 1; i >= 0; i--) { /* top rows first so lower stitches overlap */ }
       const keep = []; for (const r of this.rows) { if (left >= r.xs.length) { left -= r.xs.length; continue; } const xs = left ? r.xs.slice(left) : r.xs; if (!cut) cut = { y: r.y, x: xs[0], first: gone > 0 }; left = 0; keep.push({ y: r.y, xs }); }
       for (let i = keep.length - 1; i >= 0; i--) { const { y, xs } = keep[i]; for (const x of xs) { const v = g[y][x], sp = this.sprites[v][(x * 7 + y * 13) % 3]; q.drawImage(sp.cv, Math.round(x * S - sp.pad), Math.round(y * H - sp.pad)); } }
-      const st = this.c.parentNode; if (st && st.style) { st.style.setProperty('--nape', shade(wool.base, .72)); st.classList.toggle('bare', this.p > .93); } // the back of the collar, behind the hanger
+      const st = this.c.parentNode; if (st && st.style) { st.style.setProperty('--nape', shade(wool.base, .72)); st.classList.toggle('bare', this.p > .93); st.classList.toggle('whole', this.p < .01); } // the back of the collar, behind the hanger
       this.cut = cut ? { x: (cut.x + .5) * s, y: (cut.y + .7) * s * RATIO } : null;
       if (this.tail && this.cut && gone > 0) this.yarn(q, this.cut.x, this.cut.y);
     }
