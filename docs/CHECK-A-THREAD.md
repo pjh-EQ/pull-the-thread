@@ -22,6 +22,8 @@ If it holds up, write `/check claude 6/6` with the real numbers. The badge will 
 
 ## What happens next
 
-`/check` works for the project's collaborators. If you are not one yet, just write what you found, and a collaborator can record it.
+Anyone with a GitHub account can send in a check, except the person who sent the story. Your check is a suggestion, and nothing on the page changes yet.
 
-When one person has opened every source, the owner reads the issue and writes `/approve`. The badge then turns green. `/take-down` removes a story at once.
+The project's owner reads the issue and decides whose checks to count. Then the badge turns green, with the names of the people who did the checking. `/approve` counts every check in the comments, and `/approve lee mira` counts only the checks by lee and mira. `/take-down` removes a story at once.
+
+You won't get an automatic answer to your check. If you made a mistake, write a new comment: your latest one counts.

@@ -21,8 +21,14 @@ jobs:
       issues: write
     steps:
       - uses: actions/checkout@v6
+      - name: Read every comment, so that anyone's check can count once the owner approves
+        if: github.event_name == 'issue_comment'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: gh api --paginate --slurp "repos/$GITHUB_REPOSITORY/issues/$NUMBER/comments?per_page=100" > /tmp/comments.json
       - name: Update the shelf
-        run: node tools/community.mjs "$GITHUB_EVENT_PATH" > /tmp/answer.md
+        run: node tools/community.mjs "$GITHUB_EVENT_PATH" /tmp/comments.json > /tmp/answer.md
       - name: Check every story
         run: node tools/check-cases.mjs && node tools/community.mjs --verify
       - name: Save

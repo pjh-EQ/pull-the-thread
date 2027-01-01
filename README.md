@@ -38,8 +38,8 @@ Anyone can send in a story they have traced, and it hangs on the page for everyo
 |---|---|---|
 | Send | Anyone with a GitHub account | The **Send** button on the page, or the "Send a story to the shelf" issue form |
 | Hang | A collaborator | Put the `hang it` label on the issue |
-| Check | A collaborator who is not the sender | `/check people 6/6` or `/check claude 6/6` in a comment. See `docs/CHECK-A-THREAD.md` |
-| Approve, or take down | The owner | `/approve` or `/take-down` in a comment |
+| Check | Anyone with a GitHub account, except the sender | `/check people 6/6` or `/check claude 6/6` in a comment. See `docs/CHECK-A-THREAD.md` |
+| Approve, or take down | The owner, and nobody else | `/approve` counts every check in the comments. `/approve lee mira` counts only the checks by those two. `/take-down` removes the story |
 
 The badges are **Checked by people** and **Checked with Claude**, always with the name of whoever did it. No badge says "verified", because a check can be wrong. Nothing unchecked is ever graded above "likely".
 
