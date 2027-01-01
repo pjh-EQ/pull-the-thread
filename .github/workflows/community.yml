@@ -1,0 +1,46 @@
+# The shelf. Everything a visitor writes is read from a file by tools/community.mjs and is never put into a command.
+name: Community shelf
+on:
+  issues:
+    types: [labeled]
+  issue_comment:
+    types: [created]
+permissions: {}
+concurrency:
+  group: community-shelf
+  cancel-in-progress: false
+jobs:
+  shelf:
+    if: >-
+      (github.event_name == 'issues' && github.event.label.name == 'hang it') ||
+      (github.event_name == 'issue_comment' && !github.event.issue.pull_request && startsWith(github.event.comment.body, '/') &&
+      contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.comment.author_association))
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@v6
+      - name: Update the shelf
+        run: node tools/community.mjs "$GITHUB_EVENT_PATH" > /tmp/answer.md
+      - name: Check every story
+        run: node tools/check-cases.mjs && node tools/community.mjs --verify
+      - name: Save
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add community
+          git diff --cached --quiet || (git commit -m "Update the community shelf" && git push)
+      - name: Answer
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: test ! -s /tmp/answer.md || gh issue comment "$NUMBER" --repo "$GITHUB_REPOSITORY" --body-file /tmp/answer.md
+  site:
+    needs: shelf
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/site.yml

@@ -1,0 +1,614 @@
+{
+ "id": "schmich",
+ "kind": "Quote",
+ "title": "Hard and Soft",
+ "claim": "“Live in New York, but leave before it makes you hard. Live in San Francisco, but leave before it makes you soft.”",
+ "credited": "Kurt Vonnegut",
+ "verdict": {
+  "label": "She wrote it",
+  "line": "Mary Schmich wrote it for the Chicago Tribune in 1997. An email gave it to Kurt Vonnegut, who said so himself: not his."
+ },
+ "pulls": [
+  {
+   "kind": "Clue",
+   "date": "June 1, 1997",
+   "head": [
+    "Read the line in its first form.",
+    "The city is not there."
+   ],
+   "text": "The original says “Northern California”, not San Francisco. It also says “once”, twice, which makes it advice to go as much as advice to leave.",
+   "status": "documented",
+   "src": [
+    "s4",
+    "s3"
+   ]
+  },
+  {
+   "kind": "Suspect",
+   "date": "July 30, 1997",
+   "head": [
+    "An email gives it to Vonnegut,",
+    "as a graduation speech at MIT."
+   ],
+   "text": "It was “making the rounds” by July 30. The oldest dated trace we found is already a correction: a student pointing out that the real speaker at MIT that June was Kofi Annan.",
+   "status": "documented",
+   "src": [
+    "s6",
+    "s5"
+   ]
+  },
+  {
+   "kind": "Twist",
+   "date": "July 31, 1997",
+   "head": [
+    "Someone phones Kurt Vonnegut.",
+    "Did he write it? “No.”"
+   ],
+   "text": "The next day he told a columnist, “It was very witty, but it wasn’t my wittiness.” Even his own wife had been fooled. She had already forwarded it to friends and family.",
+   "status": "documented",
+   "src": [
+    "s9",
+    "s5",
+    "s13"
+   ]
+  },
+  {
+   "kind": "Suspect",
+   "date": "August 18, 1997",
+   "head": [
+    "Then somebody confesses.",
+    "Nobody can check it."
+   ],
+   "text": "A satirical web magazine ran an essay signed only “Me™”, claiming to have put Vonnegut’s name on it as an experiment. There was no real name, no email and no proof. Readers doubted it that day.",
+   "status": "unproven",
+   "src": [
+    "s19",
+    "s20"
+   ]
+  },
+  {
+   "kind": "The source",
+   "date": "June 1, 1997",
+   "head": [
+    "Meet the person who wrote it:",
+    "Mary Schmich, Chicago Tribune."
+   ],
+   "text": "She passed a young woman sunbathing by Lake Michigan and hoped she was wearing sunscreen. Then she wrote a pretend graduation speech “one Friday afternoon while high on coffee and M&M’s.”",
+   "status": "documented",
+   "src": [
+    "s5",
+    "s22",
+    "s4"
+   ]
+  },
+  {
+   "kind": "Last twist",
+   "date": "May 15, 1999",
+   "head": [
+    "Two years later, Vonnegut speaks",
+    "at a real graduation."
+   ],
+   "text": "At Agnes Scott College in Georgia he opens with: “Hello. I hope you are all wearing sunscreen.” Schmich returned the favor and borrowed a couple of his paragraphs for a column of her own.",
+   "status": "documented",
+   "src": [
+    "s24",
+    "s25",
+    "s4"
+   ]
+  }
+ ],
+ "original": {
+  "name": "Mary Schmich, “Advice, like youth, probably just wasted on the young”",
+  "date": "June 1, 1997",
+  "place": "Chicago Tribune",
+  "who": "A Tribune columnist, born in Savannah in 1953 and raised in Georgia in a family of ten. She also wrote the comic strip Brenda Starr from 1985 to 2010, and won the Pulitzer Prize for Commentary in 2012.",
+  "scene": "It was graduation season and nobody had asked her to speak. So she wrote the speech anyway and said so in the first lines: “Inside every adult lurks a graduation speaker dying to get out.”",
+  "why": "The column is a list of small, earned advice. She had studied at Stanford and worked as a reporter in Palo Alto, so she had lived in Northern California. We found no record of her saying the line was about herself.",
+  "really": "“Live in New York City once, but leave before it makes you hard.” The second half swaps in Northern California and soft. Two sentences, one balance, and a small invitation inside the word once.",
+  "src": [
+   "s4",
+   "s5",
+   "s32",
+   "s36"
+  ]
+ },
+ "nodes": [
+  {
+   "id": "n1",
+   "from": null,
+   "also": [],
+   "date": "June 1, 1997",
+   "title": "Mary Schmich’s column",
+   "text": "A pretend graduation speech in the Chicago Tribune, with her name on it and an opening that gives the joke away.",
+   "change": "",
+   "role": "origin",
+   "link": "documented",
+   "src": [
+    "s4",
+    "s5"
+   ]
+  },
+  {
+   "id": "n2",
+   "from": "n1",
+   "also": [],
+   "date": "About July 1997",
+   "title": "The byline falls off",
+   "text": "Copies travel by email without the headline, her name or the introduction. One writer remembered getting a copy with no author.",
+   "change": "Her name disappears",
+   "role": "version",
+   "link": "likely",
+   "src": [
+    "s21"
+   ]
+  },
+  {
+   "id": "n3",
+   "from": "n2",
+   "also": [],
+   "date": "By July 30, 1997",
+   "title": "“Vonnegut at MIT”",
+   "text": "The same words, now headed as Kurt Vonnegut’s commencement address at MIT. Nobody has shown who typed his name.",
+   "change": "A famous name fills the gap",
+   "role": "version",
+   "link": "likely",
+   "src": [
+    "s6"
+   ]
+  },
+  {
+   "id": "n4",
+   "from": "n3",
+   "also": [],
+   "date": "July 31, 1997",
+   "title": "“Deep Thoughts” by Vonnegut",
+   "text": "Another copy, in a newsgroup, credits him without any mention of MIT. The words still match the column exactly.",
+   "change": "MIT drops out",
+   "role": "deadend",
+   "link": "likely",
+   "src": [
+    "s7"
+   ]
+  },
+  {
+   "id": "n5",
+   "from": "n3",
+   "also": [],
+   "date": "August 1 to 8, 1997",
+   "title": "The truth catches up",
+   "text": "Vonnegut denies it. Schmich writes, “I am Kurt Vonnegut.” Wired News corrects itself, and the New York Times explains it.",
+   "change": "Her name is put back",
+   "role": "correction",
+   "link": "documented",
+   "src": [
+    "s5",
+    "s9",
+    "s12",
+    "s13"
+   ]
+  },
+  {
+   "id": "n6",
+   "from": "n1",
+   "also": [
+    {
+     "from": "n3",
+     "link": "documented"
+    }
+   ],
+   "date": "1997 to 1999",
+   "title": "It becomes a song",
+   "text": "Film director Baz Luhrmann gets the email, goes looking for Vonnegut, and finds Schmich. The record enters the British chart at number one in June 1999.",
+   "change": "Now with music",
+   "role": "version",
+   "link": "documented",
+   "src": [
+    "s22",
+    "s4",
+    "s23"
+   ]
+  },
+  {
+   "id": "n7",
+   "from": "n3",
+   "also": [],
+   "date": "February 5, 1999",
+   "title": "The words begin to slip",
+   "text": "In a Bay Area newsgroup it becomes “but not so long that you become hard”, still credited to Vonnegut.",
+   "change": "“Once” is gone",
+   "role": "version",
+   "link": "likely",
+   "src": [
+    "s27"
+   ]
+  },
+  {
+   "id": "n8",
+   "from": "n5",
+   "also": [],
+   "date": "May 15, 1999",
+   "title": "Vonnegut borrows it back",
+   "text": "He opens a real graduation speech in Georgia by hoping that everyone is wearing sunscreen.",
+   "change": "He joins in the joke",
+   "role": "correction",
+   "link": "documented",
+   "src": [
+    "s24",
+    "s25"
+   ]
+  },
+  {
+   "id": "n9",
+   "from": "n6",
+   "also": [],
+   "date": "June 11, 2009",
+   "title": "Southern California?",
+   "text": "A blog comment moves the second half to Southern California and credits the song. Another reader corrects it 16 minutes later.",
+   "change": "Wrong end of the state",
+   "role": "deadend",
+   "link": "likely",
+   "src": [
+    "s28"
+   ]
+  },
+  {
+   "id": "n10",
+   "from": "n7",
+   "also": [],
+   "date": "October 6, 2015",
+   "title": "Emma Goldman?",
+   "text": "A tweet hands the line to the anarchist writer Emma Goldman, who died in 1940.",
+   "change": "A new famous name",
+   "role": "deadend",
+   "link": "likely",
+   "src": [
+    "s3"
+   ]
+  },
+  {
+   "id": "n11",
+   "from": "n7",
+   "also": [],
+   "date": "March 15, 2019",
+   "title": "“An old saying”",
+   "text": "A New York news site prints the New York half and calls it an old saying, with no author at all.",
+   "change": "No author, half the line",
+   "role": "living",
+   "link": "likely",
+   "src": [
+    "s3"
+   ]
+  },
+  {
+   "id": "n12",
+   "from": "n7",
+   "also": [],
+   "date": "Date unknown",
+   "title": "San Francisco arrives",
+   "text": "The version many people know today. We could not find who changed it, or when.",
+   "change": "Northern California shrinks to a city",
+   "role": "living",
+   "link": "unproven",
+   "src": [
+    "s30"
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "date": "June 1997",
+   "where": "Chicago Tribune",
+   "text": "Live in New York City once, but leave before it makes you hard. The other half says Northern California, once, and soft.",
+   "changed": "The original, by Mary Schmich"
+  },
+  {
+   "date": "July 1997",
+   "where": "Email and newsgroups",
+   "text": "Word for word the same.",
+   "changed": "The name: Kurt Vonnegut"
+  },
+  {
+   "date": "February 1999",
+   "where": "A Bay Area newsgroup",
+   "text": "Live in each place, “but not so long that you become” hard, or soft.",
+   "changed": "“Once” is gone, and the rhythm with it"
+  },
+  {
+   "date": "May 2014",
+   "where": "A forum post",
+   "text": "New York City and California. Leave before it makes you hard, or soft.",
+   "changed": "Northern is gone"
+  },
+  {
+   "date": "Undated",
+   "where": "A question online",
+   "text": "New York and San Francisco. Leave before it makes you hard, or soft.",
+   "changed": "San Francisco"
+  }
+ ],
+ "wonder": {
+  "head": [
+   "The wrong name gave her a hit song.",
+   "He was looking for Vonnegut."
+  ],
+  "text": "Baz Luhrmann received the email while making an album and went looking for Kurt Vonnegut. He found the stories debunking it, and through them he found Mary Schmich. In June 1999 the song entered the British chart at number one.",
+  "src": [
+   "s22",
+   "s23",
+   "s4"
+  ]
+ },
+ "findings": [
+  {
+   "claim": "Mary Schmich wrote the line, published June 1, 1997.",
+   "evidence": "MIT, the New York Times, Quote Investigator and Vonnegut himself all agree.",
+   "conf": "High",
+   "src": [
+    "s5",
+    "s13",
+    "s2"
+   ]
+  },
+  {
+   "claim": "The words are “New York City” and “Northern California”, each with “once”.",
+   "evidence": "A full reprint from 1999 matches the 1997 newsgroup copies.",
+   "conf": "High",
+   "src": [
+    "s4",
+    "s7"
+   ]
+  },
+  {
+   "claim": "Vonnegut did not write it and did not speak at MIT.",
+   "evidence": "He denied it three times that week. MIT confirms Kofi Annan spoke.",
+   "conf": "High",
+   "src": [
+    "s5",
+    "s9",
+    "s13"
+   ]
+  },
+  {
+   "claim": "The false credit was going round by July 30, 1997.",
+   "evidence": "A dated newsgroup post describes the email.",
+   "conf": "High",
+   "src": [
+    "s6"
+   ]
+  },
+  {
+   "claim": "A copy with no author came before the Vonnegut copy.",
+   "evidence": "One person’s recollection, published that October.",
+   "conf": "Medium",
+   "src": [
+    "s21"
+   ]
+  },
+  {
+   "claim": "The mix-up led to the song.",
+   "evidence": "Two newspapers report it from interviews.",
+   "conf": "High",
+   "src": [
+    "s22",
+    "s4"
+   ]
+  },
+  {
+   "claim": "“San Francisco” is a later change.",
+   "evidence": "It is in none of the dated versions found from 1997 to 2019.",
+   "conf": "High",
+   "src": [
+    "s3",
+    "s27"
+   ]
+  },
+  {
+   "claim": "The anonymous confession is true.",
+   "evidence": "One unsigned claim with no proof.",
+   "conf": "Low",
+   "src": [
+    "s19",
+    "s20"
+   ]
+  }
+ ],
+ "open": [
+  "Who first added Vonnegut’s name, and whether it was a prank or a mistake.",
+  "What happened between June 1 and the middle of July 1997. No dated copy was found from those weeks.",
+  "When, and through whom, San Francisco replaced Northern California.",
+  "Whether the line describes Schmich’s own time in California."
+ ],
+ "method": "Searched the wording in several forms on January 1, 2027, then read the 1997 newsgroup posts directly because they carry dates. The Tribune and New York Times sites could not be opened, so the wording comes from a full 1999 reprint and the Times article from a copy posted that week.",
+ "sources": [
+  {
+   "id": "s2",
+   "title": "Quote Investigator, Do One Thing Every Day That Scares You, August 9, 2013 (cites the same column)",
+   "url": "https://quoteinvestigator.com/2013/08/09/scare/",
+   "read": "source"
+  },
+  {
+   "id": "s3",
+   "title": "Barry Popik, Live in New York, leave before you become hard, March 16, 2019",
+   "url": "https://barrypopik.com/blog/live_in_new_york_leave",
+   "read": "source"
+  },
+  {
+   "id": "s4",
+   "title": "Ferdinand M. De Leon, Seattle Times, June 14, 1999 (reprints the column)",
+   "url": "https://archive.seattletimes.com/archive/19990614/2966393/two-years-later-mary-schmichs-mock-graduation-speech-continues-to-inspire",
+   "read": "source"
+  },
+  {
+   "id": "s5",
+   "title": "Real “sunscreen speech” author sets record straight, MIT News, August 13, 1997",
+   "url": "https://news.mit.edu/1997/sunscreen-0813",
+   "read": "source"
+  },
+  {
+   "id": "s6",
+   "title": "alt.folklore.urban, thread from July 30, 1997",
+   "url": "https://groups.google.com/g/alt.folklore.urban/c/-UR5FtG9Uik/m/CemmThoaJ3AJ",
+   "read": "source"
+  },
+  {
+   "id": "s7",
+   "title": "alt.thinking.hurts, July 31, 1997",
+   "url": "https://groups.google.com/g/alt.thinking.hurts/c/yM5VAdlIdbk/m/gVW8x9EAqsMJ",
+   "read": "source"
+  },
+  {
+   "id": "s9",
+   "title": "alt.books.kurt-vonnegut, August 1, 1997 (describes the phone call of July 31)",
+   "url": "https://groups.google.com/g/alt.books.kurt-vonnegut/c/MQMLF6GyS0Q/m/lUM31dgvCK4J",
+   "read": "source"
+  },
+  {
+   "id": "s12",
+   "title": "Dan Mitchell, Wired News, August 4, 1997 (read as reposted that week)",
+   "url": "https://groups.google.com/g/alt.books.kurt-vonnegut/c/kFYXooSOk4Y/m/_S9UGgur_DAJ",
+   "read": "source"
+  },
+  {
+   "id": "s13",
+   "title": "Ian Fisher, New York Times, August 6, 1997 (read as reposted that week)",
+   "url": "https://groups.google.com/g/alt.books.kurt-vonnegut/c/ix-N3hNsroE/m/djlJ0LCAIF0J",
+   "read": "source"
+  },
+  {
+   "id": "s19",
+   "title": "“Me™”, Brand Extortion, Suck, August 18, 1997",
+   "url": "https://www.thesuck.net/daily/1997/08/18/daily.html",
+   "read": "source"
+  },
+  {
+   "id": "s20",
+   "title": "alt.folklore.urban, August 18, 1997 (readers doubt the confession)",
+   "url": "https://groups.google.com/g/alt.folklore.urban/c/vnqKDCvxit0/m/y74BQONk5H4J",
+   "read": "source"
+  },
+  {
+   "id": "s21",
+   "title": "Virginia I. Postrel, The Lessons of Email Deceit, Forbes ASAP, October 6, 1997",
+   "url": "https://cyber.harvard.edu/cybercon98/wcm/postrel-email.html",
+   "read": "source"
+  },
+  {
+   "id": "s22",
+   "title": "Frank Ahrens, The Cyber-Saga of the “Sunscreen” Song, Washington Post, March 18, 1999",
+   "url": "https://www.washingtonpost.com/wp-srv/style/features/daily/march99/sunscreen0318.htm",
+   "read": "source"
+  },
+  {
+   "id": "s23",
+   "title": "Official Singles Chart, June 6 to 12, 1999",
+   "url": "https://officialcharts.com/charts/singles-chart/19990606",
+   "read": "source"
+  },
+  {
+   "id": "s24",
+   "title": "Commencement ’99, Chronicle of Higher Education, May 28, 1999",
+   "url": "https://www.chronicle.com/article/commencement-99-a-hoax-a-hack-a-hot-party/",
+   "read": "source"
+  },
+  {
+   "id": "s25",
+   "title": "Kurt Vonnegut, Agnes Scott College address, May 15, 1999, on Speakola",
+   "url": "https://speakola.com/grad/tag/KURT+VONNEGUT",
+   "read": "source"
+  },
+  {
+   "id": "s27",
+   "title": "ba.motss, February 5 and 7, 1999",
+   "url": "https://groups.google.com/g/ba.motss/c/ZfGTyYZmo-I/m/eS3SQGWhwGkJ",
+   "read": "source"
+  },
+  {
+   "id": "s28",
+   "title": "Reader comment of June 11, 2009, on a blog about living in New York",
+   "url": "https://blog.penelopetrunk.com/2009/06/11/do-you-belong-in-nyc-take-the-test/",
+   "read": "source"
+  },
+  {
+   "id": "s30",
+   "title": "Question title on Quora, undated (only the title could be read)",
+   "url": "",
+   "read": "secondhand"
+  },
+  {
+   "id": "s32",
+   "title": "Mary Schmich, 2012 Pulitzer Prize for Commentary, biography",
+   "url": "https://www.pulitzer.org/winners/mary-schmich",
+   "read": "source"
+  },
+  {
+   "id": "s36",
+   "title": "Wikipedia, Mary Schmich (used for her birth year only)",
+   "url": "https://en.wikipedia.org/wiki/Mary_Schmich",
+   "read": "secondhand"
+  }
+ ],
+ "knit": {
+  "words": [
+   "HARD",
+   "& SOFT"
+  ],
+  "motif": "pigeon",
+  "wool": "sand"
+ },
+ "parts": [
+  {
+   "t": "Kurt Vonnegut said it",
+   "about": "who",
+   "status": "unproven",
+   "truth": "He denied it himself. Mary Schmich wrote it."
+  },
+  {
+   "t": "New York makes you hard",
+   "about": "wording",
+   "status": "documented",
+   "truth": "Yes. The original says New York City, and adds “once”."
+  },
+  {
+   "t": "San Francisco makes you soft",
+   "about": "wording",
+   "status": "unproven",
+   "truth": "The original says Northern California. Nobody knows who changed it."
+  },
+  {
+   "t": "It comes from a graduation speech",
+   "about": "event",
+   "status": "likely",
+   "truth": "Half true. It is a newspaper column pretending to be one."
+  }
+ ],
+ "asks": {
+  "1": {
+   "q": "Whose graduation was it supposed to be?",
+   "options": [
+    "Harvard’s",
+    "MIT’s",
+    "Stanford’s"
+   ],
+   "right": 1
+  },
+  "2": {
+   "q": "How did Vonnegut take it?",
+   "options": [
+    "He sued",
+    "He claimed it",
+    "He called it witty"
+   ],
+   "right": 2
+  },
+  "4": {
+   "q": "Who do you think wrote it?",
+   "options": [
+    "A newspaper columnist",
+    "A speechwriter",
+    "A graduating student"
+   ],
+   "right": 0
+  }
+ },
+ "researched": "January 1, 2027"
+}

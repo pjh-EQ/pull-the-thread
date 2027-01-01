@@ -1,0 +1,580 @@
+{
+ "id": "hell",
+ "kind": "Quote",
+ "title": "Keep Going",
+ "claim": "If you’re going through hell, keep going.",
+ "credited": "Winston Churchill",
+ "verdict": {
+  "label": "No sign of Churchill",
+  "line": "The oldest copy found is an unnamed friend’s reply in a 1943 religious weekly. Churchill’s name is not found in print with it until 1995."
+ },
+ "pulls": [
+  {
+   "kind": "Clue",
+   "date": "2009 to 2010",
+   "head": [
+    "Churchill’s experts looked",
+    "and could not find the line"
+   ],
+   "text": "Finest Hour, the journal of the International Churchill Society, lists the saying as not his. It says the words could not be verified in 50 million published words by and about him.",
+   "status": "documented",
+   "src": [
+    "s3",
+    "s4"
+   ]
+  },
+  {
+   "kind": "Suspect",
+   "date": "1990",
+   "head": [
+    "An Oregon headline has it",
+    "but says “Don’t Stop”"
+   ],
+   "text": "The Oregonian put it over a profile of self-help author Douglas Bloch. In a 2014 video Bloch gave away the credit: a minister on a 1989 radio show had used it, and called it his own twist on a Churchill line.",
+   "status": "documented",
+   "src": [
+    "s1"
+   ]
+  },
+  {
+   "kind": "Twist",
+   "date": "October 1995",
+   "head": [
+    "Churchill’s name turns up",
+    "at a company meeting"
+   ],
+   "text": "In Decatur, Illinois, chairman Dwayne Andreas told shareholders how Brian Mulroney, Canada’s former prime minister, had cheered him up with the line and credited Churchill. It is the earliest printed link to Churchill found, 30 years after his death.",
+   "status": "documented",
+   "src": [
+    "s1"
+   ]
+  },
+  {
+   "kind": "Clue",
+   "date": "July 1969",
+   "head": [
+    "An older copy is a cry for help",
+    "with a surprisingly brisk answer"
+   ],
+   "text": "In the Christian Science Sentinel, J. Woodruff Smith tells of a frightened man who calls a healer and says he is going through hell. The answer: “That’s no place to stop. Keep going.”",
+   "status": "documented",
+   "src": [
+    "s5"
+   ]
+  },
+  {
+   "kind": "The source",
+   "date": "October 30, 1943",
+   "head": [
+    "The oldest copy found so far",
+    "is one friend answering another"
+   ],
+   "text": "John Randall Dunn’s editorial about pain, in the Christian Science Sentinel, has a man say he is going through hell. His friend replies: “Well, keep on going. That is no place to stop!” Neither person is named.",
+   "status": "documented",
+   "src": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "kind": "Last twist",
+   "date": "Before 1943?",
+   "head": [
+    "Even that copy is a retelling",
+    "so the first speaker is unknown"
+   ],
+   "text": "Dunn introduces the exchange as something that once happened to someone, with no names and no date. That sounds like a story already going round. No earlier copy has been found to prove it.",
+   "status": "likely",
+   "src": [
+    "s1",
+    "s6"
+   ]
+  }
+ ],
+ "original": {
+  "name": "An unnamed friend, in an editorial by John Randall Dunn",
+  "date": "October 30, 1943",
+  "place": "Christian Science Sentinel, Boston, Massachusetts",
+  "who": "Dunn was an American Christian Science practitioner, teacher, lecturer and editor, born in Massillon, Ohio. He practised from 1907 until his death in San Francisco in 1948. He reported the exchange and did not claim to have invented it.",
+  "scene": "The editorial, called Binding the Power of Pain, ran in a religious weekly during the Second World War. Its subject is bodily pain, and how a reader of Christian Science might hold on through it.",
+  "why": "Dunn used the exchange to encourage people in pain who could not yet feel any relief. The lesson he drew was religious: keep going by holding on to faith. Why the friend first said it is not recorded.",
+  "really": "It is a two-person conversation, not a motto. One says he is going through hell. The other answers: “Well, keep on going. That is no place to stop!” The smooth one-line version came later, and Churchill is not part of the exchange.",
+  "src": [
+   "s1",
+   "s2",
+   "s7"
+  ]
+ },
+ "nodes": [
+  {
+   "id": "n1",
+   "from": null,
+   "also": [],
+   "date": "Before 1943?",
+   "title": "A story already told?",
+   "text": "The 1943 copy retells the exchange as something that happened once, to someone. An older spoken or printed version may exist. None has been found.",
+   "change": "",
+   "role": "origin",
+   "link": "unproven",
+   "src": [
+    "s1",
+    "s6"
+   ]
+  },
+  {
+   "id": "n2",
+   "from": null,
+   "also": [],
+   "date": "April 27, 1941",
+   "title": "Churchill’s dark valley",
+   "text": "In a wartime broadcast Churchill really did picture the war as a “long, stern scowling valley” the nation was marching through. Neither hell nor keep going is in the speech, and nothing found links it to the saying.",
+   "change": "",
+   "role": "deadend",
+   "link": "documented",
+   "src": [
+    "s9"
+   ]
+  },
+  {
+   "id": "n3",
+   "from": "n1",
+   "also": [],
+   "date": "October 30, 1943",
+   "title": "Two friends in the Sentinel",
+   "text": "John Randall Dunn prints the exchange in a Boston religious weekly. A man says he is going through hell, and a friend tells him that is no place to stop.",
+   "change": "Oldest dated copy found",
+   "role": "origin",
+   "link": "likely",
+   "src": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "id": "n4",
+   "from": "n3",
+   "also": [],
+   "date": "1959",
+   "title": "A cowboy novel",
+   "text": "A paperback Western, The Loner, credited to James Woodruff Smith, is reported to hold almost the same exchange between two characters. The scan is restricted, so we could not read the page ourselves.",
+   "change": "The talk moves into a Western",
+   "role": "version",
+   "link": "unproven",
+   "src": [
+    "s6"
+   ]
+  },
+  {
+   "id": "n5",
+   "from": "n4",
+   "also": [
+    {
+     "from": "n3",
+     "link": "unproven"
+    }
+   ],
+   "date": "July 26, 1969",
+   "title": "A call for help",
+   "text": "J. Woodruff Smith tells it in the Sentinel, the same weekly. A frightened man calls a Christian Science practitioner, who tells him hell is no place to stop and to keep going.",
+   "change": "The friend becomes a healer",
+   "role": "version",
+   "link": "likely",
+   "src": [
+    "s5",
+    "s1",
+    "s6"
+   ]
+  },
+  {
+   "id": "n6",
+   "from": "n3",
+   "also": [],
+   "date": "November 18, 1990",
+   "title": "The Oregon headline",
+   "text": "The Oregonian runs a profile of the self-help author Douglas Bloch under a headline with the saying in one line. It ends in Don’t Stop, not keep going.",
+   "change": "The conversation shrinks to one line",
+   "role": "version",
+   "link": "unproven",
+   "src": [
+    "s1"
+   ]
+  },
+  {
+   "id": "n7",
+   "from": "n6",
+   "also": [],
+   "date": "1993",
+   "title": "A line in a novel",
+   "text": "Linda Crew’s novel Ordinary Miracles has its narrator use the don’t stop version with no source, as if readers might already know it.",
+   "change": "Used as a known saying",
+   "role": "version",
+   "link": "unproven",
+   "src": [
+    "s1"
+   ]
+  },
+  {
+   "id": "n8",
+   "from": "n6",
+   "also": [],
+   "date": "1994",
+   "title": "Credited to a preacher",
+   "text": "A California church book by Dick Bernal prints the don’t stop version among its quotable quotes and credits the evangelist Mario Murillo. The very next quote on the page is credited to Churchill. Whether that caused confusion is unknown.",
+   "change": "Gets a name, with Churchill’s beside it",
+   "role": "deadend",
+   "link": "unproven",
+   "src": [
+    "s1"
+   ]
+  },
+  {
+   "id": "n9",
+   "from": "n5",
+   "also": [],
+   "date": "October 20, 1995",
+   "title": "Churchill’s name arrives",
+   "text": "A Decatur, Illinois, newspaper reports a shareholders meeting. The chairman recalls Brian Mulroney giving him the keep going version as a Churchill line. No earlier printed link to Churchill has been found.",
+   "change": "Churchill gets the credit",
+   "role": "version",
+   "link": "unproven",
+   "src": [
+    "s1"
+   ]
+  },
+  {
+   "id": "n10",
+   "from": "n6",
+   "also": [],
+   "date": "June 12, 1996",
+   "title": "The cookie maker’s joke",
+   "text": "Wally Amos, founder of Famous Amos cookies, tells an Omaha newspaper that a friend gave him a comic version: do not stop to take pictures.",
+   "change": "A punchline is added",
+   "role": "version",
+   "link": "unproven",
+   "src": [
+    "s1"
+   ]
+  },
+  {
+   "id": "n11",
+   "from": "n9",
+   "also": [],
+   "date": "2006",
+   "title": "A country number one",
+   "text": "Rodney Atkins has a hit with a song named after the saying. Wikipedia’s article ties the title to the supposed Churchill line and to an old Irish toast.",
+   "change": "Joined to an Irish toast",
+   "role": "version",
+   "link": "likely",
+   "src": [
+    "s10"
+   ]
+  },
+  {
+   "id": "n12",
+   "from": "n9",
+   "also": [],
+   "date": "2008 to 2010",
+   "title": "The Churchill Society says no",
+   "text": "Finest Hour lists the line among famous quotes Churchill never said, then does so again a year later after spotting it on posters with his photo.",
+   "change": "The credit is checked and rejected",
+   "role": "correction",
+   "link": "documented",
+   "src": [
+    "s4",
+    "s3"
+   ]
+  },
+  {
+   "id": "n13",
+   "from": "n12",
+   "also": [
+    {
+     "from": "n3",
+     "link": "documented"
+    }
+   ],
+   "date": "2014 to 2016",
+   "title": "The trail reaches 1943",
+   "text": "Quote Investigator first traced the saying to 1990. In January 2016, with help from Charles Doyle of the University of Georgia and the publisher, it added the 1943 and 1969 copies.",
+   "change": "The known history grows 47 years",
+   "role": "correction",
+   "link": "documented",
+   "src": [
+    "s1",
+    "s11"
+   ]
+  },
+  {
+   "id": "n14",
+   "from": "n9",
+   "also": [],
+   "date": "Today",
+   "title": "Still on the posters",
+   "text": "The Churchill Society says the line appears often on the internet and on motivational posters, and lists it among false Churchill quotes.",
+   "change": "Short, neat and famous",
+   "role": "living",
+   "link": "documented",
+   "src": [
+    "s12"
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "date": "1943",
+   "where": "Christian Science Sentinel, Boston",
+   "text": "A man says he is going through hell. His friend: “Well, keep on going. That is no place to stop!”",
+   "changed": "Oldest copy found, as a conversation"
+  },
+  {
+   "date": "1969",
+   "where": "Christian Science Sentinel, Boston",
+   "text": "A frightened man calls for help. The answer: “That’s no place to stop. Keep going.”",
+   "changed": "Now ends in keep going"
+  },
+  {
+   "date": "1990",
+   "where": "The Oregonian, Portland",
+   "text": "“If You’re Going Through Hell, Don’t Stop”",
+   "changed": "One line, no conversation"
+  },
+  {
+   "date": "1995",
+   "where": "Herald & Review, Decatur, Illinois",
+   "text": "“If you’re going through hell, keep going.”",
+   "changed": "Today’s wording, with Churchill’s name"
+  },
+  {
+   "date": "1996",
+   "where": "Omaha World-Herald",
+   "text": "“When you’re going through hell, don’t stop to take pictures.”",
+   "changed": "Turned into a joke"
+  }
+ ],
+ "wonder": {
+  "head": [
+   "It began as a reply,",
+   "not a speech"
+  ],
+  "text": "The oldest copy found is a friend answering a friend. Churchill was alive and leading Britain when it was printed in 1943, yet the earliest printed link to him found so far comes 52 years later, at a company meeting in Illinois.",
+  "src": [
+   "s1"
+  ]
+ },
+ "findings": [
+  {
+   "claim": "The oldest dated copy found is from October 30, 1943.",
+   "evidence": "Quote Investigator cites page 1851 of the Sentinel, checked against scans and text from the publisher. The publisher’s own site confirms the article, author and date.",
+   "conf": "High",
+   "src": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "claim": "The 1943 copy is a conversation between two unnamed people.",
+   "evidence": "The wording is given in full by Quote Investigator. The publisher’s page shows only the opening paragraphs without an account.",
+   "conf": "High",
+   "src": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "claim": "No record of Churchill saying it has been found.",
+   "evidence": "Finest Hour could not verify it in 50 million published words by and about him. Richard Langworth, who edited his quotations, also lists it as false.",
+   "conf": "High",
+   "src": [
+    "s3",
+    "s4",
+    "s13"
+   ]
+  },
+  {
+   "claim": "Churchill’s name is first found in print with it in October 1995.",
+   "evidence": "A Decatur newspaper reported Brian Mulroney’s remark, as retold by Dwayne Andreas. Douglas Bloch later recalled hearing the Churchill credit in 1989, but that is a memory from 2014.",
+   "conf": "Medium",
+   "src": [
+    "s1"
+   ]
+  },
+  {
+   "claim": "1990 was once thought to be the starting point.",
+   "evidence": "The Saturday Evening Post still traces the saying to the 1990 Oregonian headline. The 1943 and 1969 copies were added to Quote Investigator in January 2016.",
+   "conf": "High",
+   "src": [
+    "s8",
+    "s1"
+   ]
+  },
+  {
+   "claim": "The same exchange was printed again in the same weekly in 1969.",
+   "evidence": "We read J. Woodruff Smith’s article on the publisher’s site. It has the reply about hell being no place to stop.",
+   "conf": "High",
+   "src": [
+    "s5"
+   ]
+  },
+  {
+   "claim": "The story was probably told aloud before 1943.",
+   "evidence": "Dunn retells it as a past event with no names. That is a reading of the text, not proof.",
+   "conf": "Medium",
+   "src": [
+    "s1",
+    "s6"
+   ]
+  }
+ ],
+ "open": [
+  "Who first said it, and whether an older printed copy exists.",
+  "How the saying travelled from the religious weekly to the headline of 1990.",
+  "Where the Churchill credit began. Bloch’s memory would put it in spoken use by 1989, but no record from that year has been found.",
+  "Whether the James Woodruff Smith of the 1959 Western is the J. Woodruff Smith of the 1969 article.",
+  "Whether Churchill ever said it in private. A missing record cannot prove that he never did."
+ ],
+ "method": "We read Quote Investigator, three Churchill Society pages, Langworth, a researcher’s mailing list post, the 1969 article and the 1941 broadcast. The 1943 page shows only its opening, so its dialogue comes through Quote Investigator. We could not open the 1959 novel or the 1990s newspapers. Searches for copies before 1943 found none.",
+ "sources": [
+  {
+   "id": "s1",
+   "title": "Garson O’Toole, If You’re Going Through Hell, Keep Going, Quote Investigator, September 14, 2014, updated January 2016",
+   "url": "https://quoteinvestigator.com/2014/09/14/keep-going/",
+   "read": "source"
+  },
+  {
+   "id": "s2",
+   "title": "John Randall Dunn, Binding the Power of Pain, Christian Science Sentinel, October 30, 1943 (only the opening is open to read)",
+   "url": "https://sentinel.christianscience.com/issues/1943/10/45-44/binding-the-power-of-pain",
+   "read": "secondhand"
+  },
+  {
+   "id": "s3",
+   "title": "Around and About, Finest Hour 145, Winter 2009-10, International Churchill Society",
+   "url": "https://winstonchurchill.org/publications/finest-hour/finest-hour-145/around-and-about-16/",
+   "read": "source"
+  },
+  {
+   "id": "s4",
+   "title": "Michael Richards, Red Herrings: Famous Quotes Churchill Never Said, Finest Hour 141, Winter 2008-09",
+   "url": "https://winstonchurchill.org/publications/finest-hour/finest-hour-141/red-herrings-famous-quotes-churchill-never-said/",
+   "read": "source"
+  },
+  {
+   "id": "s5",
+   "title": "J. Woodruff Smith, Truth Is the Victor, Christian Science Sentinel, July 26, 1969",
+   "url": "https://sentinel.christianscience.com/issues/1969/7/71-30/truth-is-the-victor",
+   "read": "source"
+  },
+  {
+   "id": "s6",
+   "title": "If You’re Going Through Hell, Keep Going: A 1943 Dialogue, Not Churchill’s, Luminora Daily",
+   "url": "https://www.luminoradaily.com/journal/if-youre-going-through-hell-keep-going-churchill",
+   "read": "source"
+  },
+  {
+   "id": "s7",
+   "title": "John Randall Dunn, biography page, Hymnary.org",
+   "url": "https://hymnary.org/person/Dunn_JR1",
+   "read": "source"
+  },
+  {
+   "id": "s8",
+   "title": "Did Winston Churchill Really Say That? Answers, The Saturday Evening Post",
+   "url": "https://www.saturdayeveningpost.com/did-winston-churchill-really-say-that-answers/",
+   "read": "source"
+  },
+  {
+   "id": "s9",
+   "title": "Winston Churchill, Report on the War, broadcast of April 27, 1941, ibiblio",
+   "url": "https://ibiblio.org/pha/timeline/410427awp.html",
+   "read": "source"
+  },
+  {
+   "id": "s10",
+   "title": "If You’re Going Through Hell (Before the Devil Even Knows), Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/If_You%27re_Going_Through_Hell_(Before_the_Devil_Even_Knows)",
+   "read": "source"
+  },
+  {
+   "id": "s11",
+   "title": "Garson O’Toole, post to the American Dialect Society mailing list, January 2016",
+   "url": "https://listserv.linguistlist.org/pipermail/ads-l/2016-January/140620.html",
+   "read": "source"
+  },
+  {
+   "id": "s12",
+   "title": "Quotes Falsely Attributed to Winston Churchill, International Churchill Society",
+   "url": "https://winstonchurchill.org/resources/quotes/quotes-falsely-attributed/",
+   "read": "source"
+  },
+  {
+   "id": "s13",
+   "title": "Richard M. Langworth, All the Quotes Churchill Never Said (2: Fanatic to Liberty), November 16, 2018",
+   "url": "https://richardlangworth.com/quotes-churchill-never-said-2",
+   "read": "source"
+  }
+ ],
+ "knit": {
+  "words": [
+   "KEEP",
+   "GOING"
+  ],
+  "motif": "friends",
+  "wool": "sand"
+ },
+ "parts": [
+  {
+   "t": "Winston Churchill said it",
+   "about": "who",
+   "status": "unproven",
+   "truth": "No record of it in 50 million published words by and about him."
+  },
+  {
+   "t": "It was a rallying cry",
+   "about": "event",
+   "status": "unproven",
+   "truth": "The oldest copy found is a friend’s reply to a friend."
+  },
+  {
+   "t": "It dates from the war years",
+   "about": "when",
+   "status": "likely",
+   "truth": "In a way. The oldest copy is from October 1943, in a Boston religious weekly."
+  },
+  {
+   "t": "The wording",
+   "about": "wording",
+   "status": "likely",
+   "truth": "The 1943 reply runs “Well, keep on going. That is no place to stop!”"
+  }
+ ],
+ "asks": {
+  "0": {
+   "q": "Experts checked 50 million words. What did they find?",
+   "options": [
+    "A wartime speech",
+    "A private letter",
+    "Nothing"
+   ],
+   "right": 2
+  },
+  "2": {
+   "q": "When does his name first show up in print beside it?",
+   "options": [
+    "1943",
+    "1965",
+    "1995"
+   ],
+   "right": 2
+  },
+  "4": {
+   "q": "What was the oldest copy printed in?",
+   "options": [
+    "A religious weekly",
+    "A war diary",
+    "A film script"
+   ],
+   "right": 0
+  }
+ },
+ "researched": "January 1, 2027"
+}

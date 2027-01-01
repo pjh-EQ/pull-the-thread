@@ -1,0 +1,37 @@
+name: Send a story to the shelf
+description: Share a story you have traced. It hangs as a candidate until someone else has checked it.
+title: "Thread: "
+labels: ["candidate"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Please send stories that belong to everyone: a famous quote, a study, a fact, a tale.
+        Nothing about a private person, and nothing meant to shame or hurt someone.
+  - type: textarea
+    id: claim
+    attributes:
+      label: What do people say?
+      description: The story, the way people usually tell it.
+    validations:
+      required: true
+  - type: textarea
+    id: trace
+    attributes:
+      label: The trace
+      description: Paste the case file from Pull the Thread here. If you have no trace yet, leave this empty and somebody may pick it up.
+      render: json
+  - type: textarea
+    id: how
+    attributes:
+      label: How did you check it?
+      description: For example, which sources you opened yourself, and what you could not open.
+  - type: checkboxes
+    id: promise
+    attributes:
+      label: Before you send it
+      options:
+        - label: This is not about a private person.
+          required: true
+        - label: I agree to share it under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with my GitHub name as the sender.
+          required: true

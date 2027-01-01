@@ -1,0 +1,688 @@
+{
+ "id": "bamboo",
+ "kind": "Story",
+ "title": "The Patient Bamboo",
+ "claim": "A farmer waters a Chinese bamboo seed for five years and sees nothing. Then, in about six weeks, it shoots up ninety feet.",
+ "credited": "nobody in particular, often Zig Ziglar, Stephen Covey, Les Brown or Joel Weldon",
+ "verdict": {
+  "label": "Two truths, wrongly joined",
+  "line": "Bamboo shoots really do race upward in weeks, but from an established grove. A seedling shows itself early and climbs a little higher every year."
+ },
+ "pulls": [
+  {
+   "kind": "Clue",
+   "date": "Today",
+   "head": [
+    "The story keeps its shape,",
+    "but its numbers keep moving."
+   ],
+   "text": "Some tellers say four years of waiting, others five. The bamboo then climbs eighty or ninety feet in five weeks, six weeks, sixty days or three months. Measurements copied from one real plant would not wander like that.",
+   "status": "documented",
+   "src": [
+    "s1",
+    "s5",
+    "s8",
+    "s10",
+    "s22"
+   ]
+  },
+  {
+   "kind": "Suspect",
+   "date": "1983 to 1997",
+   "head": [
+    "Famous speakers all told it.",
+    "None can be shown to be first."
+   ],
+   "text": "Zig Ziglar, Stephen Covey and Joel Weldon are all credited. A later web page places Ziglar telling it in Amarillo, Texas, in 1983, but it shows no recording. We found no recording or text that settles who began it.",
+   "status": "unproven",
+   "src": [
+    "s4",
+    "s5",
+    "s8",
+    "s11"
+   ]
+  },
+  {
+   "kind": "Twist",
+   "date": "1988",
+   "head": [
+    "The oldest dated copy we found",
+    "has no farmer and no watering."
+   ],
+   "text": "It opens a chapter in a 1988 book for discouraged pastors. The words are credited to S. Truett Cathy, founder of Chick-fil-A. His bamboo seems to do nothing for four years, then rises ninety feet in sixty days.",
+   "status": "documented",
+   "src": [
+    "s1",
+    "s2",
+    "s3"
+   ]
+  },
+  {
+   "kind": "Clue",
+   "date": "1985",
+   "head": [
+    "One real bamboo nearly fits,",
+    "and growers raised it from seed."
+   ],
+   "text": "Moso, a giant Chinese bamboo, can pass eighty feet. In January 1985 the American Bamboo Society described its moso seedlings after about one year in pots. Each pot typically held three to six stems, two to three feet tall.",
+   "status": "documented",
+   "src": [
+    "s12"
+   ]
+  },
+  {
+   "kind": "The source",
+   "date": "2014 to 2016",
+   "head": [
+    "The sudden rise is real.",
+    "It belongs to a whole family."
+   ],
+   "text": "In a mature Chinese moso forest, new shoots averaged 13.26 metres, about 43 feet, within 38 days of emerging. They did not do it alone. Older bamboos sent them stored food through underground stems.",
+   "status": "documented",
+   "src": [
+    "s13"
+   ]
+  },
+  {
+   "kind": "Last twist",
+   "date": "2009",
+   "head": [
+    "Someone measured the five years.",
+    "Nothing was hidden."
+   ],
+   "text": "Chinese researchers followed planted moso seedlings for five years. Average heights were 0.66, 1.85, 4.0, 6.7 and 7.9 metres. By the year of the supposed miracle, the bamboo already stood about 26 feet tall.",
+   "status": "documented",
+   "src": [
+    "s14"
+   ]
+  }
+ ],
+ "original": {
+  "name": "S. Truett Cathy, quoted by Kevin A. Miller (oldest dated copy found, not a proven origin)",
+  "date": "1988",
+  "place": "United States",
+  "who": "S. Truett Cathy (1921 to 2014) opened a small diner near Atlanta in 1946 and the first Chick-fil-A in 1967. He also taught Sunday school for more than fifty years. Kevin A. Miller wrote the book that quotes him.",
+  "scene": "The Secrets of Staying Power was volume 14 of the Leadership Library, published by Christianity Today. The bamboo passage stands at the head of a chapter called I Can’t See Any Progress, written for pastors who feel stuck.",
+  "why": "The quotation encourages people whose steady work shows no result yet. It says effort in the right things will be rewarded in time. The book gives no source for the quotation, so we cannot say where Cathy got it.",
+  "really": "The plant seems to do nothing for four years and rises ninety feet in sixty days in the fifth. It then asks whether the growth took six weeks or five years. It mentions no farmer, seed, water, fertilizer or roots.",
+  "src": [
+   "s1",
+   "s2",
+   "s3"
+  ]
+ },
+ "nodes": [
+  {
+   "id": "n1",
+   "from": null,
+   "also": [],
+   "date": "1960",
+   "title": "The record shoot",
+   "text": "Bamboo scientist Koichiro Ueda reported a moso shoot that grew 119 centimetres in 24 hours near Kyoto. Later botany papers still cite this figure.",
+   "change": "",
+   "role": "origin",
+   "link": "documented",
+   "src": [
+    "s15",
+    "s16"
+   ]
+  },
+  {
+   "id": "n2",
+   "from": "n1",
+   "also": [],
+   "date": "1973",
+   "title": "A magazine marvels",
+   "text": "Awake! magazine told general readers that bamboo can grow four feet in a day and that most of it finishes growing in sixty days. It described no years of waiting for a seed.",
+   "change": "The growth record reaches a popular audience",
+   "role": "version",
+   "link": "likely",
+   "src": [
+    "s17"
+   ]
+  },
+  {
+   "id": "n3",
+   "from": null,
+   "also": [],
+   "date": "1983, claimed later",
+   "title": "Ziglar in Amarillo?",
+   "text": "A 2018 web page credits the five-year version to a talk Zig Ziglar gave in Amarillo, Texas, in 1983. It shows no recording or transcript, so the date is unconfirmed.",
+   "change": "",
+   "role": "version",
+   "link": "unproven",
+   "src": [
+    "s4"
+   ]
+  },
+  {
+   "id": "n4",
+   "from": "n2",
+   "also": [
+    {
+     "from": "n3",
+     "link": "unproven"
+    }
+   ],
+   "date": "1988",
+   "title": "Oldest dated copy found",
+   "text": "A book for pastors quotes S. Truett Cathy. The Chinese bamboo seems to do nothing for four years, then rises ninety feet in sixty days.",
+   "change": "Four years of nothing become a lesson",
+   "role": "origin",
+   "link": "unproven",
+   "src": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "id": "n5",
+   "from": "n3",
+   "also": [
+    {
+     "from": "n4",
+     "link": "unproven"
+    }
+   ],
+   "date": "1993",
+   "title": "Water it every year",
+   "text": "Zig Ziglar’s audio program How to Stay Motivated is credited with this version. People water and fertilize for five years, and skipping one year would have meant no tree.",
+   "change": "Care is added, and a price for quitting",
+   "role": "version",
+   "link": "likely",
+   "src": [
+    "s5",
+    "s6"
+   ]
+  },
+  {
+   "id": "n6",
+   "from": "n4",
+   "also": [
+    {
+     "from": "n5",
+     "link": "unproven"
+    }
+   ],
+   "date": "1996",
+   "title": "The church growth version",
+   "text": "Rick Warren used it in The Purpose Driven Church. The sprout shows nothing for four or five years, then reaches ninety feet in six weeks.",
+   "change": "Waiting blurs to four or five years",
+   "role": "version",
+   "link": "unproven",
+   "src": [
+    "s9"
+   ]
+  },
+  {
+   "id": "n7",
+   "from": "n4",
+   "also": [],
+   "date": "1996",
+   "title": "The name falls off",
+   "text": "Preaching Today offers the story as a ready illustration. The four years, ninety feet and sixty days of the 1988 copy are all there, with no mention of Cathy.",
+   "change": "The speaker’s name disappears",
+   "role": "version",
+   "link": "likely",
+   "src": [
+    "s7"
+   ]
+  },
+  {
+   "id": "n8",
+   "from": "n4",
+   "also": [],
+   "date": "1997",
+   "title": "Covey goes underground",
+   "text": "Stephen Covey put it in The 7 Habits of Highly Effective Families. A tiny shoot shows from a bulb while a wide root system grows unseen. The height is eighty feet.",
+   "change": "Hidden roots now explain the wait",
+   "role": "version",
+   "link": "unproven",
+   "src": [
+    "s8",
+    "s18"
+   ]
+  },
+  {
+   "id": "n9",
+   "from": "n4",
+   "also": [],
+   "date": "By 1998",
+   "title": "Enter the farmer",
+   "text": "On Teams, by Ron Archer and Janet Bond Wood, tells of a farmer who tends a seed daily for four years. Ninety feet arrive in the third month of year five.",
+   "change": "A patient farmer becomes the hero",
+   "role": "version",
+   "link": "unproven",
+   "src": [
+    "s10"
+   ]
+  },
+  {
+   "id": "n10",
+   "from": "n9",
+   "also": [],
+   "date": "October 1998",
+   "title": "A magazine checks it",
+   "text": "Fast Company took up the parable after a reader asked about it. Gib Cooper of the American Bamboo Society pointed out that bamboo is a grass and not a tree.",
+   "change": "Experts test the story",
+   "role": "correction",
+   "link": "documented",
+   "src": [
+    "s10"
+   ]
+  },
+  {
+   "id": "n11",
+   "from": null,
+   "also": [
+    {
+     "from": "n5",
+     "link": "unproven"
+    }
+   ],
+   "date": "By 2008",
+   "title": "Weldon names the plant",
+   "text": "A 2008 column credits speaker Joel Weldon, by way of the book The Sower’s Seeds. Here the plant is moso, growing about 2.5 feet a day to ninety feet in six weeks.",
+   "change": "",
+   "role": "version",
+   "link": "likely",
+   "src": [
+    "s11",
+    "s19"
+   ]
+  },
+  {
+   "id": "n12",
+   "from": null,
+   "also": [],
+   "date": "2009",
+   "title": "Five years, measured",
+   "text": "Chinese researchers published heights for moso grown from seed. The average rose every year, from 0.66 metres to 7.9 metres, over five recorded years.",
+   "change": "",
+   "role": "correction",
+   "link": "documented",
+   "src": [
+    "s14"
+   ]
+  },
+  {
+   "id": "n13",
+   "from": "n8",
+   "also": [],
+   "date": "By 2021",
+   "title": "China’s bamboo law",
+   "text": "In Chinese retellings, moso grows three centimetres in four years, then thirty centimetres a day to fifteen metres in six weeks. A bamboo institute’s article answered that seedlings pass ten centimetres within weeks.",
+   "change": "Metric numbers and a new name",
+   "role": "living",
+   "link": "unproven",
+   "src": [
+    "s20"
+   ]
+  },
+  {
+   "id": "n14",
+   "from": "n8",
+   "also": [
+    {
+     "from": "n5",
+     "link": "likely"
+    }
+   ],
+   "date": "2026",
+   "title": "Still climbing",
+   "text": "A self-help site tells it with four silent years and eighty feet in six weeks. The moral has become building your own unseen foundation.",
+   "change": "Now about personal success",
+   "role": "living",
+   "link": "likely",
+   "src": [
+    "s21"
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "date": "1988",
+   "where": "The Secrets of Staying Power, quoting S. Truett Cathy",
+   "text": "Chinese bamboo seems to do nothing for four years. In the fifth it shoots up ninety feet in sixty days.",
+   "changed": "Oldest dated copy found"
+  },
+  {
+   "date": "1993",
+   "where": "Credited to Zig Ziglar’s audio program How to Stay Motivated",
+   "text": "They water and fertilize it every year. Ninety feet come in six weeks, or was it five years?",
+   "changed": "Yearly care that must never stop"
+  },
+  {
+   "date": "1997",
+   "where": "Stephen Covey, The 7 Habits of Highly Effective Families",
+   "text": "For four years only a tiny shoot shows while roots spread below. In year five it reaches eighty feet.",
+   "changed": "Roots do the secret work"
+  },
+  {
+   "date": "By 1998",
+   "where": "On Teams, described in Fast Company",
+   "text": "A farmer tends a seed every day for four years. In the third month of year five it becomes ninety feet tall.",
+   "changed": "The farmer arrives"
+  },
+  {
+   "date": "By 2008",
+   "where": "Credited to Joel Weldon in an online column",
+   "text": "The moso bamboo spends five years on unseen roots, then grows about two and a half feet a day for six weeks.",
+   "changed": "The plant gets a species name"
+  },
+  {
+   "date": "By 2021",
+   "where": "The bamboo law, in Chinese",
+   "text": "Moso grows three centimetres in four years, then thirty centimetres a day, reaching fifteen metres in six weeks.",
+   "changed": "Metric numbers, called a law"
+  }
+ ],
+ "wonder": {
+  "head": [
+   "A bamboo shoot can grow",
+   "nearly four feet in a day."
+  ],
+  "text": "The record for moso is 119 centimetres in 24 hours. A young shoot manages its sprint because older bamboos around it share their stored food through underground stems. The real secret is less about waiting alone and more about being connected.",
+  "src": [
+   "s13",
+   "s15",
+   "s16"
+  ]
+ },
+ "findings": [
+  {
+   "claim": "The oldest dated copy we found is from 1988.",
+   "evidence": "The chapter opens with the quotation credited to S. Truett Cathy and carries a 1988 copyright line. A book catalogue also dates the book to 1988.",
+   "conf": "High",
+   "src": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "claim": "Who told it first is not known.",
+   "evidence": "Ziglar, Weldon, Covey and Les Brown are all linked to it. The 1983 Ziglar date rests on one later web page with no recording.",
+   "conf": "High",
+   "src": [
+    "s4",
+    "s5",
+    "s8",
+    "s11",
+    "s22"
+   ]
+  },
+  {
+   "claim": "Moso seedlings do not stay hidden for four or five years.",
+   "evidence": "Pots held stems two to three feet tall after about one year. In a Chinese study, the average height passed four metres in the third recorded year.",
+   "conf": "High",
+   "src": [
+    "s12",
+    "s14"
+   ]
+  },
+  {
+   "claim": "Seedlings do start small.",
+   "evidence": "A 2023 paper says the first stem reaches about 15 centimetres and that seedlings grow very slowly. This may be a seed of truth in the story.",
+   "conf": "High",
+   "src": [
+    "s23"
+   ]
+  },
+  {
+   "claim": "Established moso shoots really do rise in weeks.",
+   "evidence": "Measured shoots averaged 13.26 metres within 38 days. The highest one-day record reported is 119 centimetres.",
+   "conf": "High",
+   "src": [
+    "s13",
+    "s16"
+   ]
+  },
+  {
+   "claim": "Underground growth over years is partly true.",
+   "evidence": "Moso seedlings form new underground stem systems after two to three years. Larger bamboos may need six to ten years before they can support mature shoots.",
+   "conf": "High",
+   "src": [
+    "s16",
+    "s24"
+   ]
+  },
+  {
+   "claim": "Ninety feet in six weeks, from a seed in its fifth year, is not supported.",
+   "evidence": "The tallest stem recorded at five years in the Chinese study was 9.8 metres, about 32 feet. We found no study showing the jump in the story.",
+   "conf": "Medium",
+   "src": [
+    "s14"
+   ]
+  }
+ ],
+ "open": [
+  "Whether Zig Ziglar really told it in Amarillo in 1983, which would make it at least five years older than our oldest dated copy.",
+  "Whether Joel Weldon told it earlier. A 1981 recording of one of his programs is online, but it has no transcript and we did not hear it.",
+  "Where S. Truett Cathy got the story. The 1988 book gives no source for it.",
+  "How fast seedlings usually climb. The five-year study planted seedlings already a year old and does not name its site. A newsletter index lists a 1987 item on moso seedlings in China still small at twelve years, which we did not find online.",
+  "Whether any old Chinese folk tale lies behind it. We found none, but our search of Chinese sources was short."
+ ],
+ "method": "We searched for dated tellings, then for botany on moso seedlings and shoots. Pages were read through an extraction tool. Large newspaper and book archives could not be searched, so older copies may exist. Ziglar, Covey, Warren and On Teams were read only as excerpts on other pages, and Fast Company’s article loaded only in part.",
+ "sources": [
+  {
+   "id": "s1",
+   "title": "Kevin A. Miller, I Can’t See Any Progress, chapter of The Secrets of Staying Power, copyright 1988, posted by Christianity Today",
+   "url": "https://christianitytoday.com/2004/05/i-cant-see-any-progress",
+   "read": "source"
+  },
+  {
+   "id": "s2",
+   "title": "Logos, catalogue page for Kevin A. Miller, The Secrets of Staying Power, Leadership Library volume 14, 1988",
+   "url": "https://www.logos.com/product/1605/the-secrets-of-staying-power",
+   "read": "source"
+  },
+  {
+   "id": "s3",
+   "title": "New Georgia Encyclopedia, Truett Cathy (1921 to 2014)",
+   "url": "https://www.georgiaencyclopedia.org/articles/business-economy/truett-cathy-1921-2014/",
+   "read": "source"
+  },
+  {
+   "id": "s4",
+   "title": "FCA Ministers, post crediting the story to a 1983 Zig Ziglar talk in Amarillo, April 26, 2018",
+   "url": "https://fcaministers.com/?p=7244",
+   "read": "source"
+  },
+  {
+   "id": "s5",
+   "title": "Zig Ziglar, How to Stay Motivated: Developing the Qualities of Success, quotation as posted on Bible Portal",
+   "url": "https://www.bibleportal.com/bible-quote/but-did-it-grow-ninety-feet-in-six-weeks-or-was-it-ninety-feet-in-five-years-you-think-about",
+   "read": "secondhand"
+  },
+  {
+   "id": "s6",
+   "title": "Ziglar.com, product page for How to Stay Motivated, volume 1, copyright 1993",
+   "url": "https://www.ziglar.com/?p=2751",
+   "read": "source"
+  },
+  {
+   "id": "s7",
+   "title": "Preaching Today, Delayed Growth, sermon illustration, dated May 1996 by its web address",
+   "url": "https://www.preachingtoday.com/illustrations/1996/may/1455.html",
+   "read": "source"
+  },
+  {
+   "id": "s8",
+   "title": "Stephen R. Covey, The 7 Habits of Highly Effective Families, pages 22 to 23, excerpt posted on a reader’s blog",
+   "url": "https://preslaysa.com/?p=2765",
+   "read": "secondhand"
+  },
+  {
+   "id": "s9",
+   "title": "Rick Warren, The Purpose Driven Church, 1996, pages 393 to 394, excerpt on Stories for Speakers and Writers, 2008",
+   "url": "https://storiesforspeakers.blogspot.com/2008/09/amazing-chinese-bamboo-tree.html",
+   "read": "secondhand"
+  },
+  {
+   "id": "s10",
+   "title": "Lisa Chadderdon, The Big Bamboozle, Fast Company, October 31, 1998 (opening part read)",
+   "url": "https://www.fastcompany.com/35813/big-bamboozle",
+   "read": "source"
+  },
+  {
+   "id": "s11",
+   "title": "Our Lady of Weight Loss column, Beliefnet, February 24, 2008, crediting Joel Weldon and The Sower’s Seeds",
+   "url": "https://beliefnet.com/columnists/ourladyofweightloss/?p=22",
+   "read": "source"
+  },
+  {
+   "id": "s12",
+   "title": "American Bamboo Society Newsletter, volume 6, number 1, January 1985",
+   "url": "https://www.bamboo.org/_pdfs/ABS_newsletter_archive/ABS%20Newsletter%20Vol%2006%20%281985%29.pdf",
+   "read": "source"
+  },
+  {
+   "id": "s13",
+   "title": "Song and others, Dynamic allocation and transfer of non-structural carbohydrates in Moso bamboo, Scientific Reports, 2016",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4867622",
+   "read": "source"
+  },
+  {
+   "id": "s14",
+   "title": "Zeng Qingbin, Yang Zhuping and Gu Guodong, Growth and development of moso bamboo stands raised from seed (in Chinese), posted May 18, 2009",
+   "url": "https://www.eco.gov.cn/news_info/14516.html",
+   "read": "source"
+  },
+  {
+   "id": "s15",
+   "title": "Y. Fujii, Chemical Analyses of Mosochiku during Elongation Growth, Kyoto University thesis, 1995, citing Ueda 1960",
+   "url": "https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/0acc176c-4196-499c-8a33-0d1f23ca283b/content",
+   "read": "source"
+  },
+  {
+   "id": "s16",
+   "title": "Werger, Li, Zhong and During, Groves of the Giant Bamboo in Subtropical China, Berichte der Reinhold-Tüxen-Gesellschaft 12, 2000",
+   "url": "https://www.zobodat.at/pdf/Ber-Reinh-Tuexen-Ges_12_0241-0252.pdf",
+   "read": "source"
+  },
+  {
+   "id": "s17",
+   "title": "Bamboo: Asia’s Towering Grass, Awake!, January 8, 1973, pages 22 to 24",
+   "url": "https://wol.jw.org/en/wol/d/r1/lp-e/101973006",
+   "read": "source"
+  },
+  {
+   "id": "s18",
+   "title": "Uintah County Library, catalogue record for Covey, The 7 Habits of Highly Effective Families, Golden Books, 1997",
+   "url": "https://catalog.uintahlibrary.org/Record/18247",
+   "read": "source"
+  },
+  {
+   "id": "s19",
+   "title": "Principal’s News, a school newsletter crediting the moso story to Joel Weldon, June 20, 2025",
+   "url": "https://spbgrok.catholic.edu.au/cmsb/uploads/week-9-newsletter_.pdf",
+   "read": "source"
+  },
+  {
+   "id": "s20",
+   "title": "China Lianzhu bamboo research institute, The bamboo law legend from a scientific view (in Chinese), Sohu, June 1, 2021",
+   "url": "https://www.sohu.com/a/469765892_121138412",
+   "read": "source"
+  },
+  {
+   "id": "s21",
+   "title": "Develop Good Habits, The Chinese Bamboo Tree Story, October 27, 2026",
+   "url": "https://www.developgoodhabits.com/chinese-bamboo-tree/",
+   "read": "source"
+  },
+  {
+   "id": "s22",
+   "title": "Blog transcript of Les Brown telling the story, posted September 9, 2018",
+   "url": "https://abiywakumadinsa.blogspot.com/2018/09/the-chinese-bamboo-tree-les-brown.html",
+   "read": "source"
+  },
+  {
+   "id": "s23",
+   "title": "Li and others, Transcriptomic Complexity of Culm Growth in Moso Bamboo, International Journal of Molecular Sciences, 2023",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10138756/",
+   "read": "source"
+  },
+  {
+   "id": "s24",
+   "title": "Pennisi, Growing Bamboo in Georgia, University of Georgia Extension, 2023",
+   "url": "https://fieldreport.caes.uga.edu/publications/b1357/growing-bamboo-in-georgia/",
+   "read": "source"
+  },
+  {
+   "id": "s25",
+   "title": "Internet Archive, 1981 cassette Elephants Don’t Bite by Joel Weldon",
+   "url": "https://archive.org/details/1981-cassette-o-elephants-dont-bite-by-joel-weldon",
+   "read": "source"
+  },
+  {
+   "id": "s26",
+   "title": "American Bamboo Society, newsletter index",
+   "url": "https://www.bamboo.org/_pdfs/INDEX%2C%20ABS%20newsletter.pdf",
+   "read": "source"
+  }
+ ],
+ "knit": {
+  "words": [
+   "BE",
+   "PATIENT"
+  ],
+  "motif": "panda",
+  "wool": "sand"
+ },
+ "parts": [
+  {
+   "t": "Nothing shows for five years",
+   "about": "event",
+   "status": "unproven",
+   "truth": "Seedlings show early. In one study they averaged 1.85 metres by the second recorded year."
+  },
+  {
+   "t": "Then ninety feet in six weeks",
+   "about": "numbers",
+   "status": "likely",
+   "truth": "Established groves do send up shoots that fast, about 43 feet in 38 days in one forest. Seedlings do not."
+  },
+  {
+   "t": "The farmer waters it daily",
+   "about": "event",
+   "status": "unproven",
+   "truth": "The farmer arrives by 1998. The oldest copy has no farmer and no water."
+  },
+  {
+   "t": "It is an old Chinese story",
+   "about": "who",
+   "status": "unproven",
+   "truth": "The oldest dated copy we found is an American book from 1988."
+  }
+ ],
+ "asks": {
+  "2": {
+   "q": "Who is quoted in the oldest dated copy we found?",
+   "options": [
+    "A Chinese poet",
+    "The founder of Chick-fil-A",
+    "A botanist"
+   ],
+   "right": 1
+  },
+  "4": {
+   "q": "How tall did new shoots get in 38 days, in a real forest?",
+   "options": [
+    "About 4 feet",
+    "About 43 feet",
+    "About 90 feet"
+   ],
+   "right": 1
+  },
+  "5": {
+   "q": "By year five, how tall were real seedlings?",
+   "options": [
+    "Still hidden",
+    "Knee high",
+    "About 26 feet"
+   ],
+   "right": 2
+  }
+ },
+ "researched": "January 1, 2027"
+}

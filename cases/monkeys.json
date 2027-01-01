@@ -1,0 +1,581 @@
+{
+ "id": "monkeys",
+ "kind": "Study",
+ "title": "Five Monkeys",
+ "claim": "Five monkeys, a ladder, bananas and cold water. Long after the water stops and every monkey has been replaced, they still attack anyone who climbs.",
+ "credited": "an experiment nobody names, and since 2010 G. R. Stephenson, 1967",
+ "verdict": {
+  "label": "Real study, other story",
+  "line": "A real 1967 monkey study exists, with no ladder, no bananas and no water. No document shows that the famous version ever took place."
+ },
+ "pulls": [
+  {
+   "kind": "Clue",
+   "date": "1994 to today",
+   "head": [
+    "Count the monkeys in each telling.",
+    "The number will not sit still."
+   ],
+   "text": "Older copies have four monkeys and a pole, then five apes and some stairs. The ladder turns up later still. Details copied from one real experiment should not wander like that.",
+   "status": "documented",
+   "src": [
+    "s8",
+    "s9",
+    "s12"
+   ]
+  },
+  {
+   "kind": "Suspect",
+   "date": "2010",
+   "head": [
+    "A scientist finally gets named.",
+    "It took until 2010."
+   ],
+   "text": "On April 20, 2010 a programmer posted a note joining the story to a paper by G. R. Stephenson. The story had already been going round for at least 16 years without that name.",
+   "status": "documented",
+   "src": [
+    "s14"
+   ]
+  },
+  {
+   "kind": "Twist",
+   "date": "1967",
+   "head": [
+    "So we read the paper itself.",
+    "There is no ladder in it."
+   ],
+   "text": "Eight young rhesus monkeys met in pairs, with plastic kitchen utensils. Touch one and you got a puff of air. There is no ladder, no banana, no cold water, and nobody is replaced one at a time.",
+   "status": "documented",
+   "src": [
+    "s1"
+   ]
+  },
+  {
+   "kind": "Clue",
+   "date": "1967, page 284",
+   "head": [
+    "Once, one monkey pulled another away.",
+    "That is as close as it gets."
+   ],
+   "text": "In one sequence a male “grabbed the naive subject by the flanks and pulled him away.” Of eight sequences, caution spread in three, wore off in three, and two were unclear.",
+   "status": "documented",
+   "src": [
+    "s1"
+   ]
+  },
+  {
+   "kind": "The source",
+   "date": "1994",
+   "head": [
+    "The oldest telling we found",
+    "is in a business book."
+   ],
+   "text": "Gary Hamel and C. K. Prahalad told it in Competing for the Future, with four monkeys, a pole and a shower. Their source was “a friend of ours”. The friend has never been named.",
+   "status": "documented",
+   "src": [
+    "s8"
+   ]
+  },
+  {
+   "kind": "Last twist",
+   "date": "1972",
+   "head": [
+    "Someone did swap them one by one.",
+    "The fear faded."
+   ],
+   "text": "Emil Menzel and colleagues kept replacing the most experienced of three chimpanzees with a newcomer. At first none dared to go near two strange objects. In later groups, nearly all of them did.",
+   "status": "likely",
+   "src": [
+    "s5",
+    "s6"
+   ]
+  }
+ ],
+ "original": {
+  "name": "G. R. Stephenson, Cultural acquisition of a specific learned response among rhesus monkeys",
+  "date": "1967",
+  "place": "University of Wisconsin, Madison",
+  "who": "Gordon R. Stephenson worked in the zoology department at Wisconsin. The paper thanks John T. Emlen, Harry F. Harlow and the staff of the Primate Laboratory. Some retellings credit Harlow with the experiment, but his part here is a line of thanks.",
+  "scene": "Scientists were asking whether animals can pass on habits. The paper opens with baboons that kept fleeing cars eight months after two of their troop were shot, though few of them can have seen it happen.",
+  "why": "Stephenson wanted to know whether one monkey’s learned fear of an object could leave a lasting mark on a second monkey that had never been punished.",
+  "really": "Sometimes. All three pairs in which caution spread were male, and all three in which it wore off were female. Stephenson warned that the sample was small and that “no sharp sex difference should be inferred.”",
+  "src": [
+   "s1"
+  ]
+ },
+ "nodes": [
+  {
+   "id": "n1",
+   "from": null,
+   "also": [],
+   "date": "1917",
+   "title": "Köhler’s climbing apes",
+   "text": "Wolfgang Köhler studies problem solving in chimpanzees on Tenerife, including climbing for hanging bananas.",
+   "change": "",
+   "role": "origin",
+   "link": "documented",
+   "src": [
+    "s4"
+   ]
+  },
+  {
+   "id": "n2",
+   "from": null,
+   "also": [],
+   "date": "1961",
+   "title": "People swapped one by one",
+   "text": "Robert Jacobs and Donald Campbell plant a false belief in small groups of people, then replace the members one at a time. The belief fades.",
+   "change": "",
+   "role": "origin",
+   "link": "documented",
+   "src": [
+    "s3"
+   ]
+  },
+  {
+   "id": "n3",
+   "from": null,
+   "also": [],
+   "date": "1967",
+   "title": "Stephenson’s pairs of monkeys",
+   "text": "Eight rhesus monkeys, met two at a time, plastic utensils and puffs of air. Caution spreads in three of eight sequences.",
+   "change": "",
+   "role": "origin",
+   "link": "documented",
+   "src": [
+    "s1"
+   ]
+  },
+  {
+   "id": "n4",
+   "from": null,
+   "also": [],
+   "date": "1972",
+   "title": "Menzel’s chimpanzees",
+   "text": "Young chimpanzees are swapped through groups of three. Their fear of strange objects fades as newcomers arrive.",
+   "change": "",
+   "role": "origin",
+   "link": "likely",
+   "src": [
+    "s5",
+    "s6"
+   ]
+  },
+  {
+   "id": "n5",
+   "from": null,
+   "also": [
+    {
+     "from": "n1",
+     "link": "unproven"
+    },
+    {
+     "from": "n2",
+     "link": "unproven"
+    }
+   ],
+   "date": "Before 1994",
+   "title": "“A friend of ours”",
+   "text": "Someone tells the story to two business authors. They never name the person, and no older copy has been found.",
+   "change": "",
+   "role": "origin",
+   "link": "unproven",
+   "src": [
+    "s8"
+   ]
+  },
+  {
+   "id": "n6",
+   "from": "n5",
+   "also": [],
+   "date": "1994",
+   "title": "A business book tells it",
+   "text": "Four monkeys, a tall pole, and a shower that wets only the climber. The others yank the newcomer down.",
+   "change": "First copy found in print",
+   "role": "origin",
+   "link": "documented",
+   "src": [
+    "s8"
+   ]
+  },
+  {
+   "id": "n7",
+   "from": "n6",
+   "also": [],
+   "date": "About 1999",
+   "title": "Copied word for word",
+   "text": "The 1994 wording turns up again in a church leadership book. It is one of several books with that text.",
+   "change": "Nothing. The same words, a new pulpit",
+   "role": "deadend",
+   "link": "likely",
+   "src": [
+    "s11"
+   ]
+  },
+  {
+   "id": "n8",
+   "from": "n6",
+   "also": [],
+   "date": "May 8, 1998",
+   "title": "Five apes and some stairs",
+   "text": "An online magazine for Atari computer fans runs it as a joke. Everyone is soaked, newcomers are beaten, and the famous last line arrives.",
+   "change": "Five apes, stairs, cold water for all",
+   "role": "version",
+   "link": "likely",
+   "src": [
+    "s9"
+   ]
+  },
+  {
+   "id": "n9",
+   "from": "n8",
+   "also": [],
+   "date": "October 5, 1999",
+   "title": "A columnist cannot verify it",
+   "text": "David Gardner of the Motley Fool prints a forwarded email with five monkeys and says nobody could confirm the study.",
+   "change": "Apes become monkeys",
+   "role": "version",
+   "link": "documented",
+   "src": [
+    "s12"
+   ]
+  },
+  {
+   "id": "n10",
+   "from": "n8",
+   "also": [],
+   "date": "January 2001",
+   "title": "Folklore fans ask for proof",
+   "text": "Readers of a folklore newsgroup ask for a source. Nobody has one. One of them bets on a corporate trainer.",
+   "change": "Asks where it came from",
+   "role": "correction",
+   "link": "documented",
+   "src": [
+    "s13"
+   ]
+  },
+  {
+   "id": "n11",
+   "from": "n9",
+   "also": [
+    {
+     "from": "n3",
+     "link": "documented"
+    }
+   ],
+   "date": "April 20, 2010",
+   "title": "Stephenson gets attached",
+   "text": "A programmer’s note quotes a 1976 summary of Stephenson’s paper. It is the oldest pairing found of the story and the study.",
+   "change": "The story gains a scientist",
+   "role": "version",
+   "link": "documented",
+   "src": [
+    "s14"
+   ]
+  },
+  {
+   "id": "n12",
+   "from": "n11",
+   "also": [],
+   "date": "March 20, 2012",
+   "title": "A primatologist says no",
+   "text": "Dario Maestripieri writes that the experiment as told “never happened”, and prints a colleague’s view that it blends several real studies.",
+   "change": "Checked by specialists",
+   "role": "correction",
+   "link": "documented",
+   "src": [
+    "s15"
+   ]
+  },
+  {
+   "id": "n13",
+   "from": "n11",
+   "also": [],
+   "date": "Today",
+   "title": "Five monkeys and a ladder",
+   "text": "Told in talks and posts about company culture, now with a ladder and freezing water, and usually with no reference at all.",
+   "change": "The stairs become a ladder",
+   "role": "living",
+   "link": "documented",
+   "src": [
+    "s16"
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "date": "1994",
+   "where": "Competing for the Future",
+   "text": "Four monkeys. A tall pole. A shower wets only the climber. The others yank the newcomer down.",
+   "changed": "The oldest copy we found"
+  },
+  {
+   "date": "May 1998",
+   "where": "ST Report, an online magazine",
+   "text": "Five apes. Stairs. Cold water for everyone. Newcomers are attacked and beaten, because that is “the way it’s always been around here”.",
+   "changed": "Apes, stairs, beatings, and the last line"
+  },
+  {
+   "date": "October 1999",
+   "where": "A Motley Fool column",
+   "text": "Five monkeys. Stairs. Cold water for all. The last line is also given as how company policy begins.",
+   "changed": "Apes turn back into monkeys"
+  },
+  {
+   "date": "2011",
+   "where": "Blog posts",
+   "text": "Five monkeys. Ice cold water sprayed on the others. Asked for a source, a teller now answers: Stephenson, 1967.",
+   "changed": "A real scientist’s name"
+  },
+  {
+   "date": "Today",
+   "where": "Talks and social posts",
+   "text": "Five monkeys. A ladder. Freezing water on the others. Attacks.",
+   "changed": "The ladder"
+  }
+ ],
+ "wonder": {
+  "head": [
+   "Chimpanzees really were swapped, one by one.",
+   "They became braver."
+  ],
+  "text": "In 1972, three chimpanzees were too scared to go near two strange objects. Newcomers kept replacing the old hands. By the later groups, nearly all of them walked right up. The real experiment ends with courage spreading.",
+  "src": [
+   "s5",
+   "s6"
+  ]
+ },
+ "findings": [
+  {
+   "claim": "The 1967 study is real, and it is about caution passing between monkeys.",
+   "evidence": "All ten pages were read from a scan of the printed volume.",
+   "conf": "High",
+   "src": [
+    "s1"
+   ]
+  },
+  {
+   "claim": "It has no ladder, food, water, group or chain of replacements.",
+   "evidence": "The methods are on pages 280 to 281.",
+   "conf": "High",
+   "src": [
+    "s1"
+   ]
+  },
+  {
+   "claim": "The oldest dated telling found is from 1994.",
+   "evidence": "Read in the 1996 paperback, pages 55 to 56. Two earlier investigators reached the same book.",
+   "conf": "Medium",
+   "src": [
+    "s8",
+    "s17"
+   ]
+  },
+  {
+   "claim": "The modern version was complete by May 8, 1998.",
+   "evidence": "Read in ST Report No. 1418, which prints its date.",
+   "conf": "High",
+   "src": [
+    "s9"
+   ]
+  },
+  {
+   "claim": "The 1998 version is a rewrite of the 1994 one.",
+   "evidence": "Same plot and order, nothing older found, but no document connects them.",
+   "conf": "Medium",
+   "src": [
+    "s8",
+    "s9"
+   ]
+  },
+  {
+   "claim": "Stephenson’s name joined the story around 2010.",
+   "evidence": "The earliest pairing found is April 20, 2010. Older web pages may have vanished.",
+   "conf": "Medium",
+   "src": [
+    "s14"
+   ]
+  },
+  {
+   "claim": "The study inspired the story.",
+   "evidence": "They share a theme and nothing else we can show.",
+   "conf": "Low",
+   "src": [
+    "s1",
+    "s8"
+   ]
+  },
+  {
+   "claim": "The famous experiment was ever run.",
+   "evidence": "No paper, laboratory, date or researcher has been produced.",
+   "conf": "Low",
+   "src": [
+    "s13",
+    "s15"
+   ]
+  }
+ ],
+ "open": [
+  "Who the friend was. A name would reopen the trail before 1994.",
+  "Whether anyone printed it earlier. Training manuals and speeches of the 1970s and 1980s are poorly covered online.",
+  "Who turned four monkeys and a pole into five apes and stairs between 1994 and 1998.",
+  "The 1961 and 1972 experiments are described here from later reviews, not from the original papers."
+ ],
+ "method": "Searched forward from the 1967 paper and backward from today’s wording on January 1, 2027, including full text search of the Internet Archive. One long discussion on Skeptics Stack Exchange could not be opened.",
+ "sources": [
+  {
+   "id": "s1",
+   "title": "G. R. Stephenson, Cultural acquisition of a specific learned response among rhesus monkeys, in Progress in Primatology, 1967, pages 279 to 288",
+   "url": "https://erikbuys.wordpress.com/wp-content/uploads/2012/04/cultural-acquisition-of-a-specific-learned-response-among-rhesus-monkeys-gordon-r-stephenson.pdf",
+   "read": "source"
+  },
+  {
+   "id": "s3",
+   "title": "R. C. Jacobs and D. T. Campbell, 1961, as described in M. K. MacNeil and M. Sherif, Norm change over subject generations, 1976",
+   "url": "https://brocku.ca/MeadProject/Sherif/Sherif_1976a.html",
+   "read": "secondhand"
+  },
+  {
+   "id": "s4",
+   "title": "Wolfgang Köhler, The Mentality of Apes, 1917, English edition 1925 (known through later accounts)",
+   "url": "",
+   "read": "secondhand"
+  },
+  {
+   "id": "s5",
+   "title": "E. W. Menzel and others, 1972, as described in A. Whiten and A. Mesoudi, review of social diffusion experiments, 2008",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2607342/",
+   "read": "secondhand"
+  },
+  {
+   "id": "s6",
+   "title": "The same study, as described in A. Whiten, review of cultural evolution in animals, 2019",
+   "url": "https://gwern.net/doc/culture/2019-whiten.pdf",
+   "read": "secondhand"
+  },
+  {
+   "id": "s8",
+   "title": "G. Hamel and C. K. Prahalad, Competing for the Future, 1994 (read in the 1996 paperback, pages 55 to 56)",
+   "url": "https://books.google.com/books?id=SE2v2aSo1jQC",
+   "read": "source"
+  },
+  {
+   "id": "s9",
+   "title": "ST Report No. 1418, May 8, 1998",
+   "url": "https://archive.org/details/st-report-1418",
+   "read": "source"
+  },
+  {
+   "id": "s11",
+   "title": "Leonard Sweet, AquaChurch, 1999 (search excerpt)",
+   "url": "https://openlibrary.org/works/OL28865W",
+   "read": "secondhand"
+  },
+  {
+   "id": "s12",
+   "title": "David Gardner, Five Monkeys, The Motley Fool, October 5, 1999",
+   "url": "https://www.fool.com/archive/portfolios/rulebreaker/1999/10/05/five-monkeys.aspx",
+   "read": "source"
+  },
+  {
+   "id": "s13",
+   "title": "alt.folklore.science, January 19 to 26, 2001",
+   "url": "https://groups.google.com/g/alt.folklore.science/c/z3M9W4C0jbY/m/mQEJMdWAdBQJ",
+   "read": "source"
+  },
+  {
+   "id": "s14",
+   "title": "Dave Thomas, GitHub note quoting B. G. Galef on Stephenson, April 20, 2010",
+   "url": "https://gist.github.com/pragdave/371962",
+   "read": "source"
+  },
+  {
+   "id": "s15",
+   "title": "Dario Maestripieri, What monkeys can teach us about human behavior, Psychology Today, March 20, 2012",
+   "url": "https://psychologytoday.com/gb/blog/games-primates-play/201203/what-monkeys-can-teach-us-about-human-behavior-facts-fiction",
+   "read": "source"
+  },
+  {
+   "id": "s16",
+   "title": "Public posts and talks seen in January 2027 (the version quoted above is our summary)",
+   "url": "",
+   "read": "secondhand"
+  },
+  {
+   "id": "s17",
+   "title": "D. Kobak, investigation in Russian, January 17, 2011",
+   "url": "https://kobak.livejournal.com/96829.html",
+   "read": "source"
+  }
+ ],
+ "knit": {
+  "words": [
+   "FIVE",
+   "MONKEYS"
+  ],
+  "motif": "monkey",
+  "wool": "coal"
+ },
+ "parts": [
+  {
+   "t": "There was a real study",
+   "about": "event",
+   "status": "documented",
+   "truth": "Yes. G. R. Stephenson, 1967, and we read all ten pages."
+  },
+  {
+   "t": "Five monkeys and a ladder",
+   "about": "numbers",
+   "status": "unproven",
+   "truth": "The study used eight monkeys, two at a time. The oldest telling has four monkeys and a pole."
+  },
+  {
+   "t": "Bananas and cold water",
+   "about": "event",
+   "status": "unproven",
+   "truth": "The study used plastic kitchen utensils and a puff of air."
+  },
+  {
+   "t": "Every monkey was replaced",
+   "about": "event",
+   "status": "unproven",
+   "truth": "Not in this study. When others tried it with chimpanzees, the fear faded."
+  },
+  {
+   "t": "They attacked anyone who climbed",
+   "about": "event",
+   "status": "unproven",
+   "truth": "One monkey pulled its partner away, once."
+  }
+ ],
+ "asks": {
+  "1": {
+   "q": "Who do you think got named?",
+   "options": [
+    "Harry Harlow, the famous monkey scientist",
+    "A real but little-known zoologist",
+    "Nobody at all"
+   ],
+   "right": 1
+  },
+  "2": {
+   "q": "What did the real study use for bait?",
+   "options": [
+    "Bananas",
+    "Grapes",
+    "Plastic kitchen utensils"
+   ],
+   "right": 2
+  },
+  "4": {
+   "q": "Where does the oldest copy turn up?",
+   "options": [
+    "A psychology journal",
+    "A business book",
+    "A zoo newsletter"
+   ],
+   "right": 1
+  }
+ },
+ "researched": "January 1, 2027"
+}

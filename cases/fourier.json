@@ -1,0 +1,591 @@
+{
+ "id": "fourier",
+ "kind": "Story",
+ "title": "Fourier’s Escape",
+ "claim": "The mathematician Joseph Fourier was sentenced to death in the French Revolution, and he was saved only because Robespierre fell and went to the guillotine first.",
+ "credited": "biographers in general, and sometimes Fourier himself",
+ "verdict": {
+  "label": "Real danger, sentence unproven",
+  "line": "Fourier was arrested twice in 1794 and freed after Robespierre fell. He claimed a death sentence, but we found no record of one."
+ },
+ "pulls": [
+  {
+   "kind": "Clue",
+   "date": "2014",
+   "head": [
+    "The story gives a neat date.",
+    "The date has no footnote."
+   ],
+   "text": "One maths history blog says Robespierre had Fourier sentenced to die on 28 July 1794, and fell the day before. It names no source. We found no older record of any execution date, and Fourier was not freed until 11 August.",
+   "status": "unproven",
+   "src": [
+    "s13",
+    "s2"
+   ]
+  },
+  {
+   "kind": "Clue",
+   "date": "29 October 1793",
+   "head": [
+    "His trouble starts with a decree.",
+    "It gets his name wrong."
+   ],
+   "text": "Fourier had taken sides in a quarrel at Orléans. The Convention cancelled the mission of one “citizen Fournier” and barred him from such missions. Later writers identify him as Fourier. The printed decree orders no arrest, no trial and no death.",
+   "status": "documented",
+   "src": [
+    "s5",
+    "s2"
+   ]
+  },
+  {
+   "kind": "Twist",
+   "date": "June to August 1794",
+   "head": [
+    "He was arrested, freed,",
+    "then arrested again."
+   ],
+   "text": "Fourier wrote that agents seized him in Auxerre, that he was released, and that he was taken again three days later. The second order, dated 11 July, is reported to carry Robespierre’s name. Robespierre fell sixteen days after that.",
+   "status": "documented",
+   "src": [
+    "s3",
+    "s2"
+   ]
+  },
+  {
+   "kind": "Suspect",
+   "date": "5 May 1831",
+   "head": [
+    "A new academician speaks.",
+    "The death sentence is in print."
+   ],
+   "text": "Victor Cousin took Fourier’s seat at the Académie française and praised him there. Fourier, he said, had been denounced, imprisoned and condemned to death, and had barely escaped the fate of the chemist Lavoisier. He gave no court and no date.",
+   "status": "documented",
+   "src": [
+    "s6"
+   ]
+  },
+  {
+   "kind": "The source",
+   "date": "Summer 1795",
+   "head": [
+    "The oldest voice we found",
+    "is Fourier’s own."
+   ],
+   "text": "Accused of having been a terrorist, Fourier defended himself in a long letter to the deputy Villetard. He had been a victim too, he wrote, arrested a year earlier and even condemned to death. So the claim was not invented by later admirers.",
+   "status": "documented",
+   "src": [
+    "s1",
+    "s4",
+    "s2"
+   ]
+  },
+  {
+   "kind": "Last twist",
+   "date": "Summer 1795",
+   "head": [
+    "The same letter says nobody",
+    "in Auxerre was condemned."
+   ],
+   "text": "Fourier also wrote that no one in the Auxerre community was condemned to death or tried by the Paris Revolutionary Tribunal. Did he mean no one but himself? Or did “condemned” mean as good as dead? We found no court record that settles it.",
+   "status": "unproven",
+   "src": [
+    "s1"
+   ]
+  }
+ ],
+ "original": {
+  "name": "Joseph Fourier’s letter to Villetard",
+  "date": "Summer 1795",
+  "place": "France, written about events in Auxerre",
+  "who": "Joseph Fourier, born in Auxerre in 1768, taught at the college there. During the Revolution he joined the town’s surveillance committee and became its president in June 1794. He later gave us the mathematics of heat flow and the series that carry his name.",
+  "scene": "Robespierre was dead and the mood had turned. People who had served on revolutionary committees were being hunted as terrorists. Fourier had just studied at the new École normale in Paris. In June 1795 he was jailed again, this time as a supposed friend of Robespierre.",
+  "why": "He needed to clear his name. His critics in Auxerre said he had spread terror. His answer was that he had softened it, had protected people in secret, and had suffered from it himself. That purpose is a reason to read his strongest words with care.",
+  "really": "It says he was pursued after Barère’s report, arrested at Auxerre, freed, arrested again three days later and held until 11 August 1794. It says he was even condemned to death. In the passages we read, it names no court and no date for that.",
+  "src": [
+   "s1",
+   "s2",
+   "s3",
+   "s9"
+  ]
+ },
+ "nodes": [
+  {
+   "id": "n1",
+   "from": null,
+   "also": [],
+   "date": "29 October 1793",
+   "title": "The decree against Fournier",
+   "text": "After Barère’s report on the quarrel at Orléans, the Convention cancels the mission of “citizen Fournier” and declares him unfit for such missions. It sets no other penalty.",
+   "change": "",
+   "role": "origin",
+   "link": "documented",
+   "src": [
+    "s5",
+    "s2"
+   ]
+  },
+  {
+   "id": "n2",
+   "from": "n1",
+   "also": [],
+   "date": "June to August 1794",
+   "title": "Two arrests in one summer",
+   "text": "An arrest order comes on 19 June. Fourier is taken, freed, and taken again after an order of 11 July. Robespierre falls on 27 July. Fourier is free on 11 August.",
+   "change": "A lost commission becomes real danger",
+   "role": "origin",
+   "link": "documented",
+   "src": [
+    "s2",
+    "s3"
+   ]
+  },
+  {
+   "id": "n3",
+   "from": "n2",
+   "also": [],
+   "date": "Summer 1795",
+   "title": "Fourier tells it himself",
+   "text": "Defending himself to the deputy Villetard, Fourier writes that he was arrested and even condemned to death the year before. It is the oldest copy of the claim we found.",
+   "change": "“Condemned to death” appears",
+   "role": "origin",
+   "link": "documented",
+   "src": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "id": "n4",
+   "from": "n3",
+   "also": [],
+   "date": "5 May 1831",
+   "title": "Cousin’s speech",
+   "text": "Victor Cousin tells the Académie française that Fourier was denounced, imprisoned and condemned to death, and compares his fate with Lavoisier’s. He does not say where he learned it.",
+   "change": "The sentence becomes part of his public praise",
+   "role": "version",
+   "link": "unproven",
+   "src": [
+    "s6"
+   ]
+  },
+  {
+   "id": "n5",
+   "from": "n4",
+   "also": [],
+   "date": "1831, in an 1840 text",
+   "title": "Cousin’s extra note",
+   "text": "Cousin adds detail. Auxerre sends a delegation to Paris, and Saint-Just answers that Fourier speaks well but that musical patriots are no longer needed. The passage we read mentions arrests and no sentence.",
+   "change": "Saint-Just and the delegation enter",
+   "role": "version",
+   "link": "documented",
+   "src": [
+    "s3",
+    "s2"
+   ]
+  },
+  {
+   "id": "n6",
+   "from": "n2",
+   "also": [
+    {
+     "from": "n5",
+     "link": "likely"
+    }
+   ],
+   "date": "1833",
+   "title": "Arago’s eulogy",
+   "text": "François Arago tells the Académie des sciences that Fourier was often thrown into prison in the Terror and later branded a follower of Robespierre. We found no death sentence in his telling.",
+   "change": "Prison stays, no sentence is mentioned",
+   "role": "version",
+   "link": "likely",
+   "src": [
+    "s7",
+    "s17"
+   ]
+  },
+  {
+   "id": "n7",
+   "from": "n5",
+   "also": [],
+   "date": "9 November 1952",
+   "title": "The Auxerre medallion speech",
+   "text": "Arnaud Denjoy says Auxerre sent several delegations to save Fourier from the guillotine, and that Robespierre’s fall came just in time to prevent an execution that was otherwise inevitable.",
+   "change": "Danger becomes a last minute rescue",
+   "role": "version",
+   "link": "likely",
+   "src": [
+    "s8"
+   ]
+  },
+  {
+   "id": "n8",
+   "from": "n2",
+   "also": [],
+   "date": "1975",
+   "title": "Herivel’s book and a reviewer",
+   "text": "John Herivel publishes a full study of Fourier. Reviewing it in Science, Thomas L. Hankins writes that Fourier would almost certainly have been guillotined had Robespierre lasted a few more days.",
+   "change": "A judgment about what would have happened",
+   "role": "version",
+   "link": "documented",
+   "src": [
+    "s10",
+    "s16"
+   ]
+  },
+  {
+   "id": "n9",
+   "from": "n8",
+   "also": [],
+   "date": "March 2010",
+   "title": "A physics newsletter",
+   "text": "APS News tells physicists that Fourier was arrested in July 1794 and found himself facing the guillotine, and that he and his fellow prisoners were freed once Robespierre was dead.",
+   "change": "Short form for science readers",
+   "role": "living",
+   "link": "unproven",
+   "src": [
+    "s12"
+   ]
+  },
+  {
+   "id": "n10",
+   "from": "n8",
+   "also": [],
+   "date": "27 July 2014",
+   "title": "The story gets a date",
+   "text": "A maths history blog says Robespierre sentenced Fourier to the guillotine for 28 July 1794 and was overthrown the day before. It gives no source, and the entry has reappeared in later years.",
+   "change": "A sentence, a judge and an exact day",
+   "role": "living",
+   "link": "unproven",
+   "src": [
+    "s13",
+    "s18"
+   ]
+  },
+  {
+   "id": "n11",
+   "from": "n2",
+   "also": [],
+   "date": "September 2019",
+   "title": "Maurey checks the record",
+   "text": "Bernard Maurey, drawing on Herivel, Dhombres and Robert, lists the orders and dates. He mentions no death sentence for Fourier, and says the 1794 detention was house arrest in Auxerre.",
+   "change": "Dates return, the prison shrinks to a house",
+   "role": "correction",
+   "link": "documented",
+   "src": [
+    "s2"
+   ]
+  },
+  {
+   "id": "n12",
+   "from": "n8",
+   "also": [],
+   "date": "Online, undated",
+   "title": "MacTutor’s careful wording",
+   "text": "The widely used St Andrews biography says Fourier feared he would go to the guillotine, and that political changes after Robespierre’s death led to his release. It mentions no sentence.",
+   "change": "Fear, and no sentence",
+   "role": "living",
+   "link": "likely",
+   "src": [
+    "s11"
+   ]
+  },
+  {
+   "id": "n13",
+   "from": "n9",
+   "also": [],
+   "date": "Online, undated",
+   "title": "Within a few hours",
+   "text": "A website on mathematicians says Fourier later described himself as having been within a few hours of the scaffold. It gives no reference, and we found no letter with those words.",
+   "change": "Days become hours",
+   "role": "living",
+   "link": "unproven",
+   "src": [
+    "s14"
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "date": "Summer 1795",
+   "where": "Fourier’s letter to the deputy Villetard",
+   "text": "I was a victim of the Terror myself a year ago, when I was arrested and even condemned to death. (Our summary.)",
+   "changed": "The claim appears, in self defence"
+  },
+  {
+   "date": "1831",
+   "where": "Victor Cousin, Académie française",
+   "text": "Denounced, imprisoned and condemned to death, the young geometer barely escaped the fate of Lavoisier.",
+   "changed": "A public eulogy repeats it as fact"
+  },
+  {
+   "date": "1952",
+   "where": "Arnaud Denjoy, speech in Auxerre",
+   "text": "The town begged for his life several times, and Robespierre’s fall arrived just in time to save him.",
+   "changed": "The rescue at the last moment"
+  },
+  {
+   "date": "1975",
+   "where": "Thomas L. Hankins, review in Science",
+   "text": "He would almost certainly have been guillotined had Robespierre survived a few more days.",
+   "changed": "Likelihood, no sentence"
+  },
+  {
+   "date": "2014",
+   "where": "A maths history blog",
+   "text": "Robespierre sentenced him to the guillotine for 28 July 1794, and was overthrown on 27 July.",
+   "changed": "An exact execution date"
+  },
+  {
+   "date": "Undated, online now",
+   "where": "A website on mathematicians",
+   "text": "He later said he had been within a few hours of the scaffold.",
+   "changed": "Days shrink to hours"
+  }
+ ],
+ "wonder": {
+  "head": [
+   "The order came on 11 July 1794.",
+   "Sixteen days on, Robespierre fell."
+  ],
+  "text": "On 11 July 1794 Robespierre’s committee ordered Fourier, then 26, back into custody. On 27 July Robespierre fell. Fourier went free, and went on to show how heat spreads. His path to that work ran through the most dangerous summer of the Revolution.",
+  "src": [
+   "s3",
+   "s2"
+  ]
+ },
+ "findings": [
+  {
+   "claim": "Fourier was arrested in the summer of 1794 and freed after Robespierre fell.",
+   "evidence": "His own letter gives the sequence. Maurey gives an order of 19 June and freedom on 11 August, which matches the letter’s 24 Thermidor.",
+   "conf": "High",
+   "src": [
+    "s3",
+    "s2"
+   ]
+  },
+  {
+   "claim": "The danger was real.",
+   "evidence": "A page showing orders from the Yonne archives reports that the 11 July order bore the names of Robespierre, Saint-Just, Couthon and others. We could not open the images.",
+   "conf": "Medium",
+   "src": [
+    "s3"
+   ]
+  },
+  {
+   "claim": "Fourier himself said he had been condemned to death.",
+   "evidence": "Guillaume quotes him in French as the only one of his compatriots condemned to death. Almira’s Spanish text of the Villetard letter says the same.",
+   "conf": "High",
+   "src": [
+    "s4",
+    "s1"
+   ]
+  },
+  {
+   "claim": "No trial, court or sentence has been shown.",
+   "evidence": "None of the sources we read cites one. Maurey mentions no sentence, and Reisz writes only of arrests and release.",
+   "conf": "Medium",
+   "src": [
+    "s2",
+    "s15"
+   ]
+  },
+  {
+   "claim": "The 1793 decree was not a death sentence.",
+   "evidence": "The printed record only cancels “Fournier’s” mission and declares him unfit for similar ones.",
+   "conf": "High",
+   "src": [
+    "s5"
+   ]
+  },
+  {
+   "claim": "The execution date of 28 July 1794 has no known basis.",
+   "evidence": "It appears without a source on a blog in 2014. We found no earlier copy.",
+   "conf": "Medium",
+   "src": [
+    "s13"
+   ]
+  },
+  {
+   "claim": "He was jailed again in 1795, as a supposed ally of Robespierre.",
+   "evidence": "Maurey dates it to early June 1795. The Dictionary of Scientific Biography says he was arrested as a supporter of Robespierre.",
+   "conf": "High",
+   "src": [
+    "s2",
+    "s9"
+   ]
+  }
+ ],
+ "open": [
+  "What Fourier meant by “condemned to death”. It could be a lost order, a threat he was told about, or a strong way of saying he was doomed.",
+  "Whether he was held in a prison or at home in 1794. Maurey says house arrest. Cousin and others speak of prison.",
+  "Where Cousin got the sentence. He may have heard it from Fourier’s friends or read it in Fourier’s papers, but we found no proof.",
+  "An older biographical notice, quoted by Guillaume, says Fourier was outlawed after his Loiret mission. We could not see its date or author, and the 1793 decree we read does not outlaw him.",
+  "Who first attached the date of 28 July 1794 to the story."
+ ],
+ "method": "Searched in English and French, backward from modern wording and forward from 1793. Read the printed decree, Cousin’s speech, Arago in German, and modern studies. Read Fourier’s letter only in published excerpts and a Spanish version. Could not open Herivel’s or Dhombres and Robert’s books, the archive images, or Fourier’s own text on the École normale.",
+ "sources": [
+  {
+   "id": "s1",
+   "title": "J. M. Almira, Un matemático en la corte de Napoleón: Joseph Fourier, lecture slides, 3 June 2013 (gives long passages of Fourier’s letter to Villetard in Spanish)",
+   "url": "https://lamadraza.ugr.es/wp-content/uploads/2016/12/ACT03062013.pdf",
+   "read": "source"
+  },
+  {
+   "id": "s2",
+   "title": "Bernard Maurey, Fourier, One Man, Several Lives, EMS Newsletter, September 2019",
+   "url": "https://ems.press/content/serial-article-files/11131",
+   "read": "source"
+  },
+  {
+   "id": "s3",
+   "title": "Mathouriste, Fourier, illustrated web page (quotes the 1795 letter and Cousin’s note in French, shows arrest orders from the Archives de l’Yonne), undated",
+   "url": "https://www.mathouriste.eu/Fourier/Fourier.html",
+   "read": "source"
+  },
+  {
+   "id": "s4",
+   "title": "Jean-Charles Guillaume, La jeunesse de Joseph Fourier à Auxerre (1768-1794): une nouvelle approche?, posted January 2019",
+   "url": "https://lewebpedagogique.com/josephfourier/files/2019/01/Fourier-Synth%C3%A8se-Net.pdf",
+   "read": "source"
+  },
+  {
+   "id": "s5",
+   "title": "Archives parlementaires, tome LXXVIII, page 25, decree presented by Barère, session of 29 October 1793, Persée",
+   "url": "https://iiif.persee.fr/b0e2cf11-597c-427d-8ac7-68bcc0acf13b/c3ff9f94-c83a-4b6a-9e2e-21f2f77ac59a/res/pdf",
+   "read": "source"
+  },
+  {
+   "id": "s6",
+   "title": "Victor Cousin, Discours de réception, Académie française, 5 May 1831",
+   "url": "https://www.academie-francaise.fr/discours-de-reception-de-victor-cousin",
+   "read": "source"
+  },
+  {
+   "id": "s7",
+   "title": "François Arago, Historische Lobrede auf Joseph Fourier, German translation of the 1833 eulogy, Düsseldorf university library scan",
+   "url": "https://lessing.ub.uni-duesseldorf.de/download/pdf/8739562.pdf",
+   "read": "source"
+  },
+  {
+   "id": "s8",
+   "title": "Arnaud Denjoy, Inauguration d’un médaillon à l’effigie de Joseph Fourier, Auxerre, 9 November 1952, Académie des sciences",
+   "url": "https://www.academie-sciences.fr/pdf/dossiers/Fourier/Fourier_pdf/Fourier_commemoration.pdf",
+   "read": "source"
+  },
+  {
+   "id": "s9",
+   "title": "Jerome R. Ravetz and I. Grattan-Guinness, Fourier, Dictionary of Scientific Biography, copy at MacTutor",
+   "url": "https://mathshistory.st-andrews.ac.uk/DSB/Fourier.pdf",
+   "read": "source"
+  },
+  {
+   "id": "s10",
+   "title": "Reviews of John Herivel’s books, MacTutor (includes Thomas L. Hankins, Science, volume 189, 1975, page 279)",
+   "url": "https://mathshistory.st-andrews.ac.uk/Extras/Herivel_books/",
+   "read": "source"
+  },
+  {
+   "id": "s11",
+   "title": "Jean Baptiste Joseph Fourier, MacTutor History of Mathematics, biography page",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Fourier.html",
+   "read": "source"
+  },
+  {
+   "id": "s12",
+   "title": "March 21, 1768: Birth of Jean-Baptiste Joseph Fourier, APS News, March 2010",
+   "url": "https://aps.org/publications/apsnews/201003/physicshistory.cfm",
+   "read": "source"
+  },
+  {
+   "id": "s13",
+   "title": "On This Day in Math, July 27, Pat’sBlog, 27 July 2014",
+   "url": "https://pballew.blogspot.com/2014/07/on-this-day-in-math-july-27.html",
+   "read": "source"
+  },
+  {
+   "id": "s14",
+   "title": "Fourier, Historical Mathematicians website, undated",
+   "url": "https://brendanjameslynskey.github.io/Historical_Mathematicians/Fourier",
+   "read": "source"
+  },
+  {
+   "id": "s15",
+   "title": "Daniel Reisz, La vie et l’œuvre de Joseph Fourier, APMEP bulletin 517",
+   "url": "https://bibnum.publimath.fr/AAA/AAA16008.pdf",
+   "read": "source"
+  },
+  {
+   "id": "s16",
+   "title": "John Herivel, Joseph Fourier: The Man and the Physicist, Oxford, Clarendon Press, 1975 (known here through Maurey and the reviews)",
+   "url": "https://mathshistory.st-andrews.ac.uk/Extras/Herivel_books/",
+   "read": "secondhand"
+  },
+  {
+   "id": "s17",
+   "title": "François Arago, Eloge historique de Joseph Fourier, Paris, Didot, 1833, library record",
+   "url": "https://www.deutsche-digitale-bibliothek.de/item/B23KDYA7PTGGLXKXOZ55FZDJXXXUECOQ?lang=en",
+   "read": "source"
+  },
+  {
+   "id": "s18",
+   "title": "On This Day in Math, July 27, Pat’sBlog, July 2026 repost",
+   "url": "https://pballew.blogspot.com/2026/07/on-this-day-in-math-july-27.html",
+   "read": "source"
+  }
+ ],
+ "knit": {
+  "words": [
+   "ALMOST",
+   "GONE"
+  ],
+  "motif": "cat",
+  "wool": "oat"
+ },
+ "parts": [
+  {
+   "t": "Fourier was arrested",
+   "about": "event",
+   "status": "documented",
+   "truth": "Yes, twice in the summer of 1794, and again in 1795."
+  },
+  {
+   "t": "He was sentenced to death",
+   "about": "event",
+   "status": "unproven",
+   "truth": "He said so himself. We found no trial, no court and no record of a sentence."
+  },
+  {
+   "t": "Robespierre fell just in time",
+   "about": "when",
+   "status": "likely",
+   "truth": "Robespierre fell on 27 July 1794. Fourier was free on 11 August."
+  },
+  {
+   "t": "He was hours from the guillotine",
+   "about": "when",
+   "status": "unproven",
+   "truth": "We found no source for that, or for the exact date some tellers give."
+  }
+ ],
+ "asks": {
+  "1": {
+   "q": "What did the 1793 decree get wrong?",
+   "options": [
+    "His age",
+    "His name",
+    "His town"
+   ],
+   "right": 1
+  },
+  "4": {
+   "q": "Who is the oldest voice we found saying “condemned to death”?",
+   "options": [
+    "A rival",
+    "A later biographer",
+    "Fourier himself"
+   ],
+   "right": 2
+  }
+ },
+ "researched": "January 1, 2027"
+}

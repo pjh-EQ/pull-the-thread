@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Pull the Thread"
+abstract: "An interactive mystery that traces well-known quotes, studies and stories back to where they began. Created by Peter Jin Hong, humans+AI. The code is under the MIT licence and the stories are under CC BY 4.0."
+type: software
+authors:
+  - family-names: "Hong"
+    given-names: "Peter Jin"
+license: MIT
+date-released: 2027-01-01
+version: "1.0.0"

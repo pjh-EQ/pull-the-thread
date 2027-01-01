@@ -1,0 +1,697 @@
+{
+ "id": "zebra",
+ "kind": "Story",
+ "title": "The Calm Zebra",
+ "claim": "A zebra escapes a lion and is calmly grazing minutes later. A human would stew over it for months. So we should handle stress like the zebra.",
+ "credited": "Robert Sapolsky and the book Why Zebras Don’t Get Ulcers",
+ "verdict": {
+  "label": "Half fair, half unmeasured",
+  "line": "The alarm is real science. We found nobody who timed a zebra calming down after a chase, and nearby lions can move zebras for hours."
+ },
+ "pulls": [
+  {
+   "kind": "Clue",
+   "date": "2026",
+   "head": [
+    "Minutes later, calmly grazing.",
+    "Who was holding the watch?"
+   ],
+   "text": "A 2026 newsletter says an escaped zebra is calmly grazing minutes later. A 2024 safari blog says much the same of impala. Both point to Sapolsky’s book. Neither ties the grazing scene to a study.",
+   "status": "documented",
+   "src": [
+    "s21",
+    "s23"
+   ]
+  },
+  {
+   "kind": "Suspect",
+   "date": "1997",
+   "head": [
+    "Maybe the zebra shakes it off.",
+    "That came from another book."
+   ],
+   "text": "Peter Levine’s Waking the Tiger says prey animals shake off a frozen state after danger. In an interview, Levine credits talks with people who capture and release wild animals. No study is named there.",
+   "status": "documented",
+   "src": [
+    "s11",
+    "s12",
+    "s13"
+   ]
+  },
+  {
+   "kind": "Twist",
+   "date": "2009 to 2013",
+   "head": [
+    "Zebras wore tracking collars.",
+    "A lion can echo for a day."
+   ],
+   "text": "In Hwange, Zimbabwe, researchers logged 192 night encounters, with a collared zebra and lion within 500 metres. Zebras ended up about 4 to 5 kilometres away. Their movements settled within 36 hours, not minutes.",
+   "status": "documented",
+   "src": [
+    "s3"
+   ]
+  },
+  {
+   "kind": "Twist",
+   "date": "2017",
+   "head": [
+    "Someone did test stress hormones.",
+    "The zebras kept their secret."
+   ],
+   "text": "A South African team compared dung from a reserve with lions and one without. Overall, zebras living with lions did not show higher stress hormones. But no sample was tied to a chase, so the famous moment stayed unmeasured.",
+   "status": "documented",
+   "src": [
+    "s2"
+   ]
+  },
+  {
+   "kind": "The source",
+   "date": "1994",
+   "head": [
+    "The book opens with a lion.",
+    "It never gets to the grazing."
+   ],
+   "text": "Sapolsky asks us to think like a zebra to explain emergency stress. In the opening chapters we read, the wounded zebra spends an hour dodging the lion. There is no peaceful meal, and no zebra measurements are cited.",
+   "status": "documented",
+   "src": [
+    "s1"
+   ]
+  },
+  {
+   "kind": "Last twist",
+   "date": "About AD 62 to 64",
+   "head": [
+    "The lesson is far older.",
+    "Seneca told it without stripes."
+   ],
+   "text": "Seneca wrote that beasts avoid dangers they see and “when they have escaped them are free from care”, while people suffer over past and future. We found no document showing that the zebra story descends from this letter.",
+   "status": "documented",
+   "src": [
+    "s4",
+    "s5"
+   ]
+  }
+ ],
+ "original": {
+  "name": "Robert Sapolsky, Why Zebras Don’t Get Ulcers",
+  "date": "1994",
+  "place": "United States",
+  "who": "Sapolsky is a Stanford neurobiologist who began studying wild baboons in Kenya in 1978, at age 21, and measured stress hormones in their blood. The animal behind the field work was the baboon, not the zebra.",
+  "scene": "Sapolsky was giving day-long courses on stress and disease to nurses, psychologists and other health workers. In a later conversation at Stanford, Sapolsky said the zebra book came directly out of those lectures.",
+  "why": "The zebra was a teaching picture. It let readers feel the difference between a body built for a short emergency and a mind that can set off the same alarm over a mortgage.",
+  "really": "It says most animals meet stress as “a short-term crisis”, while long psychological stress is mostly found in humans and other social primates. It also says many mammals face lasting physical hardship such as drought and famine.",
+  "src": [
+   "s1",
+   "s26",
+   "s27"
+  ]
+ },
+ "nodes": [
+  {
+   "id": "n1",
+   "from": null,
+   "also": [],
+   "date": "About AD 62 to 64",
+   "title": "Seneca’s carefree beasts",
+   "text": "Seneca tells a friend that animals forget danger once they escape it, while people suffer over what is past and what is coming. No zebra and no lion appear.",
+   "change": "",
+   "role": "origin",
+   "link": "documented",
+   "src": [
+    "s4",
+    "s5"
+   ]
+  },
+  {
+   "id": "n2",
+   "from": null,
+   "also": [],
+   "date": "1915",
+   "title": "Cannon and the barking dog",
+   "text": "Walter Cannon’s book reports that blood from a cat barked at by a dog acted as if it held adrenal secretion. Blood from the same cat when quiet did not.",
+   "change": "",
+   "role": "origin",
+   "link": "documented",
+   "src": [
+    "s6"
+   ]
+  },
+  {
+   "id": "n3",
+   "from": null,
+   "also": [],
+   "date": "1936",
+   "title": "Selye’s stressed rats",
+   "text": "Hans Selye reports that rats hit by very different harms, such as cold, surgery or hard exercise, develop the same set of symptoms, including sores in the stomach.",
+   "change": "",
+   "role": "origin",
+   "link": "documented",
+   "src": [
+    "s7",
+    "s8"
+   ]
+  },
+  {
+   "id": "n4",
+   "from": null,
+   "also": [],
+   "date": "1990",
+   "title": "Baboons, not zebras",
+   "text": "Sapolsky writes in Scientific American about wild baboons in East Africa, and how an animal’s social rank relates to its health.",
+   "change": "",
+   "role": "origin",
+   "link": "documented",
+   "src": [
+    "s9"
+   ]
+  },
+  {
+   "id": "n5",
+   "from": "n3",
+   "also": [
+    {
+     "from": "n2",
+     "link": "documented"
+    },
+    {
+     "from": "n4",
+     "link": "likely"
+    },
+    {
+     "from": "n1",
+     "link": "unproven"
+    }
+   ],
+   "date": "1994",
+   "title": "The zebra gets its book",
+   "text": "Sapolsky names Cannon and Selye as founders of the field, then uses a zebra and a lion to explain short emergencies. People, the book says, can switch on the same alarm by worrying.",
+   "change": "Laboratory science gains a zebra and a lion",
+   "role": "version",
+   "link": "documented",
+   "src": [
+    "s1",
+    "s27"
+   ]
+  },
+  {
+   "id": "n6",
+   "from": "n5",
+   "also": [],
+   "date": "1995",
+   "title": "A reviewer asks the question",
+   "text": "Reviewing the book, forensic psychiatry lecturer Gwen Adshead asks whether zebras might have traumatic memories of lions that haunt them long after the lion is gone.",
+   "change": "The zebra’s calm is questioned in print",
+   "role": "correction",
+   "link": "documented",
+   "src": [
+    "s10"
+   ]
+  },
+  {
+   "id": "n7",
+   "from": null,
+   "also": [],
+   "date": "1997",
+   "title": "Shaking it off",
+   "text": "Peter Levine’s Waking the Tiger uses an impala and a cheetah, and says animals shake off a frozen state when danger passes. Levine later cites talks with people who capture wild animals.",
+   "change": "",
+   "role": "origin",
+   "link": "documented",
+   "src": [
+    "s11",
+    "s12",
+    "s13"
+   ]
+  },
+  {
+   "id": "n8",
+   "from": "n5",
+   "also": [],
+   "date": "2000",
+   "title": "Back to daily zebra business",
+   "text": "A Salon article says a zebra that outran a lion would relax, and that its stress hormones would quickly return to normal. It discusses Sapolsky’s baboon work, but cites no zebra measurement.",
+   "change": "Calm after the chase is now stated as fact",
+   "role": "version",
+   "link": "likely",
+   "src": [
+    "s14"
+   ]
+  },
+  {
+   "id": "n9",
+   "from": "n5",
+   "also": [],
+   "date": "2013",
+   "title": "Zebras may get ulcers",
+   "text": "Ecologists answer the book directly. They gather evidence from hares, sparrows and other wild animals that fear of predators can have lasting effects, and suggest the zebra’s calm needs testing.",
+   "change": "The story becomes a question to test",
+   "role": "correction",
+   "link": "documented",
+   "src": [
+    "s16"
+   ]
+  },
+  {
+   "id": "n10",
+   "from": null,
+   "also": [],
+   "date": "2015",
+   "title": "Collared zebras of Hwange",
+   "text": "Trackers follow 22 zebras in Zimbabwe. After lions come close, zebras move kilometres away, and some avoid waterholes for an extra day. The responses last under 36 hours.",
+   "change": "",
+   "role": "correction",
+   "link": "documented",
+   "src": [
+    "s3"
+   ]
+  },
+  {
+   "id": "n11",
+   "from": "n10",
+   "also": [],
+   "date": "2017",
+   "title": "The lion and no-lion reserves",
+   "text": "A South African study cites the Hwange work and adds hormones. Across 55 dung samples, zebras living with lions did not show clearly higher stress hormones than zebras living without them.",
+   "change": "Adds stress hormones, but no chases",
+   "role": "correction",
+   "link": "documented",
+   "src": [
+    "s2"
+   ]
+  },
+  {
+   "id": "n12",
+   "from": "n5",
+   "also": [],
+   "date": "2024",
+   "title": "The mindful impala",
+   "text": "A safari lodge blog cites Sapolsky and says impala recover minutes after running for their lives, then graze peacefully. It compares this to mindfulness.",
+   "change": "Impala graze, and minutes appear",
+   "role": "living",
+   "link": "documented",
+   "src": [
+    "s21"
+   ]
+  },
+  {
+   "id": "n13",
+   "from": "n5",
+   "also": [
+    {
+     "from": "n7",
+     "link": "likely"
+    }
+   ],
+   "date": "July 2026",
+   "title": "The zebra that shakes",
+   "text": "A yoga teaching site cites Sapolsky’s book and says the zebra literally shakes off the threat and goes back to grazing. The shaking matches Levine’s story, which the post does not name.",
+   "change": "Sapolsky’s zebra gains Levine’s shake",
+   "role": "living",
+   "link": "documented",
+   "src": [
+    "s22"
+   ]
+  },
+  {
+   "id": "n14",
+   "from": "n5",
+   "also": [
+    {
+     "from": "n7",
+     "link": "documented"
+    }
+   ],
+   "date": "August 2026",
+   "title": "Minutes later, calmly grazing",
+   "text": "A newsletter tells the full modern version, with escape, grazing within minutes, no ulcer and no insomnia. It names both Sapolsky and Levine, and calls Levine’s idea influential rather than settled.",
+   "change": "The full modern scene, with a stopwatch",
+   "role": "living",
+   "link": "documented",
+   "src": [
+    "s23"
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "date": "About AD 62 to 64",
+   "where": "Seneca, Letter 5",
+   "text": "Beasts flee the dangers they see. Once they escape, they stop worrying. People torment themselves over the future and the past.",
+   "changed": "No zebra, only beasts and people"
+  },
+  {
+   "date": "1994",
+   "where": "Sapolsky’s book (read in a later edition)",
+   "text": "A zebra runs from a lion, badly hurt, and must dodge it for the next hour. Its body is built for that emergency.",
+   "changed": "Zebra and lion arrive"
+  },
+  {
+   "date": "2000",
+   "where": "Salon",
+   "text": "“you would relax and return to daily zebra business”, with stress hormones quickly back to normal.",
+   "changed": "Relaxing and hormone recovery"
+  },
+  {
+   "date": "2012",
+   "where": "Sapolsky talk, Greater Good",
+   "text": "For most species, stress is “three minutes of screaming terror in the savannah”. Humans set it off with thoughts and memories.",
+   "changed": "Sapolsky adds a short clock"
+  },
+  {
+   "date": "July 2026",
+   "where": "Sequence Wiz",
+   "text": "The zebra runs for its life, “literally shakes it off” and goes back to eating.",
+   "changed": "Shaking joins the zebra"
+  },
+  {
+   "date": "August 2026",
+   "where": "Zen Brain newsletter",
+   "text": "The zebra sprints, escapes, “and minutes later is calmly grazing again”.",
+   "changed": "All the pieces in one scene"
+  }
+ ],
+ "wonder": {
+  "head": [
+   "Zebras can get ulcers.",
+   "Look at where they were living."
+  ],
+  "text": "At a French safari park, most of the zebras examined after death had stomach ulcers. Across 45 wild members of the horse family there, the rate was 64 percent, and it was higher in smaller enclosures. The full cause is not settled.",
+  "src": [
+   "s25"
+  ]
+ },
+ "findings": [
+  {
+   "claim": "Sapolsky’s book uses the zebra as a teaching picture, not as a field result.",
+   "evidence": "The opening chapters cite no zebra study and contain no scene of calm grazing. Sapolsky’s 2012 talk adds a three minute clock, also without a zebra study.",
+   "conf": "High",
+   "src": [
+    "s1",
+    "s15"
+   ]
+  },
+  {
+   "claim": "The fast body alarm behind the story has a real research base.",
+   "evidence": "Cannon tested cats frightened by a dog. Selye tested rats exposed to many harms. Sapolsky’s book names both as founders.",
+   "conf": "High",
+   "src": [
+    "s1",
+    "s6",
+    "s7",
+    "s8"
+   ]
+  },
+  {
+   "claim": "After lions come near, zebras can change their movements for hours, and sometimes into a second day.",
+   "evidence": "Hwange logged 192 night encounters and settling within 36 hours. An encounter meant closeness, not a proven chase. Another study found poorer diets near lions.",
+   "conf": "High",
+   "src": [
+    "s3",
+    "s28"
+   ]
+  },
+  {
+   "claim": "Living near lions did not clearly raise zebra stress hormones overall.",
+   "evidence": "55 dung samples, two reserves. There was a weak wet season trend upward. Only one reserve stood for each condition.",
+   "conf": "Medium",
+   "src": [
+    "s2"
+   ]
+  },
+  {
+   "claim": "We found no study that measured a zebra’s hormones or behaviour in the minutes after escaping a lion.",
+   "evidence": "The three zebra studies we read used reserves, crowd sizes or collar positions. None sampled animals after a known chase.",
+   "conf": "Medium",
+   "src": [
+    "s2",
+    "s3",
+    "s20"
+   ]
+  },
+  {
+   "claim": "Some wild animals do show long lasting stress from predators, and some do not.",
+   "evidence": "Boonstra lists snowshoe hares and arctic ground squirrels as showing it, voles and elk as not. Hares exposed to a dog had smaller young.",
+   "conf": "High",
+   "src": [
+    "s17",
+    "s18",
+    "s19"
+   ]
+  },
+  {
+   "claim": "The shaking detail belongs to a separate story by Peter Levine.",
+   "evidence": "Levine describes interviews with animal handlers. The sources we could open name no field study showing that shaking clears trauma in prey.",
+   "conf": "Medium",
+   "src": [
+    "s11",
+    "s12",
+    "s13"
+   ]
+  },
+  {
+   "claim": "The moral about carefree animals and worried people is nearly two thousand years old.",
+   "evidence": "Seneca’s Letter 5 makes the same contrast. No document found links it to the modern zebra.",
+   "conf": "High",
+   "src": [
+    "s4",
+    "s5"
+   ]
+  }
+ ],
+ "open": [
+  "How quickly a wild zebra’s heart, hormones and behaviour settle after a real lion chase. A quick recovery is possible. We found no one who recorded it.",
+  "Who first added the calm grazing and the minutes. The oldest copy we found of a zebra relaxing after a lion is from 2000, and the grazing is probably older than the copies we found.",
+  "The exact wording of the 1994 first edition. We read a later edition, and only its opening chapters.",
+  "Whether the shaking seen in captured animals is recovery, exhaustion, cold or the effect of handling. We could not open Levine’s book itself.",
+  "Whether copying a zebra would help people. That is advice, and none of these animal studies tested it."
+ ],
+ "method": "We searched the modern wording, then worked back through Sapolsky, Levine, Selye, Cannon and Seneca, and forward through field studies of zebras, hares and elk. Papers were read through an online page reader. We could not open Levine’s book, the first edition of Sapolsky’s, or the original ulcer paper.",
+ "sources": [
+  {
+   "id": "s1",
+   "title": "Robert M. Sapolsky, Why Zebras Don’t Get Ulcers, opening chapters, first published 1994 (the copy read is a later revised edition, apparently the third, 2004)",
+   "url": "https://blogs.ubc.ca/2017wufor200/files/2017/01/Why-zebras-dont-get-ulcers-1-15-Sapolsky-1994.pdf",
+   "read": "source"
+  },
+  {
+   "id": "s2",
+   "title": "Périquet and others, Effects of lions on behaviour and endocrine stress in plains zebras, Ethology 123, 2017",
+   "url": "https://repository.up.ac.za/bitstream/2263/62245/1/Periquet_Effects_2017.pdf",
+   "read": "source"
+  },
+  {
+   "id": "s3",
+   "title": "Courbin and others, Reactive responses of zebras to lion encounters shape their predator-prey space game at large scale, Oikos 125, online 2015",
+   "url": "https://ora.ox.ac.uk/objects/uuid:63cebb0e-a530-45a0-8234-cd4464f77328/files/m8203247423899bb213228379aff17404",
+   "read": "source"
+  },
+  {
+   "id": "s4",
+   "title": "Seneca, Moral Letters to Lucilius, Letter 5, translated by Richard M. Gummere",
+   "url": "https://standardebooks.org/ebooks/seneca/moral-letters-to-lucilius/richard-m-gummere/text/letter-5",
+   "read": "source"
+  },
+  {
+   "id": "s5",
+   "title": "Wikipedia, Epistulae Morales ad Lucilium (for the date of the letters)",
+   "url": "https://en.wikipedia.org/wiki/Epistulae_Morales_ad_Lucilium",
+   "read": "source"
+  },
+  {
+   "id": "s6",
+   "title": "Walter B. Cannon, Bodily Changes in Pain, Hunger, Fear and Rage, 1915 (Project Gutenberg)",
+   "url": "https://gutenberg.org/cache/epub/73932/pg73932-images.html",
+   "read": "source"
+  },
+  {
+   "id": "s7",
+   "title": "A Syndrome Produced by Diverse Nocuous Agents, Nature 138, July 1936 (abstract record)",
+   "url": "https://ui.adsabs.harvard.edu/abs/1936Natur.138...32S/abstract",
+   "read": "source"
+  },
+  {
+   "id": "s8",
+   "title": "Hans Selye, A Syndrome Produced by Diverse Nocuous Agents, reprint in the Journal of Neuropsychiatry and Clinical Neurosciences",
+   "url": "https://neuro.psychiatryonline.org/doi/10.1176/jnp.10.2.230a",
+   "read": "source"
+  },
+  {
+   "id": "s9",
+   "title": "Robert M. Sapolsky, Stress in the Wild, Scientific American 262, issue 1, 1990 (article page, opening only)",
+   "url": "https://www.scientificamerican.com/article/stress-in-the-wild/",
+   "read": "source"
+  },
+  {
+   "id": "s10",
+   "title": "Gwen Adshead, Stress relief in black and white, Times Higher Education, 3 November 1995",
+   "url": "https://www.timeshighereducation.com/node/88904",
+   "read": "source"
+  },
+  {
+   "id": "s11",
+   "title": "Wikipedia, Waking the Tiger (Peter A. Levine with Ann Frederick, 1997)",
+   "url": "https://en.wikipedia.org/wiki/Waking_the_Tiger",
+   "read": "source"
+  },
+  {
+   "id": "s12",
+   "title": "SuperSummary, Waking the Tiger, Part 1 summary",
+   "url": "https://www.supersummary.com/waking-the-tiger/part-1-summary",
+   "read": "source"
+  },
+  {
+   "id": "s13",
+   "title": "Peter Levine on Somatic Experiencing, interview, Psychotherapy.net, 2010",
+   "url": "https://www.psychotherapy.net/interview/interview-peter-levine",
+   "read": "source"
+  },
+  {
+   "id": "s14",
+   "title": "Robert Burton, article on stress, Salon, 20 March 2000",
+   "url": "https://www.salon.com/2000/03/20/stress/",
+   "read": "source"
+  },
+  {
+   "id": "s15",
+   "title": "Robert Sapolsky, How to Relieve Stress, excerpt from a talk, Greater Good, 22 March 2012",
+   "url": "https://greatergood.berkeley.edu/article/item/how_to_relieve_stress",
+   "read": "source"
+  },
+  {
+   "id": "s16",
+   "title": "Clinchy, Sheriff and Zanette, Predator-induced stress and the ecology of fear, Functional Ecology 27, 2013",
+   "url": "https://publish.uwo.ca/~lzanette/papers/clinchy_et_al_2013.pdf",
+   "read": "source"
+  },
+  {
+   "id": "s17",
+   "title": "Sheriff, Krebs and Boonstra, The sensitive hare: sublethal effects of predator stress on reproduction in snowshoe hares, Journal of Animal Ecology 78, 2009",
+   "url": "https://www.zoology.ubc.ca/~krebs/papers/241.pdf",
+   "read": "source"
+  },
+  {
+   "id": "s18",
+   "title": "Boonstra, Reality as the leading cause of stress, Functional Ecology 27, 2013 (abstract)",
+   "url": "https://bibbase.org/network/publication/boonstra-realityastheleadingcauseofstressrethinkingtheimpactofchronicstressinnature-2013",
+   "read": "source"
+  },
+  {
+   "id": "s19",
+   "title": "Creel, Winnie and Christianson, Glucocorticoid stress hormones and the effect of predation risk on elk reproduction, PNAS, 2009",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2718336",
+   "read": "source"
+  },
+  {
+   "id": "s20",
+   "title": "Seeber and others, Plains zebra adrenocortical activity increases during times of large aggregations in the Serengeti ecosystem, Hormones and Behavior 102, 2018",
+   "url": "https://core.ac.uk/download/528261271.pdf",
+   "read": "source"
+  },
+  {
+   "id": "s21",
+   "title": "Kate Tennick, How do animals deal with stress, Londolozi Blog, 13 May 2024",
+   "url": "https://blog.londolozi.com/2024/05/13/how-do-animals-deal-with-stress/",
+   "read": "source"
+  },
+  {
+   "id": "s22",
+   "title": "Olga Kabel, Why zebras don’t get ulcers, Sequence Wiz, 8 July 2026",
+   "url": "https://sequencewiz.org/2026/07/08/why-zebras-dont-get-ulcers-what-animals-can-teach-us-about-handling-stress/",
+   "read": "source"
+  },
+  {
+   "id": "s23",
+   "title": "Your stress has a cycle, Zen Brain newsletter, 17 August 2026",
+   "url": "https://www.zenbrain.academy/p/your-stress-has-a-cycle",
+   "read": "source"
+  },
+  {
+   "id": "s25",
+   "title": "Lamglait and others, gastric ulcers in wild equids at the Réserve Africaine de Sigean, Journal of Zoo and Wildlife Medicine 48, 2017 (read as a summary)",
+   "url": "https://madbarn.com/research/description-of-gastric-ulcers-and-of-their-suspected-associated-risk-factors-in-deceased-wild-equids-at-the-rserve-africaine-de-sigean-france-2010-2016",
+   "read": "secondhand"
+  },
+  {
+   "id": "s26",
+   "title": "Stanford University, How I Write, conversation with Robert Sapolsky (transcript, undated)",
+   "url": "https://web.stanford.edu/group/howiwrite/Transcripts/Sapolsky_transcript.html",
+   "read": "source"
+  },
+  {
+   "id": "s27",
+   "title": "Christopher Vaughan, Going Wild, Stanford Magazine, November 2001",
+   "url": "https://stanfordmag.org/contents/going-wild",
+   "read": "source"
+  },
+  {
+   "id": "s28",
+   "title": "Barnier and others, Diet quality in a wild grazer declines under the threat of an ambush predator, Proceedings of the Royal Society B, 2014",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4024301",
+   "read": "source"
+  }
+ ],
+ "knit": {
+  "words": [
+   "KEEP",
+   "CALM"
+  ],
+  "motif": "zebra",
+  "wool": "stone"
+ },
+ "parts": [
+  {
+   "t": "The zebra escapes a lion",
+   "about": "event",
+   "status": "documented",
+   "truth": "It happens, of course. In Robert Sapolsky’s book the lion and zebra are a teaching picture."
+  },
+  {
+   "t": "It grazes calmly minutes later",
+   "about": "event",
+   "status": "unproven",
+   "truth": "We found nobody who timed it. Collared zebras took up to a day and a half to settle."
+  },
+  {
+   "t": "Short stress and long stress differ",
+   "about": "event",
+   "status": "documented",
+   "truth": "Fair. The body’s emergency alarm is well studied, and worry can keep setting it off."
+  },
+  {
+   "t": "So we should be like the zebra",
+   "about": "event",
+   "status": "unproven",
+   "truth": "That is advice. None of the animal studies we read tested it on people."
+  }
+ ],
+ "asks": {
+  "0": {
+   "q": "Who timed the zebra calming down?",
+   "options": [
+    "A safari guide",
+    "A Stanford laboratory",
+    "Nobody we could find"
+   ],
+   "right": 2
+  },
+  "2": {
+   "q": "After lions come close, how long until zebras move normally again?",
+   "options": [
+    "A few minutes",
+    "About an hour",
+    "Up to a day and a half"
+   ],
+   "right": 2
+  },
+  "5": {
+   "q": "How old is the lesson itself?",
+   "options": [
+    "About 30 years",
+    "About 100 years",
+    "Nearly 2,000 years"
+   ],
+   "right": 2
+  }
+ },
+ "researched": "January 1, 2027"
+}

@@ -1,0 +1,42 @@
+# Puts the page on GitHub Pages. Only once the repository is public, and Pages is set to "GitHub Actions" in Settings.
+name: Site
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  workflow_call:
+permissions: {}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - run: node tools/check-cases.mjs && node tools/community.mjs --verify
+  build:
+    needs: check
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - run: mkdir _site && cp -r index.html css js art audio cases community LICENSE LICENSE-STORIES _site/
+      - uses: actions/upload-pages-artifact@v4
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

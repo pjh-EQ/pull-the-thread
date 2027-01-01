@@ -1,0 +1,623 @@
+{
+ "id": "rats",
+ "kind": "Study",
+ "title": "The Hopeful Rats",
+ "claim": "A Harvard scientist found that rats drown after 15 minutes, but rats rescued just in time and put back swim for 60 hours, because now they have hope.",
+ "credited": "Curt Richter, usually placed at Harvard in the 1950s",
+ "verdict": {
+  "label": "Real study, new plot",
+  "line": "Richter, at Johns Hopkins, reported that practice dips saved wild rats. His paper times no rat rescued at 15 minutes and then put back."
+ },
+ "pulls": [
+  {
+   "kind": "Clue",
+   "date": "Today",
+   "head": [
+    "The story has a street address.",
+    "It is the wrong one."
+   ],
+   "text": "Many versions open with a brutal study at Harvard. Curt Richter’s 1957 paper gives a different home: the Psychobiological Laboratory at Johns Hopkins Medical School in Baltimore. The word Harvard does not appear in the paper at all.",
+   "status": "documented",
+   "src": [
+    "s1",
+    "s12",
+    "s17"
+   ]
+  },
+  {
+   "kind": "Clue",
+   "date": "2014 to 2020",
+   "head": [
+    "He really did go to Harvard.",
+    "As a student, decades earlier."
+   ],
+   "text": "A 2014 self-help book called Richter “a Harvard graduate and Johns Hopkins scientist”. The oldest copy we found that moves the experiment itself to Harvard is a blog post dated August 2020. A shortened sentence may have moved the laboratory.",
+   "status": "likely",
+   "src": [
+    "s7",
+    "s8",
+    "s11",
+    "s5"
+   ]
+  },
+  {
+   "kind": "Suspect",
+   "date": "1990 to 2006",
+   "head": [
+    "The pulpit had its own rats.",
+    "Their numbers never matched."
+   ],
+   "text": "Sermons told a rescued rat story with no scientist named. One has rats drowning within an hour, then lasting over 24 hours. Another says three hours, then thirty. The plot is familiar, but we found no document tying these to Richter.",
+   "status": "unproven",
+   "src": [
+    "s9",
+    "s10",
+    "s14",
+    "s15"
+   ]
+  },
+  {
+   "kind": "Twist",
+   "date": "1972",
+   "head": [
+    "A psychologist retold it.",
+    "The rescue stepped forward."
+   ],
+   "text": "Martin Seligman’s review says rats squeezed until they stopped struggling drowned within 30 minutes, while others swam 60 hours. Putting a rat in water and taking it out repeatedly prevented sudden death. Here, 60 hours belongs to rats nobody had squeezed.",
+   "status": "documented",
+   "src": [
+    "s3"
+   ]
+  },
+  {
+   "kind": "The source",
+   "date": "1957",
+   "head": [
+    "The tame rats swam for days.",
+    "No one had rescued them."
+   ],
+   "text": "Nine of twelve tame rats with trimmed whiskers swam 40 to 60 hours. All 34 newly trapped wild rats died in 1 to 15 minutes. Wild rats first held and dipped briefly, several times, then swam as long as tame ones.",
+   "status": "documented",
+   "src": [
+    "s1"
+   ]
+  },
+  {
+   "kind": "Last twist",
+   "date": "1957, page 193",
+   "head": [
+    "15 minutes and 60 hours do meet.",
+    "The difference was warm water."
+   ],
+   "text": "One sentence in the paper gives average swims of 10 to 15 minutes in cool water, and about 60 hours at 95 degrees Fahrenheit. That contrast is about temperature, not hope. We cannot prove the famous pair of numbers came from there.",
+   "status": "likely",
+   "src": [
+    "s1",
+    "s4"
+   ]
+  }
+ ],
+ "original": {
+  "name": "Curt P. Richter, On the phenomenon of sudden death in animals and man",
+  "date": "May to June 1957",
+  "place": "Johns Hopkins Medical School, Baltimore",
+  "who": "An American psychobiologist, born in Denver in 1894. He studied at Harvard, came to Johns Hopkins in 1919, and worked there for about seventy years. He is best known for his work on the body’s internal clocks.",
+  "scene": "In 1953 a rat in a salt study died hours after its whiskers were clipped. Later, while Richter compared how wild and tame rats cope with stress by timing their swims, clipped wild rats died within minutes.",
+  "why": "Richter wanted to explain sudden deaths, including reports of people dying after a curse. Walter Cannon had blamed racing fear. Richter’s dying rats showed slowing hearts, so he proposed a different path, which he linked to hopelessness.",
+  "really": "Restraint and confinement seemed to kill wild rats quickly. Brief holding, freeing and dipping beforehand prevented it, because the rats “quickly learn that the situation is not actually hopeless”. He gives no count or hours for those rats and calls it work in progress.",
+  "src": [
+   "s1",
+   "s5",
+   "s6"
+  ]
+ },
+ "nodes": [
+  {
+   "id": "n1",
+   "from": null,
+   "also": [],
+   "date": "1942",
+   "title": "Cannon on “voodoo” death",
+   "text": "Walter Cannon collected reports of people who died suddenly after a curse or a broken taboo. He suggested that prolonged fear overdrives the body until the heart fails.",
+   "change": "",
+   "role": "origin",
+   "link": "documented",
+   "src": [
+    "s1"
+   ]
+  },
+  {
+   "id": "n2",
+   "from": null,
+   "also": [],
+   "date": "1953",
+   "title": "One rat loses its whiskers",
+   "text": "In a salt study at Johns Hopkins, a rat whose whiskers were clipped began pushing its snout into corners with a corkscrew motion. It died eight hours later.",
+   "change": "",
+   "role": "origin",
+   "link": "documented",
+   "src": [
+    "s1"
+   ]
+  },
+  {
+   "id": "n3",
+   "from": "n2",
+   "also": [
+    {
+     "from": "n1",
+     "link": "documented"
+    }
+   ],
+   "date": "1957",
+   "title": "Richter’s paper",
+   "text": "Tame rats mostly swam for days in warm water. All 34 clipped wild rats died in 1 to 15 minutes. Wild rats held, freed and dipped briefly beforehand swam as long as tame rats or longer.",
+   "change": "Odd deaths become a theory of hopelessness",
+   "role": "origin",
+   "link": "documented",
+   "src": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "id": "n4",
+   "from": "n3",
+   "also": [],
+   "date": "1972",
+   "title": "Seligman’s retelling",
+   "text": "A medical review on learned helplessness cites Richter. Squeezed rats drown within 30 minutes, others swim 60 hours. Repeated rescue from the water prevents the sudden death.",
+   "change": "Rescue moves to the front, whiskers vanish",
+   "role": "version",
+   "link": "documented",
+   "src": [
+    "s3"
+   ]
+  },
+  {
+   "id": "n5",
+   "from": "n3",
+   "also": [],
+   "date": "1978",
+   "title": "The rats are tested again",
+   "text": "A new study explained the quick deaths “without invoking psychological stages of hopelessness”. It pointed to water jet pressure, whisker cues, body size, swimming ability and a natural diving reflex.",
+   "change": "Hopelessness is no longer needed",
+   "role": "correction",
+   "link": "documented",
+   "src": [
+    "s19"
+   ]
+  },
+  {
+   "id": "n6",
+   "from": "n3",
+   "also": [],
+   "date": "1990",
+   "title": "Two tubs in a sermon",
+   "text": "A church illustration tells of two sets of laboratory rats. One set drowned within an hour. The other was lifted out now and then and swam over 24 hours. A later sermon credits a 1990 devotional.",
+   "change": "No scientist, new numbers, pure hope",
+   "role": "version",
+   "link": "unproven",
+   "src": [
+    "s9",
+    "s14"
+   ]
+  },
+  {
+   "id": "n7",
+   "from": "n6",
+   "also": [],
+   "date": "2004 to 2006",
+   "title": "The numbers drift",
+   "text": "The two tubs story was posted online in December 2004. An April 2006 sermon had one rat that lasted three hours, was rescued, and days later swam about thirty hours.",
+   "change": "Same plot, different hours each time",
+   "role": "version",
+   "link": "unproven",
+   "src": [
+    "s10",
+    "s15"
+   ]
+  },
+  {
+   "id": "n8",
+   "from": "n3",
+   "also": [],
+   "date": "May 2012",
+   "title": "A blogger opens the paper",
+   "text": "A blog post linked Richter’s article and reported what it says: swim times depended on water temperature, and brief handling reduced the hopelessness. It did not add a 15 minute rescue.",
+   "change": "Goes back to the paper",
+   "role": "correction",
+   "link": "documented",
+   "src": [
+    "s16"
+   ]
+  },
+  {
+   "id": "n9",
+   "from": "n3",
+   "also": [
+    {
+     "from": "n4",
+     "link": "unproven"
+    }
+   ],
+   "date": "April 2014",
+   "title": "15 minutes meets 60 hours",
+   "text": "Isaiah Hankel’s Black Hole Focus says rats averaged 15 minutes. Rescued just before drowning, dried, rested and put back, they averaged 60 hours, or 240 times longer. It names Richter and Johns Hopkins.",
+   "change": "One tidy before and after experiment",
+   "role": "version",
+   "link": "likely",
+   "src": [
+    "s7",
+    "s8"
+   ]
+  },
+  {
+   "id": "n10",
+   "from": "n3",
+   "also": [],
+   "date": "May 2014",
+   "title": "A magazine version",
+   "text": "Joseph Hallinan’s Psychology Today piece keeps the 12 tame and 34 wild rats, then says rats picked up just before they were expected to die swam much longer.",
+   "change": "Rescue happens at the last moment",
+   "role": "version",
+   "link": "documented",
+   "src": [
+    "s13"
+   ]
+  },
+  {
+   "id": "n11",
+   "from": "n9",
+   "also": [],
+   "date": "August 2020",
+   "title": "It moves to Harvard",
+   "text": "A blog post says a 1950s Harvard study gave rats 15 minutes, a rescue and a rest, then 60 hours. It names no researcher and no paper. No earlier Harvard copy was found.",
+   "change": "Baltimore becomes Harvard",
+   "role": "version",
+   "link": "likely",
+   "src": [
+    "s11"
+   ]
+  },
+  {
+   "id": "n12",
+   "from": "n11",
+   "also": [],
+   "date": "2021",
+   "title": "The shared post",
+   "text": "Near identical posts spread in 2021, opening “During a brutal study at Harvard in the 1950s”. They name Richter, ask readers to guess the time, and end with the lesson about belief.",
+   "change": "Richter and Harvard now share a sentence",
+   "role": "living",
+   "link": "likely",
+   "src": [
+    "s12",
+    "s17"
+   ]
+  },
+  {
+   "id": "n13",
+   "from": "n9",
+   "also": [
+    {
+     "from": "n3",
+     "link": "documented"
+    }
+   ],
+   "date": "March 2026",
+   "title": "Still swimming",
+   "text": "On a careers podcast, author Nir Eyal tells of wild rats that quit at 15 minutes, were pulled out, and then swam 60 hours, 240 times longer. The show notes link Richter’s paper.",
+   "change": "The paper is cited, the plot stays",
+   "role": "living",
+   "link": "likely",
+   "src": [
+    "s18"
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "date": "1957",
+   "where": "Psychosomatic Medicine",
+   "text": "Wild rats die within 15 minutes. Wild rats held and dipped briefly beforehand swim as long as tame rats, which mostly last 40 to 60 hours.",
+   "changed": "The original report"
+  },
+  {
+   "date": "1972",
+   "where": "Annual Review of Medicine",
+   "text": "Squeezed rats drown within 30 minutes. Rats that were not squeezed swim 60 hours. Repeated rescue prevents the sudden death.",
+   "changed": "Squeezing and rescue take the lead"
+  },
+  {
+   "date": "2004",
+   "where": "Online sermon illustration",
+   "text": "Rats left in a tub drown within an hour. Rats lifted out now and then swim over 24 hours.",
+   "changed": "No names, different hours"
+  },
+  {
+   "date": "2014",
+   "where": "Black Hole Focus, a self-help book",
+   "text": "Rats average 15 minutes. Rescued, dried, rested and put back, they average 60 hours.",
+   "changed": "The tidy pair, and 240 times"
+  },
+  {
+   "date": "2020",
+   "where": "A personal blog",
+   "text": "A 1950s study by Harvard: 15 minutes at first, then 60 hours after a rescue and a rest.",
+   "changed": "Harvard becomes the place"
+  },
+  {
+   "date": "2021",
+   "where": "Posts shared across many sites",
+   "text": "A brutal Harvard study by Curt Richter: 15 minutes, a rescue, then 60 hours.",
+   "changed": "Richter and Harvard joined"
+  }
+ ],
+ "wonder": {
+  "head": [
+   "The lesson came before the test,",
+   "not at the last gasp."
+  ],
+  "text": "The wild rats that swam on and on in Richter’s paper had been held, freed and dipped several times beforehand. He did free some dying rats, and they recovered within minutes, but he reports no timed second swim for them.",
+  "src": [
+   "s1"
+  ]
+ },
+ "findings": [
+  {
+   "claim": "The experiment was done at Johns Hopkins, not Harvard.",
+   "evidence": "The paper’s affiliation is Johns Hopkins Medical School, Baltimore. The National Academy of Sciences memoir has Richter there from 1919.",
+   "conf": "High",
+   "src": [
+    "s1",
+    "s6"
+   ]
+  },
+  {
+   "claim": "The paper describes no rats rescued at 15 minutes that then swam 60 hours.",
+   "evidence": "Brief holding and dipping came beforehand, with no count or hours given. Dying rats that were freed recovered in minutes, but no timed second swim is reported.",
+   "conf": "High",
+   "src": [
+    "s1"
+   ]
+  },
+  {
+   "claim": "Long swims needed no rescue.",
+   "evidence": "Nine of twelve tame, clipped rats swam 40 to 60 hours. Most intact control rats swam 60 to 80 hours at 95 degrees Fahrenheit.",
+   "conf": "High",
+   "src": [
+    "s1"
+   ]
+  },
+  {
+   "claim": "Fifteen minutes was the outer limit for clipped wild rats in warm water.",
+   "evidence": "All 34 newly trapped, clipped wild rats died 1 to 15 minutes after going into water at 95 degrees Fahrenheit.",
+   "conf": "High",
+   "src": [
+    "s1"
+   ]
+  },
+  {
+   "claim": "The core idea is fairly told: Richter did write about hopelessness.",
+   "evidence": "He wrote that once hopelessness was removed the rats did not die, and that prepared wild rats swam as long as tame ones.",
+   "conf": "High",
+   "src": [
+    "s1"
+   ]
+  },
+  {
+   "claim": "Hopelessness as the cause was challenged.",
+   "evidence": "A 1978 study tied the deaths to jet pressure, whisker cues, body size, swimming ability and the diving reflex. We read its abstract only.",
+   "conf": "Medium",
+   "src": [
+    "s19"
+   ]
+  },
+  {
+   "claim": "The 15 minute to 60 hour version was in print by 2014.",
+   "evidence": "A 2016 blog reproduces the passage and credits Isaiah Hankel’s Black Hole Focus, released in April 2014. No earlier copy was found.",
+   "conf": "Medium",
+   "src": [
+    "s7",
+    "s8"
+   ]
+  },
+  {
+   "claim": "Harvard probably slipped in from Richter’s student days.",
+   "evidence": "Retellings call Richter a Harvard graduate. The oldest copy found that places the study there is dated August 2020.",
+   "conf": "Low",
+   "src": [
+    "s7",
+    "s11",
+    "s5"
+   ]
+  }
+ ],
+ "open": [
+  "Whether anyone joined 15 minutes and 60 hours before the 2014 book. Printed books, magazines and talks that are not online could hold an older copy.",
+  "Who first placed the experiment at Harvard. The 2020 blog post was edited later and may itself be a copy.",
+  "Where the sermon versions come from. The 1990 devotional they credit was not seen, and none of them names Richter.",
+  "How many wild rats Richter prepared by holding and dipping, and exactly how long each one swam. The paper does not say.",
+  "Whether the 15 minutes in the story comes from the wild rats, from the cool water figure, or from somewhere else."
+ ],
+ "method": "We read Richter’s paper as scanned text, where the figure of 60 hours at 95 degrees is partly garbled. A psychology professor’s 2009 reading of the same chart supports it. We searched for dated retellings. We did not open Seligman’s 1975 book, Hankel’s book, the 1990 devotional, or the full 1978 study.",
+ "sources": [
+  {
+   "id": "s1",
+   "title": "Curt P. Richter, On the phenomenon of sudden death in animals and man, Psychosomatic Medicine 19, pages 191 to 198, 1957 (scanned copy)",
+   "url": "https://scispace.com/pdf/on-the-phenomenon-of-sudden-death-in-animals-and-man-rtbrq5ic5y.pdf",
+   "read": "source"
+  },
+  {
+   "id": "s2",
+   "title": "PubMed record for Richter 1957",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/13432092/",
+   "read": "source"
+  },
+  {
+   "id": "s3",
+   "title": "Martin E. P. Seligman, Learned Helplessness, Annual Review of Medicine 23, pages 407 to 412, 1972",
+   "url": "https://ppc.sas.upenn.edu/sites/default/files/learnedhelplessness.pdf",
+   "read": "source"
+  },
+  {
+   "id": "s4",
+   "title": "Stephen L. Black, message to the TIPS psychology teaching list on Richter’s Figure 2, 4 March 2009",
+   "url": "https://www.mail-archive.com/tips@acsun.frostburg.edu/msg28448.html",
+   "read": "source"
+  },
+  {
+   "id": "s5",
+   "title": "Curt Richter, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Curt_Richter",
+   "read": "source"
+  },
+  {
+   "id": "s6",
+   "title": "Jay Schulkin and others, Curt Paul Richter, National Academy of Sciences Biographical Memoir, 1994",
+   "url": "https://www.nasonline.org/wp-content/uploads/2024/06/richter-curt.pdf",
+   "read": "source"
+  },
+  {
+   "id": "s7",
+   "title": "Drowning Rats, Rentals and Beans blog, 24 October 2016, reproducing a passage credited to Isaiah Hankel, Black Hole Focus",
+   "url": "https://rentalsandbeans.com/2016/10/24/drowning-rats/",
+   "read": "source"
+  },
+  {
+   "id": "s8",
+   "title": "Black Hole Focus by Isaiah Hankel, Wiley, book listing with release date 24 April 2014",
+   "url": "https://books.apple.com/us/book/black-hole-focus/id870526045",
+   "read": "source"
+  },
+  {
+   "id": "s9",
+   "title": "Laboratory Experiment, Bible.org sermon illustration, undated",
+   "url": "https://bible.org/illustration/laboratory-experiment",
+   "read": "source"
+  },
+  {
+   "id": "s10",
+   "title": "Hope, SermonCentral illustration, 28 December 2004",
+   "url": "https://www.sermoncentral.com/sermon-illustrations/19317/hope-by-lou-nicholes",
+   "read": "source"
+  },
+  {
+   "id": "s11",
+   "title": "The Hope Experiment, A Train Of Thoughts blog, 27 August 2020",
+   "url": "https://arjunaatwar.wordpress.com/2020/08/27/the-hope-experiment/",
+   "read": "source"
+  },
+  {
+   "id": "s12",
+   "title": "The power of hope, Medium post, 13 February 2021",
+   "url": "https://jerryltan168.medium.com/the-power-of-hope-cbdd59500d8c",
+   "read": "source"
+  },
+  {
+   "id": "s13",
+   "title": "Joseph T. Hallinan, The Remarkable Power of Hope, Psychology Today, 7 May 2014",
+   "url": "https://www.psychologytoday.com/gb/blog/kidding-ourselves/201405/the-remarkable-power-of-hope",
+   "read": "source"
+  },
+  {
+   "id": "s14",
+   "title": "Hold on, The Dirt Path Sermon Podcast, 16 October 2022, crediting Today in the Word, 1990, page 34",
+   "url": "https://www.buzzsprout.com/565063/11487550-hold-on",
+   "read": "source"
+  },
+  {
+   "id": "s15",
+   "title": "Pat Higgins, Will We Endure to the End? (Part One), CGG Weekly, 29 April 2022, recounting a sermon of 19 April 2006",
+   "url": "https://www.cgg.org/index.cfm/library/weekly/id/1099/will-we-endure-to-end-part-one.htm",
+   "read": "source"
+  },
+  {
+   "id": "s16",
+   "title": "Choosing Hope: Like a Drowned Rat, blog post, 19 May 2012",
+   "url": "https://elpiseklektos.blogspot.com/2012/05/like-drowned-rat.html",
+   "read": "source"
+  },
+  {
+   "id": "s17",
+   "title": "The Hope Experiment, Medium post, June 2021",
+   "url": "https://medium.com/@atunluse/the-hope-experiment-532c3fa26c63",
+   "read": "source"
+  },
+  {
+   "id": "s18",
+   "title": "How to be Awesome at Your Job, episode 1136 with Nir Eyal, 12 March 2026",
+   "url": "https://awesomeatyourjob.com/1136-how-to-reshape-your-beliefs-to-unlock-hidden-capabilities-with-nir-eyal/",
+   "read": "source"
+  },
+  {
+   "id": "s19",
+   "title": "Hopelessness-induced sudden death in rats: anthropomorphism for experimentally induced drownings?, Journal of Nervous and Mental Disease 166, pages 387 to 401, 1978 (abstract page)",
+   "url": "https://scilit.com/publications/6bb5960df33c02e69982df8c36fa5efd",
+   "read": "source"
+  }
+ ],
+ "knit": {
+  "words": [
+   "HOPE"
+  ],
+  "motif": "rat",
+  "wool": "oat"
+ },
+ "parts": [
+  {
+   "t": "A Harvard scientist",
+   "about": "who",
+   "status": "unproven",
+   "truth": "Curt Richter did study at Harvard, but he ran this work at Johns Hopkins."
+  },
+  {
+   "t": "Rats drown after 15 minutes",
+   "about": "numbers",
+   "status": "likely",
+   "truth": "True of newly trapped wild rats with clipped whiskers. Most tame rats swam for days."
+  },
+  {
+   "t": "Rescued rats swam 60 hours",
+   "about": "numbers",
+   "status": "unproven",
+   "truth": "The paper times no rat rescued at 15 minutes and put back."
+  },
+  {
+   "t": "The difference was hope",
+   "about": "event",
+   "status": "likely",
+   "truth": "Richter did write about hopelessness. A 1978 study explained the deaths without it."
+  }
+ ],
+ "asks": {
+  "0": {
+   "q": "Where was the laboratory?",
+   "options": [
+    "Harvard",
+    "Johns Hopkins",
+    "Nobody knows"
+   ],
+   "right": 1
+  },
+  "4": {
+   "q": "How long did most tame rats swim with no rescue at all?",
+   "options": [
+    "15 minutes",
+    "About a day",
+    "40 to 60 hours"
+   ],
+   "right": 2
+  },
+  "5": {
+   "q": "15 minutes and 60 hours do share a sentence in the paper. What changed between them?",
+   "options": [
+    "Hope",
+    "Water temperature",
+    "The size of the rats"
+   ],
+   "right": 1
+  }
+ },
+ "researched": "January 1, 2027"
+}

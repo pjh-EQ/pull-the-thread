@@ -1,0 +1,651 @@
+{
+ "id": "frog",
+ "kind": "Story",
+ "title": "The Boiling Frog",
+ "claim": "Drop a frog in boiling water and it leaps out. Put it in cool water, warm it slowly, and it will sit there until it boils to death.",
+ "credited": "an old science experiment, usually with no name or date",
+ "verdict": {
+  "label": "Changed on the way",
+  "line": "Frogs usually try to leave warming water. In the 1870s, extremely slow heating reportedly killed some that never moved, but far below boiling."
+ },
+ "pulls": [
+  {
+   "kind": "Clue",
+   "date": "1989",
+   "head": [
+    "The story has a lab behind it.",
+    "The lab has no name."
+   ],
+   "text": "In Time magazine in January 1989, Al Gore told it as “an old science experiment”. He did not say whose, or when. That is how the story usually travels: it sounds like science, but the scientist has gone missing.",
+   "status": "documented",
+   "src": [
+    "s7"
+   ]
+  },
+  {
+   "kind": "Clue",
+   "date": "1931 and 1960",
+   "head": [
+    "Same frog, different worries.",
+    "First hard times, then Cold War."
+   ],
+   "text": "A Chicago Tribune column used the full story in June 1960 to warn Americans about the Cold War. A fact checker reports a shorter version from Ohio in 1931, about Omaha in the Depression. We found no earlier copy of the parable.",
+   "status": "likely",
+   "src": [
+    "s3",
+    "s6"
+   ]
+  },
+  {
+   "kind": "Suspect",
+   "date": "1897",
+   "head": [
+    "A Yale psychologist wrote it down.",
+    "But it was not their experiment."
+   ],
+   "text": "In The New Psychology, E. W. Scripture wrote that a live frog could “be boiled without a movement” if heated slowly enough. A footnote gave the trail: Heinzmann 1872, Fratscher 1875, Sedgwick 1882. Scripture was passing on older work.",
+   "status": "documented",
+   "src": [
+    "s2",
+    "s13",
+    "s19"
+   ]
+  },
+  {
+   "kind": "Twist",
+   "date": "2020",
+   "head": [
+    "Modern frogs were asked again.",
+    "The healthy ones walked out."
+   ],
+   "text": "Researchers in Brazil warmed young bullfrogs in a metal container they could leave. All 15 fully hydrated frogs left, at a body temperature near 36 °C, at every speed of warming tried. But eight of 15 badly dehydrated frogs stayed and died.",
+   "status": "documented",
+   "src": [
+    "s4",
+    "s3"
+   ]
+  },
+  {
+   "kind": "The source",
+   "date": "1869",
+   "head": [
+    "Two frogs sat in warming water.",
+    "One of them had no brain."
+   ],
+   "text": "Friedrich Goltz was asking whether the spinal cord can feel. His whole frog grew uneasy at 25 °C, struggled to get out, and died at 42 °C. His frog without a brain sat still until it died at 56 °C.",
+   "status": "documented",
+   "src": [
+    "s1"
+   ]
+  },
+  {
+   "kind": "Last twist",
+   "date": "1872 to 1875",
+   "head": [
+    "Whole frogs sat still as well.",
+    "No pot ever came to a boil."
+   ],
+   "text": "Heinzmann and Fratscher heated frogs with brains far more slowly than Goltz. One reportedly went from 20 to 38 °C in over two hours and stopped breathing without trying to leave. That is about as warm as you are.",
+   "status": "likely",
+   "src": [
+    "s3",
+    "s2"
+   ]
+  }
+ ],
+ "original": {
+  "name": "Friedrich Goltz’s heated frog experiment",
+  "date": "1869",
+  "place": "Published in Berlin",
+  "who": "Friedrich Leopold Goltz (1834 to 1902) was a German physiologist. The experiment appears in a 130 page book on how the nerve centres of the frog work.",
+  "scene": "In 1853 Eduard Pflüger had begun publishing experiments on living frogs without heads that still seemed to act with purpose. Scientists argued for decades over whether a spinal cord alone could feel anything.",
+  "why": "Goltz compared a whole frog with one whose brain was removed. If the second did not react to deadly heat, that suggested the spinal cord does not feel. The philosopher George Henry Lewes repeated the test and disagreed.",
+  "really": "The whole frog noticed the heat and could not get out. The brainless frog sat still, yet still wiped acid off its back. It was a test of nerves and feeling, with no lesson about ignoring slow danger.",
+  "src": [
+   "s1",
+   "s5",
+   "s18"
+  ]
+ },
+ "nodes": [
+  {
+   "id": "n1",
+   "from": null,
+   "also": [],
+   "date": "1869",
+   "title": "Goltz heats two frogs",
+   "text": "A whole frog struggles to escape from 25 °C and dies at 42 °C. A frog with its brain removed sits still and dies at 56 °C.",
+   "change": "",
+   "role": "origin",
+   "link": "documented",
+   "src": [
+    "s1",
+    "s5"
+   ]
+  },
+  {
+   "id": "n2",
+   "from": "n1",
+   "also": [],
+   "date": "1872",
+   "title": "Heinzmann slows the heat",
+   "text": "A. Heinzmann warms frogs over about 90 minutes, from about 21 to 37.5 °C, and reports that even whole frogs can be heated without trying to escape.",
+   "change": "Much slower heat, and frogs with brains",
+   "role": "version",
+   "link": "likely",
+   "src": [
+    "s3",
+    "s2",
+    "s14"
+   ]
+  },
+  {
+   "id": "n3",
+   "from": "n1",
+   "also": [],
+   "date": "1873",
+   "title": "Lewes tells it in Nature",
+   "text": "George Henry Lewes describes Goltz’s two frogs in English, says they have checked the facts, and disputes the conclusion. Lewes argues the brainless frog has lost its sense of heat, not all feeling.",
+   "change": "Goltz’s test reaches readers of English",
+   "role": "version",
+   "link": "documented",
+   "src": [
+    "s1"
+   ]
+  },
+  {
+   "id": "n4",
+   "from": "n2",
+   "also": [],
+   "date": "1875",
+   "title": "Fratscher goes slower still",
+   "text": "Carl Fratscher repeats the slow heating. One whole frog goes from 20 to 38 °C in 2 hours 16 minutes and stops breathing. When another is warmed faster, it becomes agitated and tries to escape.",
+   "change": "Shows that the speed of heating matters",
+   "role": "version",
+   "link": "documented",
+   "src": [
+    "s3",
+    "s2"
+   ]
+  },
+  {
+   "id": "n5",
+   "from": "n4",
+   "also": [
+    {
+     "from": "n1",
+     "link": "documented"
+    },
+    {
+     "from": "n2",
+     "link": "documented"
+    }
+   ],
+   "date": "1882",
+   "title": "Sedgwick settles the quarrel",
+   "text": "William Sedgwick says both sides saw something real. Heat slowly enough and even a normal frog makes no reflex movement. Heat a little faster and the normal frog will not stay quiet.",
+   "change": "Explains the clash by the rate of heating",
+   "role": "correction",
+   "link": "documented",
+   "src": [
+    "s2",
+    "s3"
+   ]
+  },
+  {
+   "id": "n6",
+   "from": "n4",
+   "also": [
+    {
+     "from": "n2",
+     "link": "documented"
+    },
+    {
+     "from": "n5",
+     "link": "documented"
+    }
+   ],
+   "date": "1897",
+   "title": "Scripture says “boiled”",
+   "text": "E. W. Scripture’s popular book says a live frog can be boiled without a movement. The example warms by 0.002 °C a second and the frog is found dead after 2½ hours.",
+   "change": "A slow warming is now called boiling",
+   "role": "version",
+   "link": "documented",
+   "src": [
+    "s2",
+    "s13",
+    "s19"
+   ]
+  },
+  {
+   "id": "n7",
+   "from": "n6",
+   "also": [],
+   "date": "1931",
+   "title": "Omaha in the Depression",
+   "text": "The Dayton Daily News reportedly compares people in Omaha to a slowly boiling frog that has started to accept the pain. We know this only through a later fact check.",
+   "change": "The frog becomes a picture of people",
+   "role": "version",
+   "link": "unproven",
+   "src": [
+    "s6"
+   ]
+  },
+  {
+   "id": "n8",
+   "from": "n7",
+   "also": [
+    {
+     "from": "n6",
+     "link": "unproven"
+    }
+   ],
+   "date": "1960",
+   "title": "A Cold War warning",
+   "text": "Walter Trohan writes in the Chicago Tribune that a frog dropped in boiling water leaps out, but one dropped in cold water can be cooked before it realizes. Trohan applies this to Americans.",
+   "change": "The leap out of hot water joins in",
+   "role": "version",
+   "link": "unproven",
+   "src": [
+    "s3"
+   ]
+  },
+  {
+   "id": "n9",
+   "from": "n8",
+   "also": [],
+   "date": "1989",
+   "title": "Gore and the planet",
+   "text": "Al Gore tells the story in Time as an old science experiment and uses it to explain why people are slow to act on the environment.",
+   "change": "The danger is now environmental",
+   "role": "version",
+   "link": "unproven",
+   "src": [
+    "s7"
+   ]
+  },
+  {
+   "id": "n10",
+   "from": "n8",
+   "also": [],
+   "date": "1990",
+   "title": "Senge and the workplace",
+   "text": "Peter Senge’s The Fifth Discipline uses the boiled frog to show how organizations notice sudden change but miss slow change. By 1999 it is called a familiar story among people who study organizations.",
+   "change": "The frog becomes a company",
+   "role": "version",
+   "link": "unproven",
+   "src": [
+    "s12",
+    "s11"
+   ]
+  },
+  {
+   "id": "n11",
+   "from": "n10",
+   "also": [],
+   "date": "by 2006",
+   "title": "A frog scientist objects",
+   "text": "Zoologist Victor Hutchison says the legend is entirely incorrect. In tests that warm water by about 2 °F a minute, frogs grow more active and jump out if they can.",
+   "change": "Checks the tale against modern frog tests",
+   "role": "correction",
+   "link": "likely",
+   "src": [
+    "s8"
+   ]
+  },
+  {
+   "id": "n12",
+   "from": "n3",
+   "also": [
+    {
+     "from": "n1",
+     "link": "documented"
+    }
+   ],
+   "date": "2009 to now",
+   "title": "“Only without a brain”",
+   "text": "Writers rediscover Goltz through the 1873 Nature article and say frogs stay put only if the brain is removed. A newspaper column repeated this in December 2026. It leaves out Heinzmann and Fratscher.",
+   "change": "The correction drops half the evidence",
+   "role": "living",
+   "link": "documented",
+   "src": [
+    "s9",
+    "s10"
+   ]
+  },
+  {
+   "id": "n13",
+   "from": "n11",
+   "also": [],
+   "date": "2020",
+   "title": "Bullfrogs in Brazil",
+   "text": "All 15 fully hydrated young bullfrogs leave a warming container near 36 °C, at every heating speed tried. Eight of 15 severely dehydrated frogs do not leave, and die.",
+   "change": "Adds thirst as a reason to stay",
+   "role": "correction",
+   "link": "likely",
+   "src": [
+    "s4",
+    "s3"
+   ]
+  },
+  {
+   "id": "n14",
+   "from": "n9",
+   "also": [
+    {
+     "from": "n10",
+     "link": "likely"
+    }
+   ],
+   "date": "2026",
+   "title": "The parable today",
+   "text": "The frog still warns about slow harm. In January 2026 a psychiatrist used it for climate change, worn out doctors and illnesses that build up gradually.",
+   "change": "Now fits almost any slow harm",
+   "role": "living",
+   "link": "likely",
+   "src": [
+    "s15"
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "date": "1869",
+   "where": "Goltz, as described in Nature in 1873",
+   "text": "A whole frog struggles to get out of warming water. A frog without a brain sits still until it dies.",
+   "changed": "The starting point"
+  },
+  {
+   "date": "1897",
+   "where": "Scripture, The New Psychology",
+   "text": "A live frog can be boiled without moving if the water is heated slowly enough.",
+   "changed": "No mention of brains, and the word boiled"
+  },
+  {
+   "date": "1931",
+   "where": "Dayton Daily News, as reported by a fact checker",
+   "text": "People in hard times are like a slowly boiling frog that has begun to accept the pain.",
+   "changed": "The frog stands for people"
+  },
+  {
+   "date": "1960",
+   "where": "Walter Trohan, Chicago Tribune",
+   "text": "One frog leaps out of boiling water. The other starts in cold water and is cooked before it realizes the trouble.",
+   "changed": "Two pots, and a moral"
+  },
+  {
+   "date": "1989",
+   "where": "Al Gore, Time",
+   "text": "An old science experiment: slowly heated, the frog sits and boils. Put into water already boiling, it jumps out at once.",
+   "changed": "Told as proven science about nerves"
+  },
+  {
+   "date": "1996",
+   "where": "Daniel Quinn, The Story of B",
+   "text": "The frog relaxes in tepid water like a person in a hot bath, and lets itself be boiled with a smile.",
+   "changed": "The frog now enjoys it"
+  }
+ ],
+ "wonder": {
+  "head": [
+   "The frog was never boiled.",
+   "It was about as warm as you are."
+  ],
+  "text": "In one 1875 test, a frog sat in slowly warmed water until it reportedly stopped breathing. The water reached only 38 °C, close to the temperature inside your own body and more than 60 degrees below boiling.",
+  "src": [
+   "s3"
+  ]
+ },
+ "findings": [
+  {
+   "claim": "Goltz’s whole frog tried to escape. Only the frog without a brain sat still.",
+   "evidence": "Lewes in Nature, 1873, gives both frogs: uneasy at 25 °C and dead at 42 °C, against still and dead at 56 °C.",
+   "conf": "High",
+   "src": [
+    "s1"
+   ]
+  },
+  {
+   "claim": "Two later experimenters reported that whole frogs also stayed when heated extremely slowly.",
+   "evidence": "Sedgwick, Scripture and modern summaries of Heinzmann and Fratscher agree. We could not read either German paper ourselves.",
+   "conf": "Medium",
+   "src": [
+    "s2",
+    "s3"
+   ]
+  },
+  {
+   "claim": "Those frogs died far below boiling point.",
+   "evidence": "Reported end temperatures are 36.5 to 38 °C for Fratscher and about 37.5 °C for Heinzmann. Goltz’s frogs died at 42 and 56 °C.",
+   "conf": "Medium",
+   "src": [
+    "s3",
+    "s1"
+   ]
+  },
+  {
+   "claim": "Hydrated frogs in a modern test left at every heating speed tried.",
+   "evidence": "All 15 fully hydrated bullfrogs left at an average of 35.89 °C, with warming of 0.17 to 0.87 °C a minute.",
+   "conf": "High",
+   "src": [
+    "s4"
+   ]
+  },
+  {
+   "claim": "A much quoted modern rebuttal used much faster heating than the 1870s tests.",
+   "evidence": "Hutchison describes about 2 °F a minute, roughly 1.1 °C. Fratscher’s rate was about 0.13 °C a minute.",
+   "conf": "Medium",
+   "src": [
+    "s8",
+    "s3",
+    "s17"
+   ]
+  },
+  {
+   "claim": "The parable was in print by 1960, and probably by 1931.",
+   "evidence": "The 1960 column is quoted with date and page. The 1931 column is known to us only through one fact check.",
+   "conf": "Medium",
+   "src": [
+    "s3",
+    "s6"
+   ]
+  },
+  {
+   "claim": "No document we found shows how the laboratory result became a parable.",
+   "evidence": "Scripture’s 1897 wording is close to the later story, but none of the later tellers we read cites Scripture or the German papers.",
+   "conf": "Medium",
+   "src": [
+    "s2",
+    "s7",
+    "s16"
+   ]
+  }
+ ],
+ "open": [
+  "Who first turned the experiment into a lesson about people. The 1931 column is the earliest we know of, and we have not seen the page itself.",
+  "How free the slowly heated frogs of 1872 and 1875 really were to leave, and whether they stayed quiet or had already stiffened from heat.",
+  "Whether anyone has repeated the extremely slow heating in water with healthy frogs. The 2020 test used a dry container.",
+  "The exact year of Sedgwick’s paper. Scripture cites it as 1882, the scanned volume is catalogued as 1883, and some modern pages say 1888."
+ ],
+ "method": "We searched backward from today’s wording and forward from Goltz. We read the 1873 Nature article and the 2020 frog study. We could not open the text of Goltz, Heinzmann, Fratscher, Sedgwick or Scripture, or the 1931 and 1960 newspaper pages, and relied on published extracts. The Atlantic and Fast Company pages were also closed to us.",
+ "sources": [
+  {
+   "id": "s1",
+   "title": "George Henry Lewes, “Sensation in the Spinal Cord”, Nature, 4 December 1873",
+   "url": "https://www.nature.com/articles/009083b0.pdf",
+   "read": "source"
+  },
+  {
+   "id": "s2",
+   "title": "Wikipedia talk page, “Boiling frog/sources”, long extracts from Sedgwick (1882), Hall and Motora (1887) and Scripture (1897)",
+   "url": "",
+   "read": "secondhand"
+  },
+  {
+   "id": "s3",
+   "title": "Wikipedia, “Boiling frog”, with quoted footnotes for Fratscher (1875) and Walter Trohan, Chicago Tribune, 6 June 1960, page 2",
+   "url": "https://en.wikipedia.org/wiki/Boiling_frog",
+   "read": "secondhand"
+  },
+  {
+   "id": "s4",
+   "title": "Guevara-Molina, Gomes and Camacho, “Effects of dehydration on thermoregulatory behavior and thermal tolerance limits of Rana catesbeiana”, Journal of Thermal Biology, 2020",
+   "url": "https://repositorio.usp.br/directbitstream/9df3fb08-6a1e-4f05-ac8e-b4d324a6a6b6/3011608.pdf",
+   "read": "source"
+  },
+  {
+   "id": "s5",
+   "title": "Friedrich Goltz, Beiträge zur Lehre von den Functionen der Nervencentren des Frosches, Berlin, 1869 (catalogue record only)",
+   "url": "https://wellcomecollection.org/works/thte9wsg",
+   "read": "secondhand"
+  },
+  {
+   "id": "s6",
+   "title": "Adil Batuhan Aktaş, “Urban legends: Does a frog die in slowly heated water without noticing?”, Teyit, 26 December 2024, citing the Dayton Daily News, 13 September 1931, page 14",
+   "url": "https://en.teyit.org/fact-check/urban-legends-does-a-frog-die-in-slowly-heated-water-without-noticing",
+   "read": "secondhand"
+  },
+  {
+   "id": "s7",
+   "title": "Albert Gore, “Planet of the Year: What Is Wrong With Us?”, Time, 2 January 1989",
+   "url": "https://time.com/archive/6701468/planet-of-the-year-what-is-wrong-with-us/",
+   "read": "source"
+  },
+  {
+   "id": "s8",
+   "title": "John Derbyshire, “How to Boil a Frog”, National Review, 25 January 2006, reprinting Victor Hutchison’s statement from Snopes",
+   "url": "https://www.nationalreview.com/corner/how-boil-frog-john-derbyshire/",
+   "read": "source"
+  },
+  {
+   "id": "s9",
+   "title": "Grist, “Turns out humans are not like slowly boiling frogs”, 27 July 2009",
+   "url": "https://grist.org/article/turns-out-humans-are-not-like-slowly-boiling-frogs-we-are-like-slowly-boili",
+   "read": "source"
+  },
+  {
+   "id": "s10",
+   "title": "Tom Eaton, column on brainless frogs, TimesLIVE, 11 December 2026",
+   "url": "https://www.timeslive.co.za/opinion/2026-12-11-tom-eaton-brainless-frogs-do-nothing-as-they-slowly-boil-to-death-not-us/",
+   "read": "source"
+  },
+  {
+   "id": "s11",
+   "title": "Daniel H. Kim, “Shifting the Burden: Moving Beyond a Reactive Orientation”, The Systems Thinker, June/July 1999",
+   "url": "https://thesystemsthinker.com/wp-content/uploads/pdfs/100502pk.pdf",
+   "read": "source"
+  },
+  {
+   "id": "s12",
+   "title": "Saylor textbook, Focusing on Organizational Change, citing Peter Senge, The Fifth Discipline, 1990, page 23",
+   "url": "https://saylordotorg.github.io/text_focusing-on-organizational-change/s08-02-systems-thinking-and-organizat.html",
+   "read": "secondhand"
+  },
+  {
+   "id": "s13",
+   "title": "Karl Kruszelnicki, “Frog fable brought to boil”, ABC Science, 7 December 2010, quoting Scripture (1897)",
+   "url": "https://www.abc.net.au/science/articles/2010/12/07/3085614.htm",
+   "read": "secondhand"
+  },
+  {
+   "id": "s14",
+   "title": "A. Heinzmann, “Ueber die Wirkung sehr allmäliger Aenderungen thermischer Reize auf die Empfindungsnerven”, Pflügers Archiv, 1872 (text could not be read)",
+   "url": "https://zenodo.org/records/2397982",
+   "read": "secondhand"
+  },
+  {
+   "id": "s15",
+   "title": "H. Steven Moffic, “Boiling Frogs in an Ice Cold Climate and Elsewhere”, Psychiatric Times, 23 January 2026",
+   "url": "https://www.psychiatrictimes.com/view/boiling-frogs-in-an-ice-cold-climate-and-elsewhere",
+   "read": "source"
+  },
+  {
+   "id": "s16",
+   "title": "Daniel Quinn, “The Boiling Frog”, excerpt from The Story of B, 1996",
+   "url": "https://faculty.washington.edu/rturner1/Sustainability/Bibliography/docs/The_Boiling_Frog.pdf",
+   "read": "source"
+  },
+  {
+   "id": "s17",
+   "title": "Garson O’Toole, message on the American Dialect Society list, 5 August 2011",
+   "url": "https://listserv.linguistlist.org/pipermail/ads-l/2011-August/111242.html",
+   "read": "source"
+  },
+  {
+   "id": "s18",
+   "title": "Gresham College, “The Curious Case of the Decapitated Frog”, talk by Alexander Klein, 1 December 2016",
+   "url": "https://gresham.ac.uk/node/13197",
+   "read": "source"
+  },
+  {
+   "id": "s19",
+   "title": "E. W. Scripture, The New Psychology, London, 1897, page 300 (scan; we read the opening pages but could not reach page 300)",
+   "url": "https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t11n7zv68.txt",
+   "read": "secondhand"
+  }
+ ],
+ "knit": {
+  "words": [
+   "SIT",
+   "STILL"
+  ],
+  "motif": "frog",
+  "wool": "stone"
+ },
+ "parts": [
+  {
+   "t": "It was a real experiment",
+   "about": "event",
+   "status": "likely",
+   "truth": "Several were, in Germany from 1869. None of them is the tidy two-pot story."
+  },
+  {
+   "t": "It leaps out of boiling water",
+   "about": "event",
+   "status": "unproven",
+   "truth": "We found no test of this. That half of the story appears in print by 1960."
+  },
+  {
+   "t": "It sits still if you heat it slowly",
+   "about": "event",
+   "status": "likely",
+   "truth": "Healthy frogs usually leave. Two 1870s studies reported that extremely slow heating was different."
+  },
+  {
+   "t": "It boils to death",
+   "about": "event",
+   "status": "unproven",
+   "truth": "The slowly heated frogs died near 38 °C, far below boiling."
+  }
+ ],
+ "asks": {
+  "2": {
+   "q": "Who put the boiled frog in a popular science book?",
+   "options": [
+    "A psychologist",
+    "A chef",
+    "A weather forecaster"
+   ],
+   "right": 0
+  },
+  "3": {
+   "q": "Healthy frogs, slowly warmed, in 2020. What did they do?",
+   "options": [
+    "Stayed put",
+    "Left",
+    "Fell asleep"
+   ],
+   "right": 1
+  },
+  "4": {
+   "q": "In 1869, one frog did sit still. Why?",
+   "options": [
+    "It was asleep",
+    "It was very old",
+    "Its brain had been removed"
+   ],
+   "right": 2
+  }
+ },
+ "researched": "January 1, 2027"
+}
