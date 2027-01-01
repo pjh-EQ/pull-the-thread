@@ -34,7 +34,7 @@ function rack() {
 }
 
 /* sound */
-const snd = $('#snd'), setSound = (v, asked) => { Sound.set(v, asked); snd.setAttribute('aria-pressed', v); snd.querySelector('span').textContent = v ? 'Sound on' : 'Sound off'; store.set('sound', v); };
+const snd = $('#snd'), setSound = (v, asked) => { Sound.set(v, asked); snd.setAttribute('aria-pressed', v); snd.querySelector('b').textContent = v ? 'on' : 'off'; store.set('sound', v); };
 snd.onclick = () => setSound(!Sound.on); if (store.get('sound')) setSound(true, false);
 
 /* views */
