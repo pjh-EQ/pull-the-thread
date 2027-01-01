@@ -104,7 +104,7 @@ Created by Peter Jin Hong, humans+AI. To cite it, see `CITATION.cff`. Thanks are
 ## Licence
 
 - **Code** (`index.html`, `css/`, `js/`, `tools/`): MIT, in `LICENSE`.
-- **Stories and words** (`cases/`, `skill/`, `docs/`, the paintings in `art/`, the guitar loop in `audio/`, and the text on the page): Creative Commons Attribution 4.0 International (CC BY 4.0), in `LICENSE-STORIES`.
+- **Stories and words** (`cases/`, `skill/`, `docs/`, the paintings in `art/`, the guitar loop in `audio/`, the recorded strums in `tools/guitar/strums/`, and the text on the page): Creative Commons Attribution 4.0 International (CC BY 4.0), in `LICENSE-STORIES`.
 - **The clothes hanger**: [Clothes Hanger](https://thenounproject.com/icon/clothes-hanger-7905/) by Justin Alexander from Noun Project, CC BY 3.0, redrawn. It keeps its own licence.
 
 You can use, change and share both, including commercially. Keep the copyright notice with the code. With the stories, credit Peter Jin Hong, link to the licence, and say what you changed.
