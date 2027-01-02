@@ -85,7 +85,7 @@ Then open `http://localhost:8000`. It needs a small web server because the page 
 | `js/report.js` | The report as text, a page or a picture |
 | `js/ink.js`, `art/` | The ink-wash animals, each in two stages: soft colour first, then the finished picture as the evidence comes in |
 | `art/making/` | Three earlier frogs, kept for the behind-the-scenes section |
-| `js/sound.js`, `audio/` | “Undone Grunge”, an original guitar loop inspired by Weezer’s “Undone – The Sweater Song”, built from strums that Peter Jin Hong played and recorded. The file is the 24 seconds Peter picked by ear: two rounds and the first chord landing again. Each pull plays both rounds, with a quick fade in and a long fade out. The last pull ends on one last chord. Off until the visitor turns it on. `tools/guitar/played.py` builds it from the 32 strums in `tools/guitar/strums/`, with the amplifier, the room and a quiet bass from `make.py` |
+| `js/sound.js`, `audio/` | “Undone Grunge”, an original guitar loop inspired by Weezer’s “Undone – The Sweater Song”, built from strums that Peter Jin Hong played and recorded. The file is the 24 seconds Peter picked by ear: two rounds and the first chord landing again. Each pull plays both rounds, with a quick fade in and a long fade out. The last pull ends on one last chord. Off until the visitor turns it on. `tools/guitar/played.py` builds it from the twelve strums in `tools/guitar/strums/`, with a warm amplifier, a big room and a soft bass. The G is played by the F sharp strums, because a second string rang through every G in the recording |
 | `js/exhibits.js` | The drawings under each sweater |
 | `js/app.js` | The game itself |
 | `cases/` | One file for each of the eight stories |
