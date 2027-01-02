@@ -3,7 +3,8 @@
    Peter Jin Hong played it. tools/guitar/played.py builds both files from the recorded strums. */
 const Sound = (() => {
   let ctx = null, on = false, loop = null, bufs = null, files = null, timer = 0, turn = 0;
-  const LOW = .32, HIGH = .9, LENGTH = 11.428571, LEAD = .428571, IN = .5, EARLY = .35; // seconds in one time round, and before the first one. The file is the 24 seconds Peter picked: a short way in, two rounds, and the first chord landing again.
+  const VOLUME = .316, LOW = .32 * VOLUME, HIGH = .9 * VOLUME, END = .6 * VOLUME; // VOLUME turns the whole guitar up or down together. .316 is 10 dB down, which most ears hear as half as loud.
+  const LENGTH = 11.428571, LEAD = .428571, IN = .5, EARLY = .35; // seconds in one time round, and before the first one. The file is the 24 seconds Peter picked: a short way in, two rounds, and the first chord landing again.
   const get = f => fetch('audio/' + f).then(r => { if (!r.ok) throw r.status; return r.arrayBuffer(); }), fetched = () => files = files || Promise.all([get('loop.mp3'), get('end.mp3')]).catch(() => { files = null; });
   const ready = () => { if (!on) return false; try { ctx = ctx || new (self.AudioContext || self.webkitAudioContext)(); ctx.resume(); return true; } catch { return false; } };
   const decode = b => new Promise((ok, no) => { const p = ctx.decodeAudioData(b, ok, no); if (p && p.catch) p.catch(no); });
@@ -19,7 +20,7 @@ const Sound = (() => {
   function yarn(sec) { // stitches letting go
     const n = Math.round(sec * 22), b = ctx.createBuffer(1, Math.round(ctx.sampleRate * .012), ctx.sampleRate), d = b.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * (1 - i / d.length) ** 2;
     for (let i = 0; i < n; i++) { const s = ctx.createBufferSource(), g = ctx.createGain(), f = ctx.createBiquadFilter(); s.buffer = b; f.type = 'bandpass'; f.frequency.value = 1500 + Math.random() * 900; g.gain.value = .05; s.connect(f).connect(g).connect(ctx.destination); s.start(ctx.currentTime + i * sec / n + Math.random() * .012); } }
-  function last(at) { const s = ctx.createBufferSource(), g = ctx.createGain(); s.buffer = bufs[1]; g.gain.value = .6; s.connect(g).connect(ctx.destination); s.start(at); }
+  function last(at) { const s = ctx.createBufferSource(), g = ctx.createGain(); s.buffer = bufs[1]; g.gain.value = END; s.connect(g).connect(ctx.destination); s.start(at); }
   document.addEventListener('visibilitychange', () => { if (ctx) document.hidden ? ctx.suspend() : on && ctx.resume(); });
   return {
     get on() { return on; }, get state() { return loop ? 'playing' : 'silent'; },
