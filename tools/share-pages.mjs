@@ -3,6 +3,7 @@
 // Usage, after copying the site into a folder: node tools/share-pages.mjs _site
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { createHash } from 'node:crypto';
 const out = process.argv[2]; if (!out || !existsSync(join(out, 'index.html'))) { console.error('Give the folder that holds the copied site.'); process.exit(1); }
 const json = f => JSON.parse(readFileSync(join(out, f), 'utf8')), esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 const shelf = json('community/index.json'), site = shelf.site; if (!/^https:\/\/[\w.-]+\/([\w.-]+\/)*$/.test(site || '')) { console.error('community/index.json needs "site": the public address, ending in a slash.'); process.exit(1); }
@@ -24,4 +25,6 @@ for (const c of json('cases/index.json')) story(c.id, c.title, c.claim, json(`ca
 for (const e of shelf.stories) story('c-' + e.id, e.title, 'A story from the community shelf.', 0);
 const f = join(out, 'index.html'), html = readFileSync(f, 'utf8'), made = html.replace('<html lang="en"', '<html lang="en" data-pages="1"').replace('<meta name="viewport"', tags('Pull the Thread', 'Eight stories everyone repeats, each one a knitted sweater. Start with your hunch, pull, and watch it unravel back to where it began.', site, 'home', 'Knitted sweaters, one for each story') + '<meta name="viewport"');
 if (!made.includes('data-pages') || !made.includes('og:title')) { console.error('index.html has changed shape, so the tags did not go in.'); process.exit(1); }
-writeFileSync(f, made); console.log(`${n} pages to share`);
+// A phone may keep an old script for a while. Each script and style gets an address that changes whenever its content does, so a new page never runs an old script.
+const stamped = made.replace(/(src|href)="((?:js|css)\/[\w.-]+)"/g, (_, at, path) => `${at}="${path}?v=${createHash('sha256').update(readFileSync(join(out, path))).digest('hex').slice(0, 8)}"`);
+writeFileSync(f, stamped); console.log(`${n} pages to share`);

@@ -3,7 +3,7 @@
    Peter Jin Hong played it. tools/guitar/played.py builds both files from the recorded strums. */
 const Sound = (() => {
   let ctx = null, on = false, loop = null, bufs = null, files = null, timer = 0, turn = 0;
-  const VOLUME = .316, LOW = .32 * VOLUME, HIGH = .9 * VOLUME, END = .6 * VOLUME; // VOLUME turns the whole guitar up or down together. .316 is 10 dB down, which most ears hear as half as loud.
+  const VOLUME = .1, LOW = .32 * VOLUME, HIGH = .9 * VOLUME, END = .6 * VOLUME; // VOLUME turns the whole guitar up or down together. Each 10 dB down sounds about half as loud to most ears, and .1 is 20 dB down: halved twice.
   const LENGTH = 11.428571, LEAD = .428571, IN = .5, EARLY = .35; // seconds in one time round, and before the first one. The file is the 24 seconds Peter picked: a short way in, two rounds, and the first chord landing again.
   const get = f => fetch('audio/' + f).then(r => { if (!r.ok) throw r.status; return r.arrayBuffer(); }), fetched = () => files = files || Promise.all([get('loop.mp3'), get('end.mp3')]).catch(() => { files = null; });
   const ready = () => { if (!on) return false; try { ctx = ctx || new (self.AudioContext || self.webkitAudioContext)(); ctx.resume(); return true; } catch { return false; } };
