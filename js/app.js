@@ -33,9 +33,12 @@ function rack() {
   $('#rack').replaceChildren(...index.map(c => { const st = stage(c.knit); return h('button', { type: 'button', 'data-case': c.id, onclick: () => { st.el.style.viewTransitionName = calm ? '' : 'sweater'; go(c.id); } }, st.el, h('span', { class: 't1' }, h('b', {}, c.title), h('span', { class: 'k' }, solved.includes(c.id) ? 'Unraveled' : c.kind)), h('span', { class: 't' }, 'Usually credited to ' + c.credited)); }));
 }
 
-/* sound */
+/* sound: on or off, and a slider between the two tracks. Moving the slider also turns the sound on, because that is a visitor asking to hear it. */
 const snd = $('#snd'), setSound = (v, asked) => { Sound.set(v, asked); snd.setAttribute('aria-pressed', v); snd.querySelector('b').textContent = v ? 'on' : 'off'; store.set('sound', v); };
-snd.onclick = () => setSound(!Sound.on); if (store.get('sound')) setSound(true, false);
+snd.onclick = () => setSound(!Sound.on); const tones = [...document.querySelectorAll('[name=tone]')], setTone = (name, asked) => { const t = tones.find(x => x.value === name) || tones[0]; t.checked = true; document.querySelector('.track').dataset.tone = t.value; Sound.pick(t.value); if (asked) { store.set('tone', t.value); setSound(true); } };
+tones.forEach(t => t.onclick = () => setTone(t.value, true)); setTone(store.get('tone')); if (store.get('sound')) setSound(true, false);
+{ const rail = $('#rail'); let x = null; rail.onpointerdown = e => { x = e.clientX; rail.setPointerCapture(e.pointerId); }; rail.onpointercancel = () => x = null;
+  rail.onpointerup = e => { if (x === null) return; const d = e.clientX - x, now = tones[1].checked; x = null; const grunge = Math.abs(d) < 8 ? !now : d > 0; if (grunge !== now) setTone(grunge ? 'grunge' : 'folk', true); }; }
 
 /* views */
 function show(v) { S.view = v; for (const m of ['home', 'case', 'tracing']) $('#' + m).hidden = m !== v; document.querySelector('.all').hidden = v === 'home'; }

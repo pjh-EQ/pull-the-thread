@@ -24,7 +24,7 @@ Every case ends with:
 | Keep Going | Churchill on going through hell | No sign of Churchill |
 | Fourier's Escape | Hours from the guillotine, saved by luck | Real danger, a sentence nobody can prove |
 
-Two small surprises wait for people who pull everything, or who miss most of their guesses. They link to songs on YouTube and to the band’s own sticker on GIPHY. No one else's recording, melody or lyrics are in this repository. The paintings are original, made with code. The guitar loop is original too, played by Peter and mixed with code.
+Two small surprises wait for people who pull everything, or who miss most of their guesses. They link to songs on YouTube and to the band’s own sticker on GIPHY. The paintings are original, made with code. There are two tracks to choose from. Grunge is original too, played by Peter and mixed with code. Folk is the opening of “Empireland” by Neil Fernandes, used under its CC BY 4.0 licence. No other recording, melody or lyrics are in this repository.
 
 ## The community shelf
 
@@ -85,7 +85,7 @@ Then open `http://localhost:8000`. It needs a small web server because the page 
 | `js/report.js` | The report as text, a page or a picture |
 | `js/ink.js`, `art/` | The ink-wash animals, each in two stages: soft colour first, then the finished picture as the evidence comes in |
 | `art/making/` | Three earlier frogs, kept for the behind-the-scenes section |
-| `js/sound.js`, `audio/` | “Undone Grunge”, an original guitar loop inspired by Weezer’s “Undone – The Sweater Song”, built from strums that Peter Jin Hong played and recorded. The file is the 24 seconds Peter picked by ear: two rounds and the first chord landing again. Each pull plays both rounds, with a quick fade in and a long fade out. The last pull ends on one last chord. Off until the visitor turns it on. `tools/guitar/played.py` builds it from the twelve strums in `tools/guitar/strums/`, with a warm amplifier, a big room and a soft bass. The G is played by the F sharp strums, because a second string rang through every G in the recording |
+| `js/sound.js`, `audio/` | The sound, off until the visitor turns it on, with a slider between two tracks at the same loudness. **Folk** (`folk.mp3`, `folk-end.mp3`) is the first four bars of [Empireland](https://freemusicarchive.org/music/neil-fernandes/single/empireland/) by Neil Fernandes, where the guitar plays alone. `tools/folk/cut.py` cuts it from the downloaded song. **Grunge** (`loop.mp3`, `end.mp3`) is “Undone Grunge”, an original guitar loop inspired by Weezer’s “Undone – The Sweater Song”, built from strums that Peter Jin Hong played and recorded. The file is the 24 seconds Peter picked by ear: two rounds and the first chord landing again. Each pull plays both rounds, with a quick fade in and a long fade out. The last pull ends on one last chord. `tools/guitar/played.py` builds it from the twelve strums in `tools/guitar/strums/`, with a warm amplifier, a big room and a soft bass. The G is played by the F sharp strums, because a second string rang through every G in the recording |
 | `js/exhibits.js` | The drawings under each sweater |
 | `js/app.js` | The game itself |
 | `cases/` | One file for each of the eight stories |
@@ -117,8 +117,9 @@ Created by Peter Jin Hong, humans+AI. To cite it, see `CITATION.cff`. Thanks are
 ## Licence
 
 - **Code** (`index.html`, `css/`, `js/`, `tools/`): MIT, in `LICENSE`.
-- **Stories and words** (`cases/`, `skill/`, `docs/`, the paintings in `art/`, the guitar loop in `audio/`, the recorded strums in `tools/guitar/strums/`, and the text on the page): Creative Commons Attribution 4.0 International (CC BY 4.0), in `LICENSE-STORIES`.
+- **Stories and words** (`cases/`, `skill/`, `docs/`, the paintings in `art/`, the Grunge loop in `audio/loop.mp3` and `audio/end.mp3`, the recorded strums in `tools/guitar/strums/`, and the text on the page): Creative Commons Attribution 4.0 International (CC BY 4.0), in `LICENSE-STORIES`.
 - **The clothes hanger**: [Clothes Hanger](https://thenounproject.com/icon/clothes-hanger-7905/) by Justin Alexander from Noun Project, CC BY 3.0, redrawn. It keeps its own licence.
+- **The Folk track** (`audio/folk.mp3`, `audio/folk-end.mp3`): [Empireland](https://freemusicarchive.org/music/neil-fernandes/single/empireland/) by Neil Fernandes, from Free Music Archive, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Only the opening bars, looped and faded. It stays under its own licence, so credit Neil Fernandes, not this project.
 
 You can use, change and share both, including commercially. Keep the copyright notice with the code. With the stories, credit Peter Jin Hong, link to the licence, and say what you changed.
 
