@@ -1,15 +1,15 @@
-/* sound.js: the two loops in audio/, Folk and Grunge, and when they play. Off until the visitor turns one on.
+/* sound.js: the two loops in audio/, Indie and Grunge, and when they play. Off until the visitor turns one on.
    Each pull plays a loop twice: a quick fade in, then a long fade out that starts before the second time round and ends with it. The last pull of a story ends on one last chord instead.
-   Folk is the opening of “Empireland” by Neil Fernandes, CC BY 4.0, cut by tools/folk/cut.py. Grunge is played by Peter Jin Hong and built by tools/guitar/played.py. */
+   Indie is the opening of “Empireland” by Neil Fernandes, CC BY 4.0, cut by tools/indie/cut.py. Grunge is played by Peter Jin Hong and built by tools/guitar/played.py. */
 const Sound = (() => {
   let ctx = null, on = false, loop = null, timer = 0, turn = 0;
   const get = f => fetch('audio/' + f).then(r => { if (!r.ok) throw r.status; return r.arrayBuffer(); });
-  // length: seconds in one time round. volume turns a whole track up or down. Peter set it by ear on the guitar, about 36 LUFS below full scale at the loudest, so it never startles anyone. Folk is matched to it.
+  // length: seconds in one time round. volume turns a whole track up or down. Peter set it by ear on the guitar, about 36 LUFS below full scale at the loudest, so it never startles anyone. Indie is matched to it.
   const TRACKS = {
-    folk: { length: 13.714286, volume: .1302, files: () => [get('folk.mp3'), get('folk-end.mp3')] },
+    indie: { length: 13.714286, volume: .1302, files: () => [get('indie.mp3'), get('indie-end.mp3')] },
     grunge: { length: 11.428571, volume: .0841, files: () => [get('loop.mp3'), get('end.mp3')] }
   };
-  let track = TRACKS.folk;
+  let track = TRACKS.indie;
   const LOW = .32, HIGH = .9, END = .9, LEAD = .428571, IN = .5, EARLY = .35; // LEAD: seconds in each file before the first time round
   const fetched = (k = track) => k.got = k.got || Promise.all(k.files()).catch(() => { k.got = null; });
   const ready = () => { if (!on) return false; try { ctx = ctx || new (self.AudioContext || self.webkitAudioContext)(); ctx.resume(); return true; } catch { return false; } };
@@ -32,7 +32,7 @@ const Sound = (() => {
     get on() { return on; }, get state() { return loop ? 'playing' : 'silent'; },
     // asked: the visitor has just pressed the button, so let them hear it. Otherwise only get it ready.
     async set(v, asked = true) { on = v; const k = ++turn; if (!v) { stop(.06); return; } if (!asked) { fetched(); return; } if (!ready() || !await begin() || k !== turn) return; const t = clear(); count(t); to(loop.g, level(HIGH), t, rise()); fade(HIGH, k); },
-    // Folk or Grunge. If one is playing, it fades under the other.
+    // Indie or Grunge. If one is playing, it fades under the other.
     pick(name) { const k = TRACKS[name]; if (!k || k === track) return; stop(.18); track = k; if (on) fetched(); },
     // pull i of n. Loud while the yarn runs, then lower for reading. 'stay' keeps the first time round loud, for the home sweater.
     async pull(i, n, sec = 1.25, stay = false) { if (!ready()) return; const k = ++turn, from = ctx.currentTime; yarn(sec); if (!await begin() || k !== turn) return; const at = clear(), left = Math.max(.6, sec - (at - from)); to(loop.g, level(HIGH), at, rise());

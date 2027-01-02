@@ -1,10 +1,10 @@
-"""Cut the Folk track from the opening of "Empireland" by Neil Fernandes.
+"""Cut the Indie track from the opening of "Empireland" by Neil Fernandes.
 
 Source: https://freemusicarchive.org/music/neil-fernandes/single/empireland/
 Licence: Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/
 Changed here: only the first four bars, where the guitar plays alone, cut at the beat just before the drums, looped, turned down and faded.
 
-    python3 tools/folk/cut.py Empireland.mp3 audio
+    python3 tools/indie/cut.py Empireland.mp3 audio
 """
 import subprocess, sys
 from pathlib import Path
@@ -39,4 +39,4 @@ def build(path):
 
 if __name__ == '__main__':
     out = Path(sys.argv[2] if len(sys.argv) > 2 else 'audio'); loop, end = build(sys.argv[1])
-    save(loop, out / 'folk.mp3'); save(end, out / 'folk-end.mp3'); print(f'one round {ROUND / SR:.6f} seconds')
+    save(loop, out / 'indie.mp3'); save(end, out / 'indie-end.mp3'); print(f'one round {ROUND / SR:.6f} seconds')

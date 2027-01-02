@@ -38,7 +38,7 @@ const snd = $('#snd'), setSound = (v, asked) => { Sound.set(v, asked); snd.setAt
 snd.onclick = () => setSound(!Sound.on); const tones = [...document.querySelectorAll('[name=tone]')], setTone = (name, asked) => { const t = tones.find(x => x.value === name) || tones[0]; t.checked = true; document.querySelector('.track').dataset.tone = t.value; Sound.pick(t.value); if (asked) { store.set('tone', t.value); setSound(true); } };
 tones.forEach(t => t.onclick = () => setTone(t.value, true)); setTone(store.get('tone')); if (store.get('sound')) setSound(true, false);
 { const rail = $('#rail'); let x = null; rail.onpointerdown = e => { x = e.clientX; rail.setPointerCapture(e.pointerId); }; rail.onpointercancel = () => x = null;
-  rail.onpointerup = e => { if (x === null) return; const d = e.clientX - x, now = tones[1].checked; x = null; const grunge = Math.abs(d) < 8 ? !now : d > 0; if (grunge !== now) setTone(grunge ? 'grunge' : 'folk', true); }; }
+  rail.onpointerup = e => { if (x === null) return; const d = e.clientX - x, now = tones[1].checked; x = null; const grunge = Math.abs(d) < 8 ? !now : d > 0; if (grunge !== now) setTone(grunge ? 'grunge' : 'indie', true); }; }
 
 /* views */
 function show(v) { S.view = v; for (const m of ['home', 'case', 'tracing']) $('#' + m).hidden = m !== v; document.querySelector('.all').hidden = v === 'home'; }
